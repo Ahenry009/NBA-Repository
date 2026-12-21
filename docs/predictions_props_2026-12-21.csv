@@ -1,4 +1,4 @@
-game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_play,status,line,model_p_over,novig_p_over,edge,pick,best_price,best_book,ev
+game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_play,status,line,novig_p_over,model_p_over,edge,pick,best_price,best_book,ev
 2026-12-21,CHA,PHI,Royce O'Neale,royce o neale,points,4.558,4.568,19.457,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Royce O'Neale,royce o neale,rebounds,3.116,1.698,19.457,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Royce O'Neale,royce o neale,assists,0.815,0.77,19.457,1.0,,,,,,,,,
@@ -13,46 +13,46 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHA,PHI,Dennis Schroder,dennis schroder,pra,12.016,7.115,21.41,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Dennis Schroder,dennis schroder,steals,0.641,0.887,21.41,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Dennis Schroder,dennis schroder,blocks,0.028,0.329,21.41,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grayson Allen,grayson allen,points,13.818,7.196,30.085,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grayson Allen,grayson allen,rebounds,3.16,2.068,30.085,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grayson Allen,grayson allen,assists,3.164,1.459,30.085,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grayson Allen,grayson allen,threes,2.586,1.809,30.085,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grayson Allen,grayson allen,pra,20.172,7.44,30.085,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Grayson Allen,grayson allen,points,13.818,7.196,30.085,1.0,,13.5,0.476,0.518,0.041,OVER,100.0,bovada,0.035
+2026-12-21,CHA,PHI,Grayson Allen,grayson allen,rebounds,3.16,2.068,30.085,1.0,,3.5,0.447,0.435,-0.013,UNDER,-125.0,betmgm,0.018
+2026-12-21,CHA,PHI,Grayson Allen,grayson allen,assists,3.164,1.459,30.085,1.0,,3.5,0.402,0.409,0.007,OVER,136.0,betonlineag,-0.035
+2026-12-21,CHA,PHI,Grayson Allen,grayson allen,threes,2.586,1.809,30.085,1.0,,2.5,0.502,0.519,0.017,OVER,-112.0,betonlineag,-0.018
+2026-12-21,CHA,PHI,Grayson Allen,grayson allen,pra,20.172,7.44,30.085,1.0,,19.5,0.505,0.536,0.031,OVER,-115.0,betmgm,0.002
 2026-12-21,CHA,PHI,Grayson Allen,grayson allen,steals,1.288,1.851,30.085,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Grayson Allen,grayson allen,blocks,0.15,0.428,30.085,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grant Williams,grant williams,points,7.212,4.212,20.632,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grant Williams,grant williams,rebounds,2.495,1.661,20.632,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Grant Williams,grant williams,points,7.212,4.212,20.632,1.0,,6.5,0.468,0.567,0.099,OVER,105.0,bovada,0.163
+2026-12-21,CHA,PHI,Grant Williams,grant williams,rebounds,2.495,1.661,20.632,1.0,,2.5,0.544,0.499,-0.045,UNDER,110.0,bovada,0.053
 2026-12-21,CHA,PHI,Grant Williams,grant williams,assists,0.835,1.116,20.632,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Grant Williams,grant williams,threes,1.674,1.135,20.632,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Grant Williams,grant williams,threes,1.674,1.135,20.632,1.0,,1.5,0.399,0.561,0.161,OVER,155.0,betmgm,0.43
 2026-12-21,CHA,PHI,Grant Williams,grant williams,pra,10.572,4.591,20.632,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Grant Williams,grant williams,steals,0.431,0.519,20.632,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Grant Williams,grant williams,blocks,0.64,0.814,20.632,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Coby White,coby white,points,20.609,7.93,28.568,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Coby White,coby white,rebounds,2.808,1.546,28.568,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Coby White,coby white,assists,4.692,2.624,28.568,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Coby White,coby white,threes,3.0,2.145,28.568,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Coby White,coby white,pra,28.176,7.664,28.568,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Coby White,coby white,points,20.609,7.93,28.568,1.0,,20.5,0.501,0.506,0.004,OVER,-110.0,betmgm,-0.035
+2026-12-21,CHA,PHI,Coby White,coby white,rebounds,2.808,1.546,28.568,1.0,,3.5,0.464,0.327,-0.137,UNDER,-125.0,bovada,0.211
+2026-12-21,CHA,PHI,Coby White,coby white,assists,4.692,2.624,28.568,1.0,,4.5,0.517,0.529,0.012,OVER,-111.0,betmgm,0.006
+2026-12-21,CHA,PHI,Coby White,coby white,threes,3.0,2.145,28.568,1.0,,2.5,0.526,0.592,0.066,OVER,-120.0,betmgm,0.086
+2026-12-21,CHA,PHI,Coby White,coby white,pra,28.176,7.664,28.568,1.0,,28.5,0.511,0.483,-0.028,UNDER,100.0,bovada,0.034
 2026-12-21,CHA,PHI,Coby White,coby white,steals,0.819,0.992,28.568,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Coby White,coby white,blocks,0.266,0.463,28.568,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Naz Reid,naz reid,points,16.308,7.884,34.702,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Naz Reid,naz reid,rebounds,8.469,3.081,34.702,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Naz Reid,naz reid,assists,2.74,1.448,34.702,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Naz Reid,naz reid,threes,2.039,1.178,34.702,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Naz Reid,naz reid,pra,27.531,8.711,34.702,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Naz Reid,naz reid,points,16.308,7.884,34.702,1.0,,16.5,0.489,0.49,0.002,OVER,-104.0,fanduel,-0.038
+2026-12-21,CHA,PHI,Naz Reid,naz reid,rebounds,8.469,3.081,34.702,1.0,,8.5,0.477,0.496,0.019,OVER,105.0,betmgm,0.017
+2026-12-21,CHA,PHI,Naz Reid,naz reid,assists,2.74,1.448,34.702,1.0,,2.5,0.451,0.566,0.114,OVER,120.0,bovada,0.245
+2026-12-21,CHA,PHI,Naz Reid,naz reid,threes,2.039,1.178,34.702,1.0,,2.5,0.383,0.348,-0.036,UNDER,-186.0,betrivers,0.003
+2026-12-21,CHA,PHI,Naz Reid,naz reid,pra,27.531,8.711,34.702,1.0,,27.5,0.496,0.501,0.006,OVER,-110.0,betonlineag,-0.043
 2026-12-21,CHA,PHI,Naz Reid,naz reid,steals,0.917,1.015,34.702,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Naz Reid,naz reid,blocks,0.572,0.783,34.702,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,points,10.058,4.344,29.672,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,rebounds,10.279,3.473,29.672,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,assists,2.198,1.483,29.672,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,points,10.058,4.344,29.672,1.0,,9.5,0.492,0.551,0.059,OVER,-104.0,fanduel,0.081
+2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,rebounds,10.279,3.473,29.672,1.0,,10.5,0.463,0.475,0.012,OVER,110.0,bovada,-0.003
+2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,assists,2.198,1.483,29.672,1.0,,2.5,0.409,0.419,0.011,OVER,142.0,fanduel,0.015
 2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,threes,0.0,0.329,29.672,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,pra,22.474,6.585,29.672,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,pra,22.474,6.585,29.672,1.0,,21.5,0.521,0.559,0.038,OVER,-122.0,fanduel,0.017
 2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,steals,0.838,0.996,29.672,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Moussa Diabate,moussa diabate,blocks,0.925,1.088,29.672,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Brandon Miller,brandon miller,points,18.018,8.621,31.273,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Brandon Miller,brandon miller,rebounds,4.908,3.392,31.273,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Brandon Miller,brandon miller,assists,3.46,1.609,31.273,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Brandon Miller,brandon miller,threes,2.31,1.433,31.273,1.0,,,,,,,,,
-2026-12-21,CHA,PHI,Brandon Miller,brandon miller,pra,26.436,10.57,31.273,1.0,,,,,,,,,
+2026-12-21,CHA,PHI,Brandon Miller,brandon miller,points,18.018,8.621,31.273,1.0,,18.5,0.513,0.478,-0.035,UNDER,-102.0,fanduel,0.034
+2026-12-21,CHA,PHI,Brandon Miller,brandon miller,rebounds,4.908,3.392,31.273,1.0,,4.5,0.497,0.548,0.051,OVER,-105.0,betmgm,0.07
+2026-12-21,CHA,PHI,Brandon Miller,brandon miller,assists,3.46,1.609,31.273,1.0,,3.5,0.461,0.49,0.029,OVER,120.0,betmgm,0.078
+2026-12-21,CHA,PHI,Brandon Miller,brandon miller,threes,2.31,1.433,31.273,1.0,,2.5,0.536,0.447,-0.089,UNDER,106.0,fanduel,0.139
+2026-12-21,CHA,PHI,Brandon Miller,brandon miller,pra,26.436,10.57,31.273,1.0,,27.5,0.487,0.46,-0.027,UNDER,-114.0,betrivers,0.014
 2026-12-21,CHA,PHI,Brandon Miller,brandon miller,steals,0.74,0.926,31.273,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Brandon Miller,brandon miller,blocks,0.595,0.798,31.273,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Ryan Kalkbrenner,ryan kalkbrenner,points,5.207,4.058,17.853,1.0,,,,,,,,,
@@ -90,17 +90,17 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHA,PHI,Hannes Steinbach,hannes steinbach,pra,9.33,7.553,11.683,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Hannes Steinbach,hannes steinbach,steals,0.124,0.37,11.683,1.0,,,,,,,,,
 2026-12-21,CHA,PHI,Hannes Steinbach,hannes steinbach,blocks,0.329,1.032,11.683,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,LeBron James,lebron james,points,17.353,5.112,33.02,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,LeBron James,lebron james,rebounds,5.611,2.549,33.02,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,LeBron James,lebron james,assists,5.681,2.315,33.02,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,LeBron James,lebron james,threes,2.01,1.493,33.02,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,LeBron James,lebron james,pra,28.659,6.581,33.02,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,LeBron James,lebron james,points,17.353,5.112,33.02,1.0,,17.5,0.502,0.489,-0.014,UNDER,-105.0,betmgm,-0.001
+2026-12-21,PHI,CHA,LeBron James,lebron james,rebounds,5.611,2.549,33.02,1.0,,5.5,0.559,0.517,-0.042,UNDER,115.0,betmgm,0.038
+2026-12-21,PHI,CHA,LeBron James,lebron james,assists,5.681,2.315,33.02,1.0,,6.5,0.464,0.362,-0.102,UNDER,-130.0,betmgm,0.129
+2026-12-21,PHI,CHA,LeBron James,lebron james,threes,2.01,1.493,33.02,1.0,,1.5,0.507,0.634,0.127,OVER,-105.0,betrivers,0.237
+2026-12-21,PHI,CHA,LeBron James,lebron james,pra,28.659,6.581,33.02,1.0,,30.5,0.493,0.39,-0.104,UNDER,-111.0,fanduel,0.16
 2026-12-21,PHI,CHA,LeBron James,lebron james,steals,0.93,1.038,33.02,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,LeBron James,lebron james,blocks,0.515,0.549,33.02,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,points,5.548,3.935,24.309,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,points,5.548,3.935,24.309,1.0,,4.5,0.482,0.605,0.123,OVER,-103.0,betrivers,0.192
 2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,rebounds,2.014,1.831,24.309,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,assists,1.356,1.304,24.309,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,threes,1.176,1.037,24.309,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,threes,1.176,1.037,24.309,1.0,,0.5,0.601,0.743,0.142,OVER,-167.0,betrivers,0.188
 2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,pra,8.917,5.223,24.309,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,steals,0.756,0.722,24.309,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Kentavious Caldwell-Pope,kentavious caldwell pope,blocks,0.262,0.507,24.309,1.0,,,,,,,,,
@@ -111,18 +111,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHI,CHA,Joel Embiid,joel embiid,pra,31.609,8.534,31.598,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Joel Embiid,joel embiid,steals,1.243,1.114,31.598,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Joel Embiid,joel embiid,blocks,0.995,1.021,31.598,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Dean Wade,dean wade,points,4.309,3.599,25.839,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Dean Wade,dean wade,rebounds,4.298,2.825,25.839,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Dean Wade,dean wade,points,4.309,3.599,25.839,1.0,,3.5,0.507,0.589,0.082,OVER,-110.0,betmgm,0.124
+2026-12-21,PHI,CHA,Dean Wade,dean wade,rebounds,4.298,2.825,25.839,1.0,,3.5,0.524,0.611,0.087,OVER,-120.0,betmgm,0.121
 2026-12-21,PHI,CHA,Dean Wade,dean wade,assists,1.67,2.059,25.839,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Dean Wade,dean wade,threes,0.937,0.981,25.839,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Dean Wade,dean wade,threes,0.937,0.981,25.839,1.0,,0.5,0.572,0.672,0.1,OVER,-159.0,betrivers,0.095
 2026-12-21,PHI,CHA,Dean Wade,dean wade,pra,10.31,6.242,25.839,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Dean Wade,dean wade,steals,0.813,0.975,25.839,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Dean Wade,dean wade,blocks,0.423,0.636,25.839,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,points,18.374,9.016,31.005,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,rebounds,4.958,3.646,31.005,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,assists,2.805,1.477,31.005,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,threes,1.402,1.319,31.005,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,pra,26.101,12.123,31.005,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,points,18.374,9.016,31.005,1.0,,18.5,0.502,0.494,-0.007,UNDER,-108.0,fanduel,-0.026
+2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,rebounds,4.958,3.646,31.005,1.0,,4.5,0.551,0.55,-0.001,UNDER,120.0,bovada,-0.01
+2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,assists,2.805,1.477,31.005,1.0,,2.5,0.543,0.582,0.039,OVER,-122.0,betrivers,0.059
+2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,threes,1.402,1.319,31.005,1.0,,1.5,0.433,0.47,0.038,OVER,120.0,betonlineag,0.035
+2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,pra,26.101,12.123,31.005,1.0,,26.5,0.501,0.487,-0.015,UNDER,-108.0,draftkings,-0.012
 2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,steals,1.04,0.817,31.005,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Jaylen Brown,jaylen brown,blocks,0.336,0.497,31.005,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Anfernee Simons,anfernee simons,points,7.939,6.385,21.231,1.0,,,,,,,,,
@@ -132,11 +132,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHI,CHA,Anfernee Simons,anfernee simons,pra,10.061,6.98,21.231,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Anfernee Simons,anfernee simons,steals,0.372,0.585,21.231,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Anfernee Simons,anfernee simons,blocks,0.022,0.329,21.231,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,points,21.98,6.348,34.074,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,rebounds,2.974,2.366,34.074,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,assists,4.463,2.057,34.074,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,threes,1.741,1.733,34.074,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,pra,29.36,7.439,34.074,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,points,21.98,6.348,34.074,1.0,,25.5,0.482,0.29,-0.193,UNDER,-120.0,bovada,0.302
+2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,rebounds,2.974,2.366,34.074,1.0,,3.5,0.446,0.412,-0.034,UNDER,-141.0,draftkings,0.005
+2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,assists,4.463,2.057,34.074,1.0,,4.5,0.512,0.493,-0.019,UNDER,-105.0,betmgm,-0.01
+2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,threes,1.741,1.733,34.074,1.0,,2.5,0.471,0.331,-0.14,UNDER,-120.0,bovada,0.227
+2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,pra,29.36,7.439,34.074,1.0,,33.5,0.501,0.289,-0.212,UNDER,-112.0,betonlineag,0.346
 2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,steals,1.061,1.366,34.074,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Tyrese Maxey,tyrese maxey,blocks,0.402,0.667,34.074,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Jabari Walker,jabari walker,points,4.751,3.662,14.564,1.0,,,,,,,,,
@@ -153,8 +153,8 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHI,CHA,Justin Edwards,justin edwards,pra,4.363,4.915,9.003,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Justin Edwards,justin edwards,steals,0.367,0.671,9.003,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Justin Edwards,justin edwards,blocks,0.109,0.335,9.003,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,points,7.901,4.284,18.609,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,rebounds,4.356,2.576,18.609,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,points,7.901,4.284,18.609,1.0,,6.5,0.506,0.628,0.122,OVER,-106.0,betrivers,0.221
+2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,rebounds,4.356,2.576,18.609,1.0,,4.5,0.428,0.478,0.05,OVER,128.0,fanduel,0.089
 2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,assists,0.542,0.718,18.609,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,threes,0.187,0.419,18.609,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Dominick Barlow,dominick barlow,pra,12.793,6.753,18.609,1.0,,,,,,,,,
@@ -174,18 +174,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHI,CHA,Adem Bona,adem bona,pra,7.406,8.06,13.364,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Adem Bona,adem bona,steals,0.292,0.473,13.364,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,Adem Bona,adem bona,blocks,0.704,0.946,13.364,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,points,12.502,5.635,34.757,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,rebounds,4.747,1.963,34.757,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,assists,4.585,1.574,34.757,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,threes,1.589,1.377,34.757,1.0,,,,,,,,,
-2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,pra,21.857,6.537,34.757,1.0,,,,,,,,,
+2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,points,12.502,5.635,34.757,1.0,,12.5,0.529,0.5,-0.028,UNDER,110.0,betrivers,0.05
+2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,rebounds,4.747,1.963,34.757,1.0,,5.5,0.437,0.351,-0.086,UNDER,-142.0,draftkings,0.107
+2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,assists,4.585,1.574,34.757,1.0,,3.5,0.553,0.755,0.202,OVER,-135.0,bovada,0.314
+2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,threes,1.589,1.377,34.757,1.0,,1.5,0.474,0.526,0.052,OVER,106.0,fanduel,0.083
+2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,pra,21.857,6.537,34.757,1.0,,22.5,0.497,0.461,-0.036,UNDER,-109.0,betrivers,0.034
 2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,steals,1.691,1.136,34.757,1.0,,,,,,,,,
 2026-12-21,PHI,CHA,VJ Edgecombe,vj edgecombe,blocks,0.418,0.532,34.757,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,James Harden,james harden,points,19.426,8.344,34.07,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,James Harden,james harden,rebounds,4.566,1.617,34.07,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,James Harden,james harden,assists,6.62,1.923,34.07,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,James Harden,james harden,threes,2.957,1.215,34.07,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,James Harden,james harden,pra,30.709,8.361,34.07,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,James Harden,james harden,points,19.426,8.344,34.07,1.0,,17.5,0.512,0.591,0.079,OVER,-112.0,betrivers,0.119
+2026-12-21,CLE,NYK,James Harden,james harden,rebounds,4.566,1.617,34.07,1.0,,4.5,0.461,0.516,0.055,OVER,110.0,bovada,0.084
+2026-12-21,CLE,NYK,James Harden,james harden,assists,6.62,1.923,34.07,1.0,,6.5,0.5,0.525,0.025,OVER,-110.0,betonlineag,0.002
+2026-12-21,CLE,NYK,James Harden,james harden,threes,2.957,1.215,34.07,1.0,,2.5,0.525,0.647,0.122,OVER,-120.0,bovada,0.185
+2026-12-21,CLE,NYK,James Harden,james harden,pra,30.709,8.361,34.07,1.0,,29.5,0.488,0.557,0.07,OVER,-104.0,betrivers,0.094
 2026-12-21,CLE,NYK,James Harden,james harden,steals,0.833,1.034,34.07,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,James Harden,james harden,blocks,0.439,0.936,34.07,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Mario Hezonja,mario hezonja,points,6.568,5.347,15.17,1.0,,,,,,,,,
@@ -195,11 +195,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CLE,NYK,Mario Hezonja,mario hezonja,pra,12.036,8.715,15.17,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Mario Hezonja,mario hezonja,steals,0.224,0.519,15.17,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Mario Hezonja,mario hezonja,blocks,0.077,0.329,15.17,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,points,25.063,6.459,34.494,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,rebounds,3.836,1.494,34.494,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,assists,4.778,2.079,34.494,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,threes,2.778,1.579,34.494,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,pra,33.772,6.703,34.494,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,points,25.063,6.459,34.494,1.0,,24.5,0.523,0.535,0.012,OVER,-122.0,draftkings,-0.027
+2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,rebounds,3.836,1.494,34.494,1.0,,4.5,0.43,0.328,-0.102,UNDER,-140.0,betmgm,0.151
+2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,assists,4.778,2.079,34.494,1.0,,4.5,0.495,0.553,0.058,OVER,-105.0,betmgm,0.08
+2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,threes,2.778,1.579,34.494,1.0,,2.5,0.505,0.57,0.065,OVER,-112.0,betrivers,0.079
+2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,pra,33.772,6.703,34.494,1.0,,34.5,0.488,0.457,-0.031,UNDER,-120.0,betmgm,-0.004
 2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,steals,1.582,1.439,34.494,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Donovan Mitchell,donovan mitchell,blocks,0.262,0.6,34.494,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Thomas Bryant,thomas bryant,points,6.483,4.222,13.829,1.0,,,,,,,,,
@@ -209,32 +209,32 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CLE,NYK,Thomas Bryant,thomas bryant,pra,10.929,6.203,13.829,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Thomas Bryant,thomas bryant,steals,0.178,0.409,13.829,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Thomas Bryant,thomas bryant,blocks,0.277,0.458,13.829,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,points,11.988,5.264,28.483,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,rebounds,7.755,3.39,28.483,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,assists,1.679,1.371,28.483,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,points,11.988,5.264,28.483,1.0,,11.5,0.521,0.537,0.016,OVER,-117.0,draftkings,-0.004
+2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,rebounds,7.755,3.39,28.483,1.0,,7.5,0.521,0.53,0.009,OVER,-122.0,betonlineag,-0.036
+2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,assists,1.679,1.371,28.483,1.0,,1.5,0.424,0.552,0.128,OVER,122.0,betonlineag,0.225
 2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,threes,0.048,0.329,28.483,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,pra,21.346,8.395,28.483,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,pra,21.346,8.395,28.483,1.0,,21.5,0.48,0.493,0.012,OVER,100.0,bovada,-0.015
 2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,steals,0.595,0.762,28.483,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Jarrett Allen,jarrett allen,blocks,1.274,0.953,28.483,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Sam Merrill,sam merrill,points,7.861,4.469,25.159,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Sam Merrill,sam merrill,rebounds,2.58,1.469,25.159,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Sam Merrill,sam merrill,assists,2.335,1.448,25.159,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Sam Merrill,sam merrill,threes,1.971,1.548,25.159,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Sam Merrill,sam merrill,pra,12.794,5.485,25.159,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Sam Merrill,sam merrill,points,7.861,4.469,25.159,1.0,,9.5,0.513,0.357,-0.156,UNDER,-106.0,fanduel,0.25
+2026-12-21,CLE,NYK,Sam Merrill,sam merrill,rebounds,2.58,1.469,25.159,1.0,,2.5,0.55,0.522,-0.029,UNDER,115.0,betmgm,0.029
+2026-12-21,CLE,NYK,Sam Merrill,sam merrill,assists,2.335,1.448,25.159,1.0,,2.5,0.393,0.455,0.062,OVER,154.0,fanduel,0.154
+2026-12-21,CLE,NYK,Sam Merrill,sam merrill,threes,1.971,1.548,25.159,1.0,,2.5,0.426,0.366,-0.06,UNDER,-150.0,bovada,0.056
+2026-12-21,CLE,NYK,Sam Merrill,sam merrill,pra,12.794,5.485,25.159,1.0,,14.5,0.525,0.378,-0.147,UNDER,100.0,fanduel,0.244
 2026-12-21,CLE,NYK,Sam Merrill,sam merrill,steals,1.011,1.358,25.159,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Sam Merrill,sam merrill,blocks,0.374,0.618,25.159,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Evan Mobley,evan mobley,points,15.12,6.592,32.655,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Evan Mobley,evan mobley,rebounds,7.708,2.781,32.655,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Evan Mobley,evan mobley,assists,2.99,1.418,32.655,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Evan Mobley,evan mobley,threes,1.557,1.262,32.655,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Evan Mobley,evan mobley,pra,25.777,8.491,32.655,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Evan Mobley,evan mobley,points,15.12,6.592,32.655,1.0,,15.5,0.49,0.477,-0.013,UNDER,-115.0,betrivers,-0.022
+2026-12-21,CLE,NYK,Evan Mobley,evan mobley,rebounds,7.708,2.781,32.655,1.0,,7.5,0.535,0.53,-0.005,UNDER,105.0,bovada,-0.036
+2026-12-21,CLE,NYK,Evan Mobley,evan mobley,assists,2.99,1.418,32.655,1.0,,2.5,0.587,0.635,0.049,OVER,-162.0,betrivers,0.027
+2026-12-21,CLE,NYK,Evan Mobley,evan mobley,threes,1.557,1.262,32.655,1.0,,1.5,0.415,0.518,0.103,OVER,140.0,betrivers,0.243
+2026-12-21,CLE,NYK,Evan Mobley,evan mobley,pra,25.777,8.491,32.655,1.0,,26.5,0.506,0.466,-0.04,UNDER,-110.0,betonlineag,0.019
 2026-12-21,CLE,NYK,Evan Mobley,evan mobley,steals,0.42,0.784,32.655,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Evan Mobley,evan mobley,blocks,0.916,0.792,32.655,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Peyton Watson,peyton watson,points,11.206,5.246,26.44,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Peyton Watson,peyton watson,rebounds,3.831,1.861,26.44,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Peyton Watson,peyton watson,assists,1.557,1.45,26.44,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Peyton Watson,peyton watson,threes,1.131,1.137,26.44,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Peyton Watson,peyton watson,pra,16.586,5.212,26.44,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Peyton Watson,peyton watson,points,11.206,5.246,26.44,1.0,,10.5,0.508,0.554,0.045,OVER,-115.0,draftkings,0.035
+2026-12-21,CLE,NYK,Peyton Watson,peyton watson,rebounds,3.831,1.861,26.44,1.0,,3.5,0.481,0.571,0.09,OVER,-105.0,betonlineag,0.114
+2026-12-21,CLE,NYK,Peyton Watson,peyton watson,assists,1.557,1.45,26.44,1.0,,1.5,0.459,0.516,0.056,OVER,106.0,betonlineag,0.062
+2026-12-21,CLE,NYK,Peyton Watson,peyton watson,threes,1.131,1.137,26.44,1.0,,1.5,0.408,0.373,-0.035,UNDER,-169.0,betonlineag,-0.002
+2026-12-21,CLE,NYK,Peyton Watson,peyton watson,pra,16.586,5.212,26.44,1.0,,15.5,0.522,0.583,0.06,OVER,-125.0,bovada,0.049
 2026-12-21,CLE,NYK,Peyton Watson,peyton watson,steals,0.806,1.101,26.44,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Peyton Watson,peyton watson,blocks,1.148,1.387,26.44,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Jaylon Tyson,jaylon tyson,points,5.229,5.361,20.553,1.0,,,,,,,,,
@@ -265,11 +265,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CLE,NYK,Tyrese Proctor,tyrese proctor,pra,9.313,9.199,17.417,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Tyrese Proctor,tyrese proctor,steals,0.163,0.516,17.417,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Tyrese Proctor,tyrese proctor,blocks,0.174,0.388,17.417,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,points,10.488,4.683,21.426,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,rebounds,2.409,1.206,21.426,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,assists,1.47,1.298,21.426,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,threes,1.969,1.168,21.426,1.0,,,,,,,,,
-2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,pra,14.382,5.527,21.426,1.0,,,,,,,,,
+2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,points,10.488,4.683,21.426,1.0,,9.5,0.489,0.584,0.095,OVER,-106.0,draftkings,0.134
+2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,rebounds,2.409,1.206,21.426,1.0,,2.5,0.408,0.47,0.062,OVER,131.0,draftkings,0.085
+2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,assists,1.47,1.298,21.426,1.0,,1.5,0.458,0.491,0.033,OVER,107.0,betonlineag,0.016
+2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,threes,1.969,1.168,21.426,1.0,,1.5,0.527,0.656,0.129,OVER,-124.0,draftkings,0.185
+2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,pra,14.382,5.527,21.426,1.0,,13.5,0.482,0.563,0.082,OVER,-104.0,draftkings,0.105
 2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,steals,0.834,0.944,21.426,1.0,,,,,,,,,
 2026-12-21,CLE,NYK,Meleek Thomas,meleek thomas,blocks,0.124,0.404,21.426,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Andre Drummond,andre drummond,points,3.162,2.705,13.301,1.0,,,,,,,,,
@@ -286,25 +286,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NYK,CLE,Jordan Clarkson,jordan clarkson,pra,6.226,5.084,9.243,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Jordan Clarkson,jordan clarkson,steals,0.222,0.523,9.243,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Jordan Clarkson,jordan clarkson,blocks,0.117,0.334,9.243,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Josh Hart,josh hart,points,8.717,5.857,31.697,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Josh Hart,josh hart,rebounds,6.199,2.293,31.697,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Josh Hart,josh hart,assists,5.278,3.098,31.697,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Josh Hart,josh hart,threes,1.667,1.729,31.697,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Josh Hart,josh hart,pra,20.2,7.029,31.697,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,Josh Hart,josh hart,points,8.717,5.857,31.697,1.0,,10.5,0.512,0.38,-0.132,UNDER,-106.0,draftkings,0.204
+2026-12-21,NYK,CLE,Josh Hart,josh hart,rebounds,6.199,2.293,31.697,1.0,,7.5,0.439,0.285,-0.154,UNDER,-141.0,betrivers,0.222
+2026-12-21,NYK,CLE,Josh Hart,josh hart,assists,5.278,3.098,31.697,1.0,,5.5,0.518,0.471,-0.047,UNDER,-103.0,betrivers,0.042
+2026-12-21,NYK,CLE,Josh Hart,josh hart,threes,1.667,1.729,31.697,1.0,,1.5,0.501,0.538,0.037,OVER,100.0,betrivers,0.077
+2026-12-21,NYK,CLE,Josh Hart,josh hart,pra,20.2,7.029,31.697,1.0,,24.5,0.486,0.27,-0.215,UNDER,-115.0,betmgm,0.364
 2026-12-21,NYK,CLE,Josh Hart,josh hart,steals,1.139,1.085,31.697,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Josh Hart,josh hart,blocks,0.164,0.383,31.697,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,points,21.71,5.724,33.104,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,rebounds,12.784,2.25,33.104,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,assists,4.292,1.96,33.104,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,threes,1.7,1.078,33.104,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,pra,38.963,6.507,33.104,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,points,21.71,5.724,33.104,1.0,,23.5,0.49,0.377,-0.113,UNDER,-115.0,fanduel,0.164
+2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,rebounds,12.784,2.25,33.104,1.0,,12.5,0.5,0.55,0.051,OVER,-108.0,betrivers,0.06
+2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,assists,4.292,1.96,33.104,1.0,,3.5,0.532,0.657,0.125,OVER,-124.0,betrivers,0.187
+2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,threes,1.7,1.078,33.104,1.0,,1.5,0.533,0.574,0.041,OVER,-125.0,bovada,0.033
+2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,pra,38.963,6.507,33.104,1.0,,40.5,0.486,0.407,-0.08,UNDER,-119.0,betonlineag,0.092
 2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,steals,0.711,1.072,33.104,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Karl-Anthony Towns,karl anthony towns,blocks,0.813,0.925,33.104,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,points,14.511,7.477,32.354,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,rebounds,3.76,2.017,32.354,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,assists,3.487,1.898,32.354,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,threes,2.356,1.756,32.354,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,pra,21.705,8.69,32.354,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,points,14.511,7.477,32.354,1.0,,14.5,0.52,0.501,-0.02,UNDER,100.0,bovada,-0.001
+2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,rebounds,3.76,2.017,32.354,1.0,,3.5,0.483,0.551,0.069,OVER,105.0,betmgm,0.13
+2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,assists,3.487,1.898,32.354,1.0,,3.5,0.455,0.497,0.043,OVER,108.0,betrivers,0.034
+2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,threes,2.356,1.756,32.354,1.0,,1.5,0.591,0.687,0.095,OVER,-162.0,betrivers,0.111
+2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,pra,21.705,8.69,32.354,1.0,,22.5,0.478,0.464,-0.015,UNDER,-120.0,betmgm,-0.017
 2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,steals,1.135,0.885,32.354,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Mikal Bridges,mikal bridges,blocks,0.57,0.977,32.354,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Landry Shamet,landry shamet,points,12.911,5.491,30.004,1.0,,,,,,,,,
@@ -321,18 +321,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NYK,CLE,Jalen Brunson,jalen brunson,pra,34.364,7.118,36.102,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Jalen Brunson,jalen brunson,steals,0.774,0.957,36.102,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Jalen Brunson,jalen brunson,blocks,0.246,0.601,36.102,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,OG Anunoby,og anunoby,points,16.996,4.765,33.569,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,OG Anunoby,og anunoby,rebounds,5.712,3.149,33.569,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,OG Anunoby,og anunoby,assists,2.165,1.76,33.569,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,OG Anunoby,og anunoby,threes,2.51,1.863,33.569,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,OG Anunoby,og anunoby,pra,24.908,7.596,33.569,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,OG Anunoby,og anunoby,points,16.996,4.765,33.569,1.0,,19.5,0.505,0.3,-0.206,UNDER,100.0,fanduel,0.401
+2026-12-21,NYK,CLE,OG Anunoby,og anunoby,rebounds,5.712,3.149,33.569,1.0,,5.5,0.462,0.527,0.065,OVER,110.0,bovada,0.106
+2026-12-21,NYK,CLE,OG Anunoby,og anunoby,assists,2.165,1.76,33.569,1.0,,2.5,0.425,0.425,-0.001,UNDER,-148.0,fanduel,-0.036
+2026-12-21,NYK,CLE,OG Anunoby,og anunoby,threes,2.51,1.863,33.569,1.0,,2.5,0.435,0.502,0.067,OVER,118.0,fanduel,0.095
+2026-12-21,NYK,CLE,OG Anunoby,og anunoby,pra,24.908,7.596,33.569,1.0,,27.5,0.491,0.366,-0.125,UNDER,-118.0,betonlineag,0.17
 2026-12-21,NYK,CLE,OG Anunoby,og anunoby,steals,1.351,1.236,33.569,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,OG Anunoby,og anunoby,blocks,0.873,0.991,33.569,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,points,4.309,5.1,11.147,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,rebounds,0.964,0.994,11.147,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,assists,1.498,1.163,11.147,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,threes,0.95,1.256,11.147,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,pra,6.737,6.245,11.147,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,points,4.309,5.1,11.147,1.0,,8.5,0.506,0.206,-0.3,UNDER,-105.0,bovada,0.551
+2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,rebounds,0.964,0.994,11.147,1.0,,2.5,0.39,0.061,-0.329,UNDER,-185.0,bovada,0.446
+2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,assists,1.498,1.163,11.147,1.0,,3.5,0.556,0.043,-0.514,UNDER,125.0,betonlineag,1.154
+2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,threes,0.95,1.256,11.147,1.0,,1.5,0.497,0.331,-0.167,UNDER,100.0,betmgm,0.339
+2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,pra,6.737,6.245,11.147,1.0,,15.5,0.484,0.08,-0.403,UNDER,-120.0,betonlineag,0.686
 2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,steals,0.214,0.547,11.147,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Jose Alvarado,jose alvarado,blocks,0.158,0.377,11.147,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Miles McBride,miles mcbride,points,6.122,4.634,17.995,1.0,,,,,,,,,
@@ -342,18 +342,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NYK,CLE,Miles McBride,miles mcbride,pra,9.129,5.662,17.995,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Miles McBride,miles mcbride,steals,0.655,0.849,17.995,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Miles McBride,miles mcbride,blocks,0.253,0.5,17.995,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,James Wiseman,james wiseman,points,3.779,3.084,11.167,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,James Wiseman,james wiseman,rebounds,4.401,2.829,11.167,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,James Wiseman,james wiseman,points,3.779,3.084,11.167,1.0,,4.5,0.529,0.408,-0.122,UNDER,100.0,bovada,0.185
+2026-12-21,NYK,CLE,James Wiseman,james wiseman,rebounds,4.401,2.829,11.167,1.0,,4.5,0.457,0.486,0.029,OVER,106.0,draftkings,0.001
 2026-12-21,NYK,CLE,James Wiseman,james wiseman,assists,0.471,0.743,11.167,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,James Wiseman,james wiseman,threes,0.0,0.329,11.167,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,James Wiseman,james wiseman,pra,8.76,5.33,11.167,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,James Wiseman,james wiseman,pra,8.76,5.33,11.167,1.0,,10.5,0.478,0.372,-0.106,UNDER,-125.0,bovada,0.13
 2026-12-21,NYK,CLE,James Wiseman,james wiseman,steals,0.255,0.446,11.167,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,James Wiseman,james wiseman,blocks,0.657,1.13,11.167,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,points,4.219,3.435,12.112,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,rebounds,1.456,1.401,12.112,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,assists,3.339,2.009,12.112,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,threes,0.532,0.799,12.112,1.0,,,,,,,,,
-2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,pra,8.944,4.616,12.112,1.0,,,,,,,,,
+2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,points,4.219,3.435,12.112,1.0,,9.5,0.494,0.062,-0.432,UNDER,-110.0,bovada,0.791
+2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,rebounds,1.456,1.401,12.112,1.0,,2.5,0.578,0.228,-0.35,UNDER,126.0,fanduel,0.744
+2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,assists,3.339,2.009,12.112,1.0,,7.5,0.474,0.019,-0.455,UNDER,-120.0,betmgm,0.798
+2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,threes,0.532,0.799,12.112,1.0,,1.5,0.397,0.113,-0.283,UNDER,-170.0,bovada,0.409
+2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,pra,8.944,4.616,12.112,1.0,,20.5,0.491,0.006,-0.485,UNDER,-113.0,fanduel,0.873
 2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,steals,0.425,0.534,12.112,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Tyler Kolek,tyler kolek,blocks,0.116,0.331,12.112,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Dalton Knecht,dalton knecht,points,2.861,3.574,8.746,1.0,,,,,,,,,
@@ -377,11 +377,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NYK,CLE,Mohamed Diawara,mohamed diawara,pra,6.325,5.181,11.396,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Mohamed Diawara,mohamed diawara,steals,0.156,0.371,11.396,1.0,,,,,,,,,
 2026-12-21,NYK,CLE,Mohamed Diawara,mohamed diawara,blocks,0.278,0.54,11.396,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,points,4.767,4.693,16.58,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,rebounds,5.232,3.143,16.58,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,assists,1.657,1.693,16.58,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,points,4.767,4.693,16.58,1.0,,10.5,0.519,0.111,-0.408,UNDER,105.0,bovada,0.823
+2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,rebounds,5.232,3.143,16.58,1.0,,8.5,0.473,0.149,-0.324,UNDER,-120.0,bovada,0.56
+2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,assists,1.657,1.693,16.58,1.0,,2.5,0.512,0.309,-0.203,UNDER,-105.0,betrivers,0.349
 2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,threes,0.473,0.7,16.58,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,pra,11.625,7.591,16.58,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,pra,11.625,7.591,16.58,1.0,,22.5,0.493,0.076,-0.417,UNDER,-114.0,betonlineag,0.735
 2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,steals,0.214,0.511,16.58,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Nikola Vucevic,nikola vucevic,blocks,0.16,0.402,16.58,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jevon Carter,jevon carter,points,4.66,4.448,13.075,1.0,,,,,,,,,
@@ -391,18 +391,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,ORL,SAC,Jevon Carter,jevon carter,pra,7.117,6.26,13.075,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jevon Carter,jevon carter,steals,0.711,0.992,13.075,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jevon Carter,jevon carter,blocks,0.166,0.368,13.075,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Desmond Bane,desmond bane,points,19.326,4.894,34.054,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Desmond Bane,desmond bane,rebounds,3.419,1.662,34.054,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Desmond Bane,desmond bane,assists,3.34,1.243,34.054,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Desmond Bane,desmond bane,threes,4.112,1.756,34.054,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Desmond Bane,desmond bane,pra,26.114,5.073,34.054,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Desmond Bane,desmond bane,points,19.326,4.894,34.054,1.0,,19.5,0.516,0.486,-0.03,UNDER,-102.0,fanduel,0.018
+2026-12-21,ORL,SAC,Desmond Bane,desmond bane,rebounds,3.419,1.662,34.054,1.0,,3.5,0.507,0.481,-0.027,UNDER,-104.0,draftkings,0.019
+2026-12-21,ORL,SAC,Desmond Bane,desmond bane,assists,3.34,1.243,34.054,1.0,,3.5,0.527,0.449,-0.078,UNDER,110.0,betmgm,0.158
+2026-12-21,ORL,SAC,Desmond Bane,desmond bane,threes,4.112,1.756,34.054,1.0,,3.5,0.545,0.636,0.092,OVER,-125.0,betonlineag,0.145
+2026-12-21,ORL,SAC,Desmond Bane,desmond bane,pra,26.114,5.073,34.054,1.0,,27.5,0.497,0.392,-0.105,UNDER,-112.0,betonlineag,0.15
 2026-12-21,ORL,SAC,Desmond Bane,desmond bane,steals,0.889,1.06,34.054,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Desmond Bane,desmond bane,blocks,0.612,0.701,34.054,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,points,10.924,4.83,30.831,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,rebounds,9.043,2.093,30.831,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,assists,1.41,1.199,30.831,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,points,10.924,4.83,30.831,1.0,,11.5,0.5,0.453,-0.048,UNDER,104.0,fanduel,0.117
+2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,rebounds,9.043,2.093,30.831,1.0,,8.5,0.511,0.602,0.091,OVER,-111.0,betmgm,0.145
+2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,assists,1.41,1.199,30.831,1.0,,1.5,0.486,0.47,-0.016,UNDER,-117.0,draftkings,-0.017
 2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,threes,0.912,0.995,30.831,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,pra,21.289,5.587,30.831,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,pra,21.289,5.587,30.831,1.0,,22.5,0.489,0.414,-0.075,UNDER,-111.0,fanduel,0.114
 2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,steals,0.767,0.858,30.831,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Wendell Carter Jr.,wendell carter,blocks,0.711,0.727,30.831,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jamal Cain,jamal cain,points,2.908,4.471,9.679,1.0,,,,,,,,,
@@ -419,18 +419,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,ORL,SAC,Goga Bitadze,goga bitadze,pra,15.537,6.379,23.06,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Goga Bitadze,goga bitadze,steals,0.244,0.441,23.06,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Goga Bitadze,goga bitadze,blocks,1.404,1.041,23.06,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,points,11.023,7.109,19.099,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,rebounds,3.617,1.697,19.099,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,assists,2.163,1.921,19.099,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,points,11.023,7.109,19.099,1.0,,12.5,0.506,0.418,-0.088,UNDER,-109.0,draftkings,0.117
+2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,rebounds,3.617,1.697,19.099,1.0,,4.5,0.415,0.301,-0.114,UNDER,-163.0,draftkings,0.127
+2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,assists,2.163,1.921,19.099,1.0,,3.5,0.516,0.243,-0.272,UNDER,105.0,betmgm,0.551
 2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,threes,0.813,1.22,19.099,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,pra,16.803,8.481,19.099,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,pra,16.803,8.481,19.099,1.0,,20.5,0.508,0.331,-0.177,UNDER,-108.0,betonlineag,0.288
 2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,steals,0.778,0.902,19.099,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Kevin Porter Jr.,kevin porter,blocks,0.0,0.329,19.099,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,points,15.986,12.099,28.852,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,rebounds,6.207,2.392,28.852,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,assists,4.801,2.4,28.852,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,threes,1.858,1.46,28.852,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,pra,27.021,14.398,28.852,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,points,15.986,12.099,28.852,1.0,,17.5,0.5,0.45,-0.05,UNDER,-108.0,betonlineag,0.059
+2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,rebounds,6.207,2.392,28.852,1.0,,5.5,0.465,0.616,0.151,OVER,115.0,betmgm,0.325
+2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,assists,4.801,2.4,28.852,1.0,,5.5,0.518,0.385,-0.133,UNDER,100.0,bovada,0.229
+2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,threes,1.858,1.46,28.852,1.0,,2.5,0.427,0.33,-0.097,UNDER,-150.0,betrivers,0.116
+2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,pra,27.021,14.398,28.852,1.0,,28.5,0.518,0.459,-0.059,UNDER,100.0,bovada,0.082
 2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,steals,1.326,1.163,28.852,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jalen Suggs,jalen suggs,blocks,0.363,0.546,28.852,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Franz Wagner,franz wagner,points,25.654,7.376,34.642,1.0,,,,,,,,,
@@ -447,18 +447,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,ORL,SAC,Alex Morales,alex morales,pra,3.336,4.57,8.566,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Alex Morales,alex morales,steals,0.171,0.527,8.566,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Alex Morales,alex morales,blocks,0.0,0.329,8.566,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,points,14.123,5.312,30.464,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,rebounds,3.699,2.081,30.464,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,assists,1.535,1.322,30.464,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,threes,3.152,1.614,30.464,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,pra,19.341,7.526,30.464,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,points,14.123,5.312,30.464,1.0,,14.5,0.491,0.472,-0.019,UNDER,-108.0,fanduel,0.017
+2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,rebounds,3.699,2.081,30.464,1.0,,4.5,0.407,0.35,-0.057,UNDER,-165.0,bovada,0.044
+2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,assists,1.535,1.322,30.464,1.0,,1.5,0.513,0.511,-0.002,UNDER,100.0,betmgm,-0.021
+2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,threes,3.152,1.614,30.464,1.0,,3.5,0.399,0.415,0.016,OVER,136.0,betonlineag,-0.021
+2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,pra,19.341,7.526,30.464,1.0,,20.5,0.486,0.439,-0.047,UNDER,-111.0,fanduel,0.067
 2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,steals,0.35,0.643,30.464,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Tristan da Silva,tristan da silva,blocks,0.15,0.35,30.464,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Anthony Black,anthony black,points,11.641,6.964,30.599,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Anthony Black,anthony black,rebounds,5.109,2.195,30.599,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Anthony Black,anthony black,assists,4.919,2.256,30.599,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Anthony Black,anthony black,threes,1.264,1.523,30.599,1.0,,,,,,,,,
-2026-12-21,ORL,SAC,Anthony Black,anthony black,pra,21.716,8.818,30.599,1.0,,,,,,,,,
+2026-12-21,ORL,SAC,Anthony Black,anthony black,points,11.641,6.964,30.599,1.0,,13.5,0.51,0.395,-0.115,UNDER,-105.0,betmgm,0.182
+2026-12-21,ORL,SAC,Anthony Black,anthony black,rebounds,5.109,2.195,30.599,1.0,,4.5,0.504,0.609,0.106,OVER,-105.0,betmgm,0.19
+2026-12-21,ORL,SAC,Anthony Black,anthony black,assists,4.919,2.256,30.599,1.0,,4.5,0.473,0.574,0.101,OVER,105.0,bovada,0.176
+2026-12-21,ORL,SAC,Anthony Black,anthony black,threes,1.264,1.523,30.599,1.0,,1.5,0.414,0.438,0.025,OVER,130.0,bovada,0.008
+2026-12-21,ORL,SAC,Anthony Black,anthony black,pra,21.716,8.818,30.599,1.0,,23.5,0.479,0.42,-0.059,UNDER,-123.0,betonlineag,0.052
 2026-12-21,ORL,SAC,Anthony Black,anthony black,steals,1.522,1.379,30.599,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Anthony Black,anthony black,blocks,0.726,0.714,30.599,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jase Richardson,jase richardson,points,3.878,2.995,11.648,1.0,,,,,,,,,
@@ -468,11 +468,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,ORL,SAC,Jase Richardson,jase richardson,pra,6.322,4.685,11.648,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jase Richardson,jase richardson,steals,0.602,0.646,11.648,1.0,,,,,,,,,
 2026-12-21,ORL,SAC,Jase Richardson,jase richardson,blocks,0.313,0.694,11.648,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Zach LaVine,zach lavine,points,18.156,5.611,31.885,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Zach LaVine,zach lavine,rebounds,3.784,1.887,31.885,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Zach LaVine,zach lavine,assists,2.239,1.613,31.885,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,Zach LaVine,zach lavine,points,18.156,5.611,31.885,1.0,,17.5,0.484,0.547,0.062,OVER,-105.0,betmgm,0.067
+2026-12-21,SAC,ORL,Zach LaVine,zach lavine,rebounds,3.784,1.887,31.885,1.0,,3.5,0.423,0.56,0.137,OVER,132.0,fanduel,0.299
+2026-12-21,SAC,ORL,Zach LaVine,zach lavine,assists,2.239,1.613,31.885,1.0,,2.5,0.395,0.436,0.041,OVER,165.0,bovada,0.155
 2026-12-21,SAC,ORL,Zach LaVine,zach lavine,threes,2.952,1.394,31.885,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Zach LaVine,zach lavine,pra,24.177,6.261,31.885,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,Zach LaVine,zach lavine,pra,24.177,6.261,31.885,1.0,,22.5,0.509,0.606,0.097,OVER,-112.0,betrivers,0.146
 2026-12-21,SAC,ORL,Zach LaVine,zach lavine,steals,1.053,0.891,31.885,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Zach LaVine,zach lavine,blocks,0.65,0.727,31.885,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Gabe Vincent,gabe vincent,points,3.954,4.257,13.417,1.0,,,,,,,,,
@@ -482,18 +482,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,SAC,ORL,Gabe Vincent,gabe vincent,pra,6.305,4.433,13.417,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Gabe Vincent,gabe vincent,steals,0.533,0.801,13.417,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Gabe Vincent,gabe vincent,blocks,0.111,0.33,13.417,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,points,13.49,7.056,30.197,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,rebounds,11.928,4.109,30.197,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,assists,3.555,2.291,30.197,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,points,13.49,7.056,30.197,1.0,,12.5,0.481,0.556,0.075,OVER,102.0,draftkings,0.123
+2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,rebounds,11.928,4.109,30.197,1.0,,11.5,0.49,0.542,0.052,OVER,-105.0,betmgm,0.057
+2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,assists,3.555,2.291,30.197,1.0,,3.5,0.539,0.51,-0.029,UNDER,115.0,betonlineag,0.054
 2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,threes,0.134,0.349,30.197,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,pra,29.065,10.735,30.197,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,pra,29.065,10.735,30.197,1.0,,28.5,0.475,0.521,0.046,OVER,105.0,bovada,0.068
 2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,steals,0.485,0.706,30.197,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Domantas Sabonis,domantas sabonis,blocks,0.35,0.622,30.197,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,points,14.584,6.996,35.503,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,rebounds,4.383,2.418,35.503,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,points,14.584,6.996,35.503,1.0,,13.5,0.487,0.562,0.074,OVER,100.0,bovada,0.123
+2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,rebounds,4.383,2.418,35.503,1.0,,4.5,0.435,0.481,0.046,OVER,121.0,draftkings,0.062
 2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,assists,2.233,1.573,35.503,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,threes,2.276,1.355,35.503,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,pra,21.209,8.706,35.503,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,threes,2.276,1.355,35.503,1.0,,1.5,0.566,0.717,0.151,OVER,-146.0,fanduel,0.207
+2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,pra,21.209,8.706,35.503,1.0,,19.5,0.518,0.578,0.06,OVER,-122.0,betonlineag,0.051
 2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,steals,0.742,0.827,35.503,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,De'Andre Hunter,de andre hunter,blocks,0.312,0.472,35.503,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Malik Monk,malik monk,points,7.136,5.406,15.053,1.0,,,,,,,,,
@@ -517,8 +517,8 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,SAC,ORL,Leaky Black,leaky black,pra,7.047,5.42,15.962,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Leaky Black,leaky black,steals,1.149,1.352,15.962,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Leaky Black,leaky black,blocks,0.607,0.85,15.962,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,points,9.684,5.536,24.008,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,rebounds,5.607,3.132,24.008,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,points,9.684,5.536,24.008,1.0,,10.5,0.489,0.441,-0.048,UNDER,-110.0,betmgm,0.066
+2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,rebounds,5.607,3.132,24.008,1.0,,7.5,0.457,0.273,-0.185,UNDER,-135.0,betmgm,0.266
 2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,assists,1.118,1.057,24.008,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,threes,0.27,0.454,24.008,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Precious Achiuwa,precious achiuwa,pra,16.46,8.371,24.008,1.0,,,,,,,,,
@@ -559,18 +559,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,SAC,ORL,Emanuel Sharp,emanuel sharp,pra,7.288,5.061,16.573,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Emanuel Sharp,emanuel sharp,steals,0.83,0.637,16.573,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Emanuel Sharp,emanuel sharp,blocks,0.352,0.487,16.573,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,points,22.976,7.552,36.571,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,rebounds,3.464,1.835,36.571,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,assists,7.375,2.982,36.571,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,threes,2.724,1.993,36.571,1.0,,,,,,,,,
-2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,pra,33.701,8.719,36.571,1.0,,,,,,,,,
+2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,points,22.976,7.552,36.571,1.0,,23.5,0.468,0.472,0.005,OVER,110.0,bovada,-0.008
+2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,rebounds,3.464,1.835,36.571,1.0,,3.5,0.436,0.492,0.056,OVER,122.0,fanduel,0.093
+2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,assists,7.375,2.982,36.571,1.0,,6.5,0.483,0.615,0.133,OVER,101.0,draftkings,0.237
+2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,threes,2.724,1.993,36.571,1.0,,2.5,0.498,0.545,0.047,OVER,-110.0,betmgm,0.04
+2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,pra,33.701,8.719,36.571,1.0,,32.5,0.493,0.555,0.061,OVER,-110.0,betonlineag,0.059
 2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,steals,0.768,0.783,36.571,1.0,,,,,,,,,
 2026-12-21,SAC,ORL,Darius Acuff Jr.,darius acuff,blocks,0.33,0.648,36.571,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Julius Randle,julius randle,points,23.285,5.295,35.034,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Julius Randle,julius randle,rebounds,6.678,2.458,35.034,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Julius Randle,julius randle,assists,4.0,1.956,35.034,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Julius Randle,julius randle,threes,1.892,1.141,35.034,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Julius Randle,julius randle,pra,33.926,5.155,35.034,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Julius Randle,julius randle,points,23.285,5.295,35.034,1.0,,24.5,0.501,0.409,-0.092,UNDER,-110.0,betmgm,0.128
+2026-12-21,BKN,POR,Julius Randle,julius randle,rebounds,6.678,2.458,35.034,1.0,,6.5,0.556,0.529,-0.027,UNDER,125.0,bovada,0.06
+2026-12-21,BKN,POR,Julius Randle,julius randle,assists,4.0,1.956,35.034,1.0,,4.5,0.493,0.399,-0.093,UNDER,-110.0,betmgm,0.147
+2026-12-21,BKN,POR,Julius Randle,julius randle,threes,1.892,1.141,35.034,1.0,,1.5,0.54,0.634,0.095,OVER,-130.0,bovada,0.122
+2026-12-21,BKN,POR,Julius Randle,julius randle,pra,33.926,5.155,35.034,1.0,,36.5,0.497,0.309,-0.188,UNDER,-108.0,fanduel,0.331
 2026-12-21,BKN,POR,Julius Randle,julius randle,steals,1.164,1.203,35.034,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Julius Randle,julius randle,blocks,0.047,0.329,35.034,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Moritz Wagner,moritz wagner,points,7.701,4.75,14.935,1.0,,,,,,,,,
@@ -580,10 +580,10 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,BKN,POR,Moritz Wagner,moritz wagner,pra,12.259,6.633,14.935,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Moritz Wagner,moritz wagner,steals,0.837,0.83,14.935,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Moritz Wagner,moritz wagner,blocks,0.141,0.352,14.935,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Jordan Poole,jordan poole,points,10.466,6.896,19.9,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Jordan Poole,jordan poole,points,10.466,6.896,19.9,1.0,,12.5,0.491,0.384,-0.107,UNDER,-115.0,fanduel,0.152
 2026-12-21,BKN,POR,Jordan Poole,jordan poole,rebounds,1.575,1.145,19.9,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Jordan Poole,jordan poole,assists,1.899,1.631,19.9,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Jordan Poole,jordan poole,threes,1.842,1.154,19.9,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Jordan Poole,jordan poole,assists,1.899,1.631,19.9,1.0,,2.5,0.588,0.356,-0.232,UNDER,130.0,bovada,0.481
+2026-12-21,BKN,POR,Jordan Poole,jordan poole,threes,1.842,1.154,19.9,1.0,,1.5,0.576,0.617,0.041,OVER,-155.0,draftkings,0.015
 2026-12-21,BKN,POR,Jordan Poole,jordan poole,pra,13.93,7.631,19.9,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Jordan Poole,jordan poole,steals,0.622,0.748,19.9,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Jordan Poole,jordan poole,blocks,0.168,0.377,19.9,1.0,,,,,,,,,
@@ -601,11 +601,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,BKN,POR,Day'Ron Sharpe,day ron sharpe,pra,21.519,6.397,27.39,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Day'Ron Sharpe,day ron sharpe,steals,1.551,1.106,27.39,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Day'Ron Sharpe,day ron sharpe,blocks,1.249,0.899,27.39,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Keon Ellis,keon ellis,points,3.643,3.306,17.241,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Keon Ellis,keon ellis,rebounds,1.508,1.408,17.241,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Keon Ellis,keon ellis,assists,1.269,1.5,17.241,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Keon Ellis,keon ellis,threes,0.695,0.832,17.241,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Keon Ellis,keon ellis,pra,6.436,4.7,17.241,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Keon Ellis,keon ellis,points,3.643,3.306,17.241,1.0,,7.5,0.48,0.122,-0.358,UNDER,-115.0,betrivers,0.642
+2026-12-21,BKN,POR,Keon Ellis,keon ellis,rebounds,1.508,1.408,17.241,1.0,,2.5,0.5,0.241,-0.259,UNDER,100.0,bovada,0.519
+2026-12-21,BKN,POR,Keon Ellis,keon ellis,assists,1.269,1.5,17.241,1.0,,1.5,0.607,0.439,-0.168,UNDER,140.0,bovada,0.347
+2026-12-21,BKN,POR,Keon Ellis,keon ellis,threes,0.695,0.832,17.241,1.0,,1.5,0.432,0.166,-0.266,UNDER,-145.0,betmgm,0.408
+2026-12-21,BKN,POR,Keon Ellis,keon ellis,pra,6.436,4.7,17.241,1.0,,11.5,0.535,0.141,-0.394,UNDER,110.0,bovada,0.805
 2026-12-21,BKN,POR,Keon Ellis,keon ellis,steals,0.847,1.002,17.241,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Keon Ellis,keon ellis,blocks,0.203,0.614,17.241,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Grant Nelson,grant nelson,points,3.138,2.138,14.988,1.0,,,,,,,,,
@@ -615,11 +615,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,BKN,POR,Grant Nelson,grant nelson,pra,8.506,2.547,14.988,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Grant Nelson,grant nelson,steals,0.524,0.519,14.988,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Grant Nelson,grant nelson,blocks,0.764,0.592,14.988,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Noah Clowney,noah clowney,points,8.36,5.989,23.775,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Noah Clowney,noah clowney,rebounds,3.668,2.105,23.775,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Noah Clowney,noah clowney,assists,1.293,1.055,23.775,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Noah Clowney,noah clowney,threes,1.35,1.113,23.775,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Noah Clowney,noah clowney,pra,13.3,7.101,23.775,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Noah Clowney,noah clowney,points,8.36,5.989,23.775,1.0,,10.5,0.507,0.36,-0.147,UNDER,-110.0,betmgm,0.221
+2026-12-21,BKN,POR,Noah Clowney,noah clowney,rebounds,3.668,2.105,23.775,1.0,,4.5,0.558,0.346,-0.211,UNDER,116.0,fanduel,0.412
+2026-12-21,BKN,POR,Noah Clowney,noah clowney,assists,1.293,1.055,23.775,1.0,,1.5,0.491,0.422,-0.068,UNDER,-115.0,bovada,0.08
+2026-12-21,BKN,POR,Noah Clowney,noah clowney,threes,1.35,1.113,23.775,1.0,,1.5,0.461,0.447,-0.014,UNDER,-125.0,betmgm,-0.004
+2026-12-21,BKN,POR,Noah Clowney,noah clowney,pra,13.3,7.101,23.775,1.0,,17.5,0.502,0.277,-0.225,UNDER,100.0,betonlineag,0.446
 2026-12-21,BKN,POR,Noah Clowney,noah clowney,steals,0.37,0.544,23.775,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Noah Clowney,noah clowney,blocks,0.744,0.818,23.775,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Mikel Brown Jr.,mikel brown,points,16.992,6.495,28.441,1.0,,,,,,,,,
@@ -629,11 +629,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,BKN,POR,Mikel Brown Jr.,mikel brown,pra,23.484,7.883,28.441,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Mikel Brown Jr.,mikel brown,steals,0.969,0.859,28.441,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Mikel Brown Jr.,mikel brown,blocks,0.074,0.329,28.441,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Danny Wolf,danny wolf,points,8.69,6.356,24.402,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Danny Wolf,danny wolf,rebounds,5.545,3.344,24.402,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Danny Wolf,danny wolf,assists,2.047,1.421,24.402,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Danny Wolf,danny wolf,threes,1.967,1.749,24.402,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Danny Wolf,danny wolf,pra,16.28,9.978,24.402,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Danny Wolf,danny wolf,points,8.69,6.356,24.402,1.0,,9.5,0.487,0.449,-0.037,UNDER,-114.0,betonlineag,0.034
+2026-12-21,BKN,POR,Danny Wolf,danny wolf,rebounds,5.545,3.344,24.402,1.0,,5.5,0.54,0.505,-0.034,UNDER,114.0,draftkings,0.059
+2026-12-21,BKN,POR,Danny Wolf,danny wolf,assists,2.047,1.421,24.402,1.0,,2.5,0.507,0.375,-0.132,UNDER,-108.0,betonlineag,0.204
+2026-12-21,BKN,POR,Danny Wolf,danny wolf,threes,1.967,1.749,24.402,1.0,,1.5,0.509,0.605,0.096,OVER,-110.0,betmgm,0.156
+2026-12-21,BKN,POR,Danny Wolf,danny wolf,pra,16.28,9.978,24.402,1.0,,18.5,0.486,0.412,-0.074,UNDER,-114.0,draftkings,0.104
 2026-12-21,BKN,POR,Danny Wolf,danny wolf,steals,0.712,0.981,24.402,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Danny Wolf,danny wolf,blocks,0.546,0.927,24.402,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Chaney Johnson,chaney johnson,points,3.23,3.474,12.101,1.0,,,,,,,,,
@@ -643,18 +643,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,BKN,POR,Chaney Johnson,chaney johnson,pra,5.822,4.848,12.101,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Chaney Johnson,chaney johnson,steals,0.439,0.638,12.101,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Chaney Johnson,chaney johnson,blocks,0.439,0.66,12.101,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Egor Demin,egor demin,points,11.561,6.136,21.887,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Egor Demin,egor demin,rebounds,2.192,1.935,21.887,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Egor Demin,egor demin,assists,2.963,1.31,21.887,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Egor Demin,egor demin,threes,1.99,1.764,21.887,1.0,,,,,,,,,
-2026-12-21,BKN,POR,Egor Demin,egor demin,pra,16.735,7.548,21.887,1.0,,,,,,,,,
+2026-12-21,BKN,POR,Egor Demin,egor demin,points,11.561,6.136,21.887,1.0,,14.5,0.502,0.316,-0.186,UNDER,100.0,betonlineag,0.368
+2026-12-21,BKN,POR,Egor Demin,egor demin,rebounds,2.192,1.935,21.887,1.0,,2.5,0.591,0.437,-0.154,UNDER,136.0,fanduel,0.329
+2026-12-21,BKN,POR,Egor Demin,egor demin,assists,2.963,1.31,21.887,1.0,,3.5,0.534,0.341,-0.194,UNDER,110.0,betonlineag,0.384
+2026-12-21,BKN,POR,Egor Demin,egor demin,threes,1.99,1.764,21.887,1.0,,2.5,0.447,0.386,-0.061,UNDER,-135.0,betmgm,0.068
+2026-12-21,BKN,POR,Egor Demin,egor demin,pra,16.735,7.548,21.887,1.0,,21.5,0.497,0.264,-0.233,UNDER,-113.0,fanduel,0.387
 2026-12-21,BKN,POR,Egor Demin,egor demin,steals,1.177,0.807,21.887,1.0,,,,,,,,,
 2026-12-21,BKN,POR,Egor Demin,egor demin,blocks,0.383,0.607,21.887,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,points,13.333,4.853,29.625,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,rebounds,4.178,2.525,29.625,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,assists,4.736,2.65,29.625,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,threes,2.129,1.334,29.625,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,pra,22.219,5.522,29.625,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,points,13.333,4.853,29.625,1.0,,13.5,0.477,0.486,0.01,OVER,106.0,fanduel,0.002
+2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,rebounds,4.178,2.525,29.625,1.0,,3.5,0.583,0.606,0.023,OVER,-162.0,fanduel,-0.02
+2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,assists,4.736,2.65,29.625,1.0,,3.5,0.575,0.679,0.105,OVER,-156.0,fanduel,0.115
+2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,threes,2.129,1.334,29.625,1.0,,1.5,0.605,0.681,0.076,OVER,-174.0,fanduel,0.073
+2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,pra,22.219,5.522,29.625,1.0,,21.5,0.497,0.552,0.055,OVER,-106.0,fanduel,0.072
 2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,steals,1.292,1.282,29.625,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Jrue Holiday,jrue holiday,blocks,0.219,0.426,29.625,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Robert Williams III,robert williams,points,5.336,4.419,16.72,1.0,,,,,,,,,
@@ -671,28 +671,28 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,POR,BKN,Micah Potter,micah potter,pra,5.546,4.782,8.842,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Micah Potter,micah potter,steals,0.187,0.396,8.842,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Micah Potter,micah potter,blocks,0.17,0.39,8.842,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Ja Morant,ja morant,points,19.497,6.453,32.189,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Ja Morant,ja morant,rebounds,3.062,1.94,32.189,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Ja Morant,ja morant,assists,5.506,3.887,32.189,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Ja Morant,ja morant,threes,1.801,1.282,32.189,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Ja Morant,ja morant,pra,27.93,8.907,32.189,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Ja Morant,ja morant,points,19.497,6.453,32.189,1.0,,19.5,0.498,0.5,0.002,OVER,-112.0,betrivers,-0.054
+2026-12-21,POR,BKN,Ja Morant,ja morant,rebounds,3.062,1.94,32.189,1.0,,3.5,0.445,0.411,-0.034,UNDER,-125.0,betmgm,0.061
+2026-12-21,POR,BKN,Ja Morant,ja morant,assists,5.506,3.887,32.189,1.0,,6.5,0.47,0.399,-0.071,UNDER,-115.0,betmgm,0.123
+2026-12-21,POR,BKN,Ja Morant,ja morant,threes,1.801,1.282,32.189,1.0,,1.5,0.494,0.593,0.099,OVER,100.0,fanduel,0.186
+2026-12-21,POR,BKN,Ja Morant,ja morant,pra,27.93,8.907,32.189,1.0,,29.5,0.496,0.43,-0.066,UNDER,-112.0,betonlineag,0.079
 2026-12-21,POR,BKN,Ja Morant,ja morant,steals,1.19,0.873,32.189,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Ja Morant,ja morant,blocks,0.126,0.348,32.189,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Toumani Camara,toumani camara,points,14.313,6.679,34.242,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Toumani Camara,toumani camara,rebounds,4.49,1.779,34.242,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Toumani Camara,toumani camara,points,14.313,6.679,34.242,1.0,,13.5,0.494,0.548,0.054,OVER,104.0,betrivers,0.119
+2026-12-21,POR,BKN,Toumani Camara,toumani camara,rebounds,4.49,1.779,34.242,1.0,,4.5,0.515,0.498,-0.017,UNDER,105.0,betmgm,0.03
 2026-12-21,POR,BKN,Toumani Camara,toumani camara,assists,1.577,1.155,34.242,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Toumani Camara,toumani camara,threes,3.262,2.178,34.242,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Toumani Camara,toumani camara,pra,20.359,6.994,34.242,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Toumani Camara,toumani camara,threes,3.262,2.178,34.242,1.0,,2.5,0.552,0.637,0.085,OVER,-132.0,fanduel,0.119
+2026-12-21,POR,BKN,Toumani Camara,toumani camara,pra,20.359,6.994,34.242,1.0,,19.5,0.5,0.549,0.049,OVER,-113.0,fanduel,0.035
 2026-12-21,POR,BKN,Toumani Camara,toumani camara,steals,1.004,1.154,34.242,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Toumani Camara,toumani camara,blocks,0.648,1.002,34.242,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Deni Avdija,deni avdija,points,23.0,5.867,34.311,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Deni Avdija,deni avdija,rebounds,7.609,3.244,34.311,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Deni Avdija,deni avdija,assists,6.46,2.861,34.311,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Deni Avdija,deni avdija,threes,2.097,1.493,34.311,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Deni Avdija,deni avdija,pra,37.038,7.431,34.311,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Deni Avdija,deni avdija,points,23.0,5.867,34.311,1.0,,24.5,0.49,0.399,-0.09,UNDER,-111.0,draftkings,0.142
+2026-12-21,POR,BKN,Deni Avdija,deni avdija,rebounds,7.609,3.244,34.311,1.0,,7.5,0.464,0.513,0.049,OVER,114.0,fanduel,0.099
+2026-12-21,POR,BKN,Deni Avdija,deni avdija,assists,6.46,2.861,34.311,1.0,,5.5,0.548,0.631,0.083,OVER,-128.0,fanduel,0.125
+2026-12-21,POR,BKN,Deni Avdija,deni avdija,threes,2.097,1.493,34.311,1.0,,1.5,0.602,0.655,0.053,OVER,-175.0,betmgm,0.03
+2026-12-21,POR,BKN,Deni Avdija,deni avdija,pra,37.038,7.431,34.311,1.0,,38.5,0.489,0.422,-0.067,UNDER,-118.0,betonlineag,0.068
 2026-12-21,POR,BKN,Deni Avdija,deni avdija,steals,1.04,1.06,34.311,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Deni Avdija,deni avdija,blocks,0.567,0.804,34.311,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Scoot Henderson,scoot henderson,points,13.286,6.354,26.734,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Scoot Henderson,scoot henderson,points,13.286,6.354,26.734,1.0,,11.5,0.493,0.611,0.118,OVER,-108.0,fanduel,0.176
 2026-12-21,POR,BKN,Scoot Henderson,scoot henderson,rebounds,2.805,1.572,26.734,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Scoot Henderson,scoot henderson,assists,2.469,1.471,26.734,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Scoot Henderson,scoot henderson,threes,1.972,1.486,26.734,1.0,,,,,,,,,
@@ -720,18 +720,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,POR,BKN,Sidy Cissoko,sidy cissoko,pra,12.48,5.586,25.492,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Sidy Cissoko,sidy cissoko,steals,0.873,0.846,25.492,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Sidy Cissoko,sidy cissoko,blocks,0.351,0.751,25.492,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,points,10.394,4.724,29.099,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,rebounds,10.245,2.84,29.099,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,assists,2.31,1.166,29.099,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,threes,0.535,0.89,29.099,1.0,,,,,,,,,
-2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,pra,23.154,6.907,29.099,1.0,,,,,,,,,
+2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,points,10.394,4.724,29.099,1.0,,10.5,0.495,0.491,-0.004,UNDER,-112.0,draftkings,-0.037
+2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,rebounds,10.245,2.84,29.099,1.0,,10.5,0.552,0.464,-0.087,UNDER,112.0,fanduel,0.136
+2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,assists,2.31,1.166,29.099,1.0,,2.5,0.381,0.435,0.054,OVER,154.0,fanduel,0.105
+2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,threes,0.535,0.89,29.099,1.0,,0.5,0.512,0.516,0.004,OVER,-114.0,betonlineag,-0.032
+2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,pra,23.154,6.907,29.099,1.0,,23.5,0.516,0.48,-0.036,UNDER,-102.0,fanduel,0.03
 2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,steals,0.591,0.552,29.099,1.0,,,,,,,,,
 2026-12-21,POR,BKN,Donovan Clingan,donovan clingan,blocks,1.837,1.775,29.099,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Klay Thompson,klay thompson,points,14.093,6.05,25.207,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Klay Thompson,klay thompson,rebounds,2.331,1.514,25.207,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Klay Thompson,klay thompson,assists,2.223,1.735,25.207,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Klay Thompson,klay thompson,threes,3.249,1.763,25.207,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Klay Thompson,klay thompson,pra,18.63,6.426,25.207,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Klay Thompson,klay thompson,points,14.093,6.05,25.207,1.0,,13.5,0.493,0.539,0.046,OVER,-105.0,betmgm,0.052
+2026-12-21,MIA,CHI,Klay Thompson,klay thompson,rebounds,2.331,1.514,25.207,1.0,,2.5,0.393,0.456,0.063,OVER,145.0,betrivers,0.116
+2026-12-21,MIA,CHI,Klay Thompson,klay thompson,assists,2.223,1.735,25.207,1.0,,2.5,0.398,0.436,0.039,OVER,141.0,betonlineag,0.052
+2026-12-21,MIA,CHI,Klay Thompson,klay thompson,threes,3.249,1.763,25.207,1.0,,3.5,0.441,0.443,0.002,OVER,124.0,fanduel,-0.007
+2026-12-21,MIA,CHI,Klay Thompson,klay thompson,pra,18.63,6.426,25.207,1.0,,17.5,0.514,0.57,0.056,OVER,-115.0,fanduel,0.065
 2026-12-21,MIA,CHI,Klay Thompson,klay thompson,steals,0.456,0.71,25.207,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Klay Thompson,klay thompson,blocks,0.728,0.804,25.207,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Tim Hardaway Jr.,tim hardaway,points,4.682,4.868,13.534,1.0,,,,,,,,,
@@ -741,11 +741,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIA,CHI,Tim Hardaway Jr.,tim hardaway,pra,6.962,6.519,13.534,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Tim Hardaway Jr.,tim hardaway,steals,0.277,0.459,13.534,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Tim Hardaway Jr.,tim hardaway,blocks,0.186,0.587,13.534,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,points,27.249,6.636,32.399,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,rebounds,13.271,4.425,32.399,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,assists,5.659,2.353,32.399,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,points,27.249,6.636,32.399,1.0,,28.5,0.51,0.425,-0.085,UNDER,-105.0,betmgm,0.122
+2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,rebounds,13.271,4.425,32.399,1.0,,12.5,0.498,0.569,0.071,OVER,-108.0,draftkings,0.096
+2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,assists,5.659,2.353,32.399,1.0,,5.5,0.485,0.527,0.042,OVER,105.0,bovada,0.08
 2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,threes,0.449,0.629,32.399,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,pra,46.189,6.919,32.399,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,pra,46.189,6.919,32.399,1.0,,47.5,0.492,0.425,-0.067,UNDER,-114.0,betrivers,0.08
 2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,steals,1.218,0.882,32.399,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Giannis Antetokounmpo,giannis antetokounmpo,blocks,1.813,1.63,32.399,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Andrew Wiggins,andrew wiggins,points,7.899,3.692,22.229,1.0,,,,,,,,,
@@ -755,10 +755,10 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIA,CHI,Andrew Wiggins,andrew wiggins,pra,11.765,4.877,22.229,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Andrew Wiggins,andrew wiggins,steals,0.92,0.958,22.229,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Andrew Wiggins,andrew wiggins,blocks,0.631,0.802,22.229,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bobby Portis,bobby portis,points,6.918,3.663,17.029,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bobby Portis,bobby portis,rebounds,5.435,2.637,17.029,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Bobby Portis,bobby portis,points,6.918,3.663,17.029,1.0,,6.5,0.541,0.545,0.005,OVER,-120.0,fanduel,-0.0
+2026-12-21,MIA,CHI,Bobby Portis,bobby portis,rebounds,5.435,2.637,17.029,1.0,,4.5,0.523,0.639,0.115,OVER,-125.0,bovada,0.149
 2026-12-21,MIA,CHI,Bobby Portis,bobby portis,assists,0.86,0.986,17.029,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bobby Portis,bobby portis,threes,1.231,1.022,17.029,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Bobby Portis,bobby portis,threes,1.231,1.022,17.029,1.0,,1.5,0.374,0.396,0.022,OVER,152.0,betonlineag,-0.002
 2026-12-21,MIA,CHI,Bobby Portis,bobby portis,pra,13.222,5.078,17.029,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Bobby Portis,bobby portis,steals,0.56,0.797,17.029,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Bobby Portis,bobby portis,blocks,0.336,0.501,17.029,1.0,,,,,,,,,
@@ -769,11 +769,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIA,CHI,Simone Fontecchio,simone fontecchio,pra,6.788,6.119,9.577,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Simone Fontecchio,simone fontecchio,steals,0.079,0.329,9.577,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Simone Fontecchio,simone fontecchio,blocks,0.311,0.473,9.577,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,points,21.814,7.935,33.827,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,rebounds,9.329,4.133,33.827,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,assists,3.289,2.688,33.827,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,threes,1.29,0.98,33.827,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,pra,34.43,9.84,33.827,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,points,21.814,7.935,33.827,1.0,,19.5,0.523,0.615,0.091,OVER,-121.0,draftkings,0.123
+2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,rebounds,9.329,4.133,33.827,1.0,,9.5,0.459,0.483,0.024,OVER,114.0,fanduel,0.035
+2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,assists,3.289,2.688,33.827,1.0,,3.5,0.445,0.469,0.023,OVER,116.0,draftkings,0.012
+2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,threes,1.29,0.98,33.827,1.0,,1.5,0.395,0.415,0.02,OVER,143.0,betrivers,0.009
+2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,pra,34.43,9.84,33.827,1.0,,32.5,0.503,0.578,0.075,OVER,-113.0,draftkings,0.089
 2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,steals,1.406,0.934,33.827,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Bam Adebayo,bam adebayo,blocks,0.816,0.827,33.827,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Dru Smith,dru smith,points,2.105,2.286,11.945,1.0,,,,,,,,,
@@ -783,11 +783,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIA,CHI,Dru Smith,dru smith,pra,5.436,4.909,11.945,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Dru Smith,dru smith,steals,1.126,1.87,11.945,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Dru Smith,dru smith,blocks,0.092,0.329,11.945,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,points,14.448,4.414,35.086,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,rebounds,2.997,1.657,35.086,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,assists,9.163,2.921,35.086,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,threes,1.596,1.342,35.086,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,pra,26.615,5.97,35.086,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,points,14.448,4.414,35.086,1.0,,13.5,0.515,0.585,0.07,OVER,-120.0,betmgm,0.072
+2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,rebounds,2.997,1.657,35.086,1.0,,2.5,0.525,0.618,0.093,OVER,-120.0,fanduel,0.133
+2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,assists,9.163,2.921,35.086,1.0,,8.5,0.498,0.59,0.091,OVER,-110.0,betonlineag,0.126
+2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,threes,1.596,1.342,35.086,1.0,,1.5,0.541,0.529,-0.012,UNDER,110.0,bovada,-0.01
+2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,pra,26.615,5.97,35.086,1.0,,25.5,0.494,0.574,0.08,OVER,-110.0,betonlineag,0.096
 2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,steals,1.176,1.003,35.086,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Davion Mitchell,davion mitchell,blocks,0.46,0.561,35.086,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Myron Gardner,myron gardner,points,3.367,3.753,12.429,1.0,,,,,,,,,
@@ -797,11 +797,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIA,CHI,Myron Gardner,myron gardner,pra,6.502,5.018,12.429,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Myron Gardner,myron gardner,steals,0.286,0.655,12.429,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Myron Gardner,myron gardner,blocks,0.45,0.585,12.429,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,points,10.762,5.028,27.471,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,rebounds,3.048,1.76,27.471,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,assists,2.807,1.679,27.471,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,threes,0.994,0.93,27.471,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,pra,16.612,6.527,27.471,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,points,10.762,5.028,27.471,1.0,,11.5,0.47,0.442,-0.028,UNDER,-126.0,draftkings,0.002
+2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,rebounds,3.048,1.76,27.471,1.0,,3.5,0.417,0.399,-0.018,UNDER,-155.0,betmgm,-0.011
+2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,assists,2.807,1.679,27.471,1.0,,2.5,0.577,0.572,-0.004,UNDER,125.0,betonlineag,-0.038
+2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,threes,0.994,0.93,27.471,1.0,,0.5,0.634,0.702,0.068,OVER,-196.0,betonlineag,0.061
+2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,pra,16.612,6.527,27.471,1.0,,17.5,0.492,0.446,-0.046,UNDER,-114.0,draftkings,0.04
 2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,steals,0.972,1.066,27.471,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Pelle Larsson,pelle larsson,blocks,0.134,0.341,27.471,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Nikola Jovic,nikola jovic,points,6.98,5.443,15.796,1.0,,,,,,,,,
@@ -811,18 +811,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIA,CHI,Nikola Jovic,nikola jovic,pra,12.446,8.023,15.796,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Nikola Jovic,nikola jovic,steals,0.202,0.409,15.796,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Nikola Jovic,nikola jovic,blocks,0.359,0.487,15.796,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,points,9.821,5.168,22.516,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,points,9.821,5.168,22.516,1.0,,8.5,0.521,0.601,0.08,OVER,-120.0,betmgm,0.102
 2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,rebounds,1.759,1.629,22.516,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,assists,1.448,1.05,22.516,1.0,,,,,,,,,
-2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,threes,2.183,1.376,22.516,1.0,,,,,,,,,
+2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,threes,2.183,1.376,22.516,1.0,,1.5,0.558,0.69,0.132,OVER,-135.0,bovada,0.202
 2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,pra,13.016,5.75,22.516,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,steals,0.854,0.818,22.516,1.0,,,,,,,,,
 2026-12-21,MIA,CHI,Ryan Conwell,ryan conwell,blocks,0.115,0.329,22.516,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Norman Powell,norman powell,points,20.805,7.009,29.102,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Norman Powell,norman powell,rebounds,2.626,1.36,29.102,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Norman Powell,norman powell,assists,2.083,1.583,29.102,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Norman Powell,norman powell,threes,2.555,1.653,29.102,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Norman Powell,norman powell,pra,25.55,7.874,29.102,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Norman Powell,norman powell,points,20.805,7.009,29.102,1.0,,22.5,0.471,0.404,-0.066,UNDER,-121.0,betrivers,0.088
+2026-12-21,CHI,MIA,Norman Powell,norman powell,rebounds,2.626,1.36,29.102,1.0,,2.5,0.547,0.537,-0.01,UNDER,114.0,fanduel,-0.009
+2026-12-21,CHI,MIA,Norman Powell,norman powell,assists,2.083,1.583,29.102,1.0,,2.5,0.401,0.396,-0.005,UNDER,-162.0,fanduel,-0.023
+2026-12-21,CHI,MIA,Norman Powell,norman powell,threes,2.555,1.653,29.102,1.0,,2.5,0.527,0.513,-0.013,UNDER,104.0,fanduel,-0.007
+2026-12-21,CHI,MIA,Norman Powell,norman powell,pra,25.55,7.874,29.102,1.0,,27.5,0.488,0.402,-0.086,UNDER,-115.0,betmgm,0.118
 2026-12-21,CHI,MIA,Norman Powell,norman powell,steals,0.957,1.059,29.102,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Norman Powell,norman powell,blocks,0.175,0.526,29.102,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Buddy Hield,buddy hield,points,11.076,6.486,20.175,1.0,,,,,,,,,
@@ -839,18 +839,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHI,MIA,Zach Collins,zach collins,pra,7.58,3.655,11.816,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Zach Collins,zach collins,steals,0.149,0.374,11.816,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Zach Collins,zach collins,blocks,0.309,0.617,11.816,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Nic Claxton,nic claxton,points,7.831,3.725,21.19,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Nic Claxton,nic claxton,rebounds,4.487,1.531,21.19,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Nic Claxton,nic claxton,assists,1.174,1.08,21.19,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Nic Claxton,nic claxton,points,7.831,3.725,21.19,1.0,,9.5,0.507,0.327,-0.18,UNDER,-102.0,draftkings,0.333
+2026-12-21,CHI,MIA,Nic Claxton,nic claxton,rebounds,4.487,1.531,21.19,1.0,,5.5,0.555,0.254,-0.301,UNDER,114.0,fanduel,0.596
+2026-12-21,CHI,MIA,Nic Claxton,nic claxton,assists,1.174,1.08,21.19,1.0,,1.5,0.554,0.382,-0.172,UNDER,120.0,bovada,0.361
 2026-12-21,CHI,MIA,Nic Claxton,nic claxton,threes,0.0,0.329,21.19,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Nic Claxton,nic claxton,pra,13.486,3.685,21.19,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Nic Claxton,nic claxton,pra,13.486,3.685,21.19,1.0,,17.5,0.504,0.138,-0.366,UNDER,-108.0,draftkings,0.66
 2026-12-21,CHI,MIA,Nic Claxton,nic claxton,steals,0.474,0.592,21.19,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Nic Claxton,nic claxton,blocks,0.689,0.992,21.19,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Tre Jones,tre jones,points,13.994,4.329,20.826,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Tre Jones,tre jones,rebounds,2.278,1.522,20.826,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Tre Jones,tre jones,assists,5.242,2.784,20.826,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Tre Jones,tre jones,threes,0.268,0.449,20.826,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Tre Jones,tre jones,pra,21.526,5.252,20.826,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Tre Jones,tre jones,points,13.994,4.329,20.826,1.0,,12.5,0.483,0.635,0.152,OVER,-104.0,fanduel,0.246
+2026-12-21,CHI,MIA,Tre Jones,tre jones,rebounds,2.278,1.522,20.826,1.0,,2.5,0.443,0.442,-0.001,UNDER,-140.0,betmgm,-0.044
+2026-12-21,CHI,MIA,Tre Jones,tre jones,assists,5.242,2.784,20.826,1.0,,4.5,0.489,0.605,0.116,OVER,-102.0,fanduel,0.198
+2026-12-21,CHI,MIA,Tre Jones,tre jones,threes,0.268,0.449,20.826,1.0,,0.5,0.354,0.303,-0.051,UNDER,-220.0,betmgm,0.014
+2026-12-21,CHI,MIA,Tre Jones,tre jones,pra,21.526,5.252,20.826,1.0,,19.5,0.491,0.65,0.159,OVER,-105.0,betmgm,0.269
 2026-12-21,CHI,MIA,Tre Jones,tre jones,steals,0.883,0.997,20.826,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Tre Jones,tre jones,blocks,0.179,0.463,20.826,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jalen Smith,jalen smith,points,12.203,6.785,25.927,1.0,,,,,,,,,
@@ -860,18 +860,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHI,MIA,Jalen Smith,jalen smith,pra,22.174,7.08,25.927,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jalen Smith,jalen smith,steals,0.665,0.907,25.927,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jalen Smith,jalen smith,blocks,0.72,0.896,25.927,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Patrick Williams,patrick williams,points,6.519,3.678,20.382,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Patrick Williams,patrick williams,rebounds,3.053,2.138,20.382,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Patrick Williams,patrick williams,points,6.519,3.678,20.382,1.0,,6.5,0.49,0.502,0.012,OVER,100.0,bovada,0.004
+2026-12-21,CHI,MIA,Patrick Williams,patrick williams,rebounds,3.053,2.138,20.382,1.0,,3.5,0.413,0.417,0.004,OVER,145.0,bovada,0.022
 2026-12-21,CHI,MIA,Patrick Williams,patrick williams,assists,1.701,1.657,20.382,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Patrick Williams,patrick williams,threes,1.337,0.965,20.382,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Patrick Williams,patrick williams,threes,1.337,0.965,20.382,1.0,,1.5,0.35,0.433,0.083,OVER,175.0,bovada,0.19
 2026-12-21,CHI,MIA,Patrick Williams,patrick williams,pra,11.27,5.419,20.382,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Patrick Williams,patrick williams,steals,0.789,0.723,20.382,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Patrick Williams,patrick williams,blocks,0.606,0.925,20.382,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,points,9.07,5.449,27.134,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,rebounds,3.289,2.023,27.134,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,assists,2.027,1.456,27.134,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,threes,1.252,1.293,27.134,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,pra,14.387,6.451,27.134,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,points,9.07,5.449,27.134,1.0,,9.5,0.482,0.469,-0.013,UNDER,-115.0,betmgm,-0.006
+2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,rebounds,3.289,2.023,27.134,1.0,,3.5,0.404,0.458,0.055,OVER,139.0,betonlineag,0.096
+2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,assists,2.027,1.456,27.134,1.0,,1.5,0.524,0.641,0.117,OVER,-123.0,betonlineag,0.163
+2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,threes,1.252,1.293,27.134,1.0,,1.5,0.419,0.424,0.004,OVER,130.0,betrivers,-0.025
+2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,pra,14.387,6.451,27.134,1.0,,14.5,0.486,0.493,0.007,OVER,102.0,betrivers,-0.004
 2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,steals,1.127,1.324,27.134,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Isaac Okoro,isaac okoro,blocks,0.303,0.676,27.134,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jordan Hawkins,jordan hawkins,points,7.145,7.065,15.183,1.0,,,,,,,,,
@@ -881,11 +881,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHI,MIA,Jordan Hawkins,jordan hawkins,pra,9.68,8.06,15.183,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jordan Hawkins,jordan hawkins,steals,0.577,1.034,15.183,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jordan Hawkins,jordan hawkins,blocks,0.13,0.361,15.183,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,points,16.359,5.446,28.23,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,rebounds,4.452,1.871,28.23,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,assists,1.889,1.627,28.23,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,threes,2.383,1.245,28.23,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,pra,22.715,6.261,28.23,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,points,16.359,5.446,28.23,1.0,,15.5,0.499,0.563,0.063,OVER,-111.0,betonlineag,0.07
+2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,rebounds,4.452,1.871,28.23,1.0,,4.5,0.57,0.49,-0.08,UNDER,124.0,fanduel,0.143
+2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,assists,1.889,1.627,28.23,1.0,,1.5,0.532,0.594,0.063,OVER,-125.0,bovada,0.07
+2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,threes,2.383,1.245,28.23,1.0,,2.5,0.393,0.463,0.07,OVER,142.0,fanduel,0.12
+2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,pra,22.715,6.261,28.23,1.0,,22.5,0.502,0.514,0.012,OVER,-114.0,betonlineag,-0.036
 2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,steals,0.381,0.709,28.23,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Matas Buzelis,matas buzelis,blocks,1.322,1.059,28.23,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Dailyn Swain,dailyn swain,points,3.683,3.962,10.085,1.0,,,,,,,,,
@@ -895,11 +895,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHI,MIA,Dailyn Swain,dailyn swain,pra,6.649,5.337,10.085,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Dailyn Swain,dailyn swain,steals,0.417,0.67,10.085,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Dailyn Swain,dailyn swain,blocks,0.127,0.369,10.085,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Josh Giddey,josh giddey,points,10.585,5.565,28.695,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Josh Giddey,josh giddey,rebounds,7.076,3.56,28.695,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Josh Giddey,josh giddey,assists,8.674,3.939,28.695,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Josh Giddey,josh giddey,threes,1.141,0.937,28.695,1.0,,,,,,,,,
-2026-12-21,CHI,MIA,Josh Giddey,josh giddey,pra,26.305,10.373,28.695,1.0,,,,,,,,,
+2026-12-21,CHI,MIA,Josh Giddey,josh giddey,points,10.585,5.565,28.695,1.0,,11.5,0.496,0.435,-0.061,UNDER,-108.0,draftkings,0.089
+2026-12-21,CHI,MIA,Josh Giddey,josh giddey,rebounds,7.076,3.56,28.695,1.0,,6.5,0.518,0.564,0.046,OVER,-120.0,betmgm,0.035
+2026-12-21,CHI,MIA,Josh Giddey,josh giddey,assists,8.674,3.939,28.695,1.0,,7.5,0.545,0.617,0.072,OVER,-135.0,bovada,0.074
+2026-12-21,CHI,MIA,Josh Giddey,josh giddey,threes,1.141,0.937,28.695,1.0,,1.5,0.419,0.351,-0.068,UNDER,-156.0,fanduel,0.065
+2026-12-21,CHI,MIA,Josh Giddey,josh giddey,pra,26.305,10.373,28.695,1.0,,26.5,0.498,0.492,-0.006,UNDER,-109.0,draftkings,-0.027
 2026-12-21,CHI,MIA,Josh Giddey,josh giddey,steals,0.568,0.656,28.695,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Josh Giddey,josh giddey,blocks,0.389,0.754,28.695,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Jaylin Sellers,jaylin sellers,points,6.748,5.332,12.745,1.0,,,,,,,,,
@@ -923,11 +923,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,CHI,MIA,Noa Essengue,noa essengue,pra,9.799,4.175,14.051,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Noa Essengue,noa essengue,steals,0.677,0.898,14.051,1.0,,,,,,,,,
 2026-12-21,CHI,MIA,Noa Essengue,noa essengue,blocks,0.104,0.329,14.051,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,points,9.377,3.929,30.954,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,rebounds,9.116,3.364,30.954,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,assists,2.285,1.71,30.954,1.0,,,,,,,,,
+2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,points,9.377,3.929,30.954,1.0,,10.5,0.476,0.387,-0.089,UNDER,-125.0,betmgm,0.103
+2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,rebounds,9.116,3.364,30.954,1.0,,11.5,0.469,0.239,-0.23,UNDER,-125.0,betmgm,0.369
+2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,assists,2.285,1.71,30.954,1.0,,1.5,0.596,0.677,0.081,OVER,-165.0,betmgm,0.087
 2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,threes,0.0,0.329,30.954,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,pra,20.822,6.359,30.954,1.0,,,,,,,,,
+2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,pra,20.822,6.359,30.954,1.0,,23.5,0.51,0.337,-0.173,UNDER,-105.0,bovada,0.295
 2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,steals,0.619,0.895,30.954,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Rudy Gobert,rudy gobert,blocks,1.154,1.164,30.954,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Trey Lyles,trey lyles,points,8.488,5.59,22.446,1.0,,,,,,,,,
@@ -937,18 +937,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIN,PHX,Trey Lyles,trey lyles,pra,15.139,7.434,22.446,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Trey Lyles,trey lyles,steals,0.482,0.774,22.446,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Trey Lyles,trey lyles,blocks,0.506,0.759,22.446,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,points,18.916,7.693,35.452,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,rebounds,4.149,2.504,35.452,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,assists,3.505,2.293,35.452,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,threes,2.178,1.634,35.452,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,pra,26.544,10.087,35.452,1.0,,,,,,,,,
+2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,points,18.916,7.693,35.452,1.0,,18.5,0.518,0.522,0.003,OVER,-117.0,draftkings,-0.033
+2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,rebounds,4.149,2.504,35.452,1.0,,4.5,0.436,0.444,0.008,OVER,120.0,betrivers,-0.023
+2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,assists,3.505,2.293,35.452,1.0,,3.5,0.559,0.501,-0.058,UNDER,117.0,betonlineag,0.083
+2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,threes,2.178,1.634,35.452,1.0,,2.5,0.397,0.422,0.025,OVER,145.0,bovada,0.033
+2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,pra,26.544,10.087,35.452,1.0,,27.5,0.491,0.462,-0.029,UNDER,-115.0,fanduel,0.005
 2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,steals,1.22,0.99,35.452,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Ayo Dosunmu,ayo dosunmu,blocks,0.496,0.77,35.452,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,points,17.01,7.286,35.223,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,rebounds,6.835,2.969,35.223,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,assists,4.243,1.827,35.223,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,threes,1.554,1.217,35.223,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,pra,28.091,9.631,35.223,1.0,,,,,,,,,
+2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,points,17.01,7.286,35.223,1.0,,16.5,0.513,0.528,0.015,OVER,-118.0,draftkings,-0.025
+2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,rebounds,6.835,2.969,35.223,1.0,,5.5,0.536,0.673,0.137,OVER,-128.0,fanduel,0.2
+2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,assists,4.243,1.827,35.223,1.0,,3.5,0.554,0.658,0.103,OVER,-142.0,fanduel,0.121
+2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,threes,1.554,1.217,35.223,1.0,,1.5,0.443,0.518,0.074,OVER,120.0,bovada,0.139
+2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,pra,28.091,9.631,35.223,1.0,,27.5,0.483,0.524,0.041,OVER,-105.0,betonlineag,0.024
 2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,steals,1.681,1.513,35.223,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Jaden McDaniels,jaden mcdaniels,blocks,0.854,0.862,35.223,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Jaylen Clark,jaylen clark,points,4.601,3.122,14.172,1.0,,,,,,,,,
@@ -958,11 +958,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIN,PHX,Jaylen Clark,jaylen clark,pra,7.603,4.639,14.172,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Jaylen Clark,jaylen clark,steals,0.84,0.828,14.172,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Jaylen Clark,jaylen clark,blocks,0.105,0.329,14.172,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,points,19.309,6.883,30.492,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,rebounds,4.514,2.354,30.492,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,assists,6.824,3.999,30.492,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,threes,3.533,1.91,30.492,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,pra,30.628,8.817,30.492,1.0,,,,,,,,,
+2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,points,19.309,6.883,30.492,1.0,,21.5,0.515,0.375,-0.14,UNDER,-104.0,fanduel,0.226
+2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,rebounds,4.514,2.354,30.492,1.0,,4.5,0.518,0.502,-0.016,UNDER,100.0,bovada,-0.005
+2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,assists,6.824,3.999,30.492,1.0,,7.5,0.438,0.433,-0.005,UNDER,-143.0,betrivers,-0.036
+2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,threes,3.533,1.91,30.492,1.0,,3.5,0.539,0.507,-0.032,UNDER,120.0,betmgm,0.085
+2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,pra,30.628,8.817,30.492,1.0,,33.5,0.516,0.372,-0.143,UNDER,-102.0,fanduel,0.243
 2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,steals,1.144,1.062,30.492,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,LaMelo Ball,lamelo ball,blocks,0.157,0.379,30.492,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Terrence Shannon Jr.,terrence shannon,points,14.255,5.983,26.174,1.0,,,,,,,,,
@@ -972,11 +972,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIN,PHX,Terrence Shannon Jr.,terrence shannon,pra,19.82,6.559,26.174,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Terrence Shannon Jr.,terrence shannon,steals,0.615,0.968,26.174,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Terrence Shannon Jr.,terrence shannon,blocks,0.016,0.329,26.174,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,points,15.358,5.813,33.109,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,rebounds,5.377,2.148,33.109,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,assists,2.266,1.319,33.109,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,threes,1.843,1.316,33.109,1.0,,,,,,,,,
-2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,pra,22.995,7.477,33.109,1.0,,,,,,,,,
+2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,points,15.358,5.813,33.109,1.0,,15.5,0.482,0.49,0.009,OVER,100.0,fanduel,-0.02
+2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,rebounds,5.377,2.148,33.109,1.0,,5.5,0.486,0.477,-0.008,UNDER,-115.0,betrivers,-0.022
+2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,assists,2.266,1.319,33.109,1.0,,2.5,0.405,0.43,0.025,OVER,140.0,bovada,0.031
+2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,threes,1.843,1.316,33.109,1.0,,1.5,0.445,0.603,0.158,OVER,120.0,betonlineag,0.326
+2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,pra,22.995,7.477,33.109,1.0,,22.5,0.516,0.526,0.01,OVER,-119.0,draftkings,-0.031
 2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,steals,0.645,0.868,33.109,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Jonathan Kuminga,jonathan kuminga,blocks,0.461,0.811,33.109,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Bones Hyland,bones hyland,points,15.599,7.82,21.702,1.0,,,,,,,,,
@@ -1000,11 +1000,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIN,PHX,Joan Beringer,joan beringer,pra,12.137,9.269,18.054,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Joan Beringer,joan beringer,steals,0.668,0.928,18.054,1.0,,,,,,,,,
 2026-12-21,MIN,PHX,Joan Beringer,joan beringer,blocks,1.57,1.308,18.054,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Devin Booker,devin booker,points,28.233,7.367,35.918,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Devin Booker,devin booker,rebounds,3.347,2.753,35.918,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Devin Booker,devin booker,assists,4.659,1.763,35.918,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Devin Booker,devin booker,threes,2.36,1.623,35.918,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Devin Booker,devin booker,pra,36.016,8.702,35.918,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Devin Booker,devin booker,points,28.233,7.367,35.918,1.0,,28.5,0.503,0.486,-0.018,UNDER,-108.0,draftkings,-0.009
+2026-12-21,PHX,MIN,Devin Booker,devin booker,rebounds,3.347,2.753,35.918,1.0,,3.5,0.427,0.478,0.051,OVER,125.0,betrivers,0.075
+2026-12-21,PHX,MIN,Devin Booker,devin booker,assists,4.659,1.763,35.918,1.0,,4.5,0.544,0.536,-0.008,UNDER,110.0,bovada,-0.025
+2026-12-21,PHX,MIN,Devin Booker,devin booker,threes,2.36,1.623,35.918,1.0,,2.5,0.452,0.466,0.013,OVER,114.0,fanduel,-0.004
+2026-12-21,PHX,MIN,Devin Booker,devin booker,pra,36.016,8.702,35.918,1.0,,36.5,0.513,0.478,-0.036,UNDER,-104.0,betonlineag,0.024
 2026-12-21,PHX,MIN,Devin Booker,devin booker,steals,1.066,0.994,35.918,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Devin Booker,devin booker,blocks,0.125,0.331,35.918,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Dillon Brooks,dillon brooks,points,19.294,9.136,28.485,1.0,,,,,,,,,
@@ -1014,11 +1014,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHX,MIN,Dillon Brooks,dillon brooks,pra,24.069,9.456,28.485,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Dillon Brooks,dillon brooks,steals,0.635,0.742,28.485,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Dillon Brooks,dillon brooks,blocks,0.03,0.329,28.485,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,points,11.384,5.059,27.006,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,rebounds,3.735,1.93,27.006,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,assists,3.246,1.806,27.006,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,threes,0.869,0.567,27.006,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,pra,18.374,7.117,27.006,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,points,11.384,5.059,27.006,1.0,,14.5,0.469,0.269,-0.2,UNDER,-123.0,betonlineag,0.325
+2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,rebounds,3.735,1.93,27.006,1.0,,4.5,0.416,0.346,-0.071,UNDER,-148.0,fanduel,0.096
+2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,assists,3.246,1.806,27.006,1.0,,4.5,0.425,0.244,-0.181,UNDER,-148.0,betrivers,0.267
+2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,threes,0.869,0.567,27.006,1.0,,1.5,0.344,0.133,-0.211,UNDER,-212.0,draftkings,0.276
+2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,pra,18.374,7.117,27.006,1.0,,22.5,0.499,0.281,-0.218,UNDER,-104.0,fanduel,0.41
 2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,steals,1.015,1.095,27.006,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Dejounte Murray,dejounte murray,blocks,0.203,0.621,27.006,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Luke Kennard,luke kennard,points,5.949,4.721,17.041,1.0,,,,,,,,,
@@ -1028,18 +1028,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHX,MIN,Luke Kennard,luke kennard,pra,8.766,6.458,17.041,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Luke Kennard,luke kennard,steals,0.459,0.508,17.041,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Luke Kennard,luke kennard,blocks,0.0,0.329,17.041,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Miles Bridges,miles bridges,points,16.215,5.903,29.828,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Miles Bridges,miles bridges,rebounds,6.104,2.114,29.828,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Miles Bridges,miles bridges,assists,2.475,1.467,29.828,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Miles Bridges,miles bridges,threes,1.882,0.926,29.828,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Miles Bridges,miles bridges,pra,24.763,6.458,29.828,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Miles Bridges,miles bridges,points,16.215,5.903,29.828,1.0,,15.5,0.489,0.548,0.059,OVER,-102.0,draftkings,0.086
+2026-12-21,PHX,MIN,Miles Bridges,miles bridges,rebounds,6.104,2.114,29.828,1.0,,6.5,0.451,0.426,-0.025,UNDER,-132.0,fanduel,0.009
+2026-12-21,PHX,MIN,Miles Bridges,miles bridges,assists,2.475,1.467,29.828,1.0,,2.5,0.466,0.493,0.027,OVER,105.0,betrivers,0.011
+2026-12-21,PHX,MIN,Miles Bridges,miles bridges,threes,1.882,0.926,29.828,1.0,,1.5,0.521,0.66,0.139,OVER,-114.0,betrivers,0.239
+2026-12-21,PHX,MIN,Miles Bridges,miles bridges,pra,24.763,6.458,29.828,1.0,,24.5,0.496,0.516,0.02,OVER,-105.0,bovada,0.008
 2026-12-21,PHX,MIN,Miles Bridges,miles bridges,steals,0.987,0.889,29.828,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Miles Bridges,miles bridges,blocks,0.307,0.572,29.828,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,points,7.409,4.905,21.68,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,rebounds,4.236,2.298,21.68,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,assists,2.627,2.198,21.68,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,threes,1.566,1.461,21.68,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,pra,14.337,6.262,21.68,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,points,7.409,4.905,21.68,1.0,,7.5,0.512,0.493,-0.02,UNDER,105.0,bovada,0.04
+2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,rebounds,4.236,2.298,21.68,1.0,,4.5,0.523,0.454,-0.069,UNDER,100.0,bovada,0.091
+2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,assists,2.627,2.198,21.68,1.0,,2.5,0.457,0.523,0.066,OVER,117.0,draftkings,0.135
+2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,threes,1.566,1.461,21.68,1.0,,1.5,0.497,0.518,0.021,OVER,-102.0,fanduel,0.026
+2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,pra,14.337,6.262,21.68,1.0,,15.5,0.486,0.426,-0.059,UNDER,-117.0,draftkings,0.064
 2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,steals,1.166,0.861,21.68,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Jordan Goodwin,jordan goodwin,blocks,0.347,0.62,21.68,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Collin Gillespie,collin gillespie,points,11.531,7.092,26.603,1.0,,,,,,,,,
@@ -1063,18 +1063,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,PHX,MIN,Oso Ighodaro,oso ighodaro,pra,12.248,4.649,22.442,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Oso Ighodaro,oso ighodaro,steals,0.893,1.232,22.442,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Oso Ighodaro,oso ighodaro,blocks,0.722,0.911,22.442,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,points,3.544,3.156,17.193,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,rebounds,4.073,2.023,17.193,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,points,3.544,3.156,17.193,1.0,,5.5,0.478,0.268,-0.21,UNDER,-117.0,betrivers,0.358
+2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,rebounds,4.073,2.023,17.193,1.0,,4.5,0.478,0.416,-0.061,UNDER,-122.0,fanduel,0.062
 2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,assists,1.197,0.884,17.193,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,threes,0.516,0.695,17.193,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,pra,8.893,4.61,17.193,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,steals,0.693,0.798,17.193,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Ryan Dunn,ryan dunn,blocks,0.302,0.502,17.193,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,points,8.365,4.338,21.416,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,rebounds,6.969,2.677,21.416,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,points,8.365,4.338,21.416,1.0,,8.5,0.489,0.488,-0.002,UNDER,-115.0,betmgm,-0.042
+2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,rebounds,6.969,2.677,21.416,1.0,,7.5,0.444,0.421,-0.023,UNDER,-141.0,draftkings,-0.011
 2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,assists,0.742,1.098,21.416,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,threes,0.018,0.329,21.416,1.0,,,,,,,,,
-2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,pra,16.137,6.468,21.416,1.0,,,,,,,,,
+2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,threes,0.018,0.329,21.416,1.0,,0.5,0.132,0.071,-0.06,UNDER,-1020.0,draftkings,0.02
+2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,pra,16.137,6.468,21.416,1.0,,16.5,0.501,0.478,-0.023,UNDER,-113.0,draftkings,-0.015
 2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,steals,0.504,0.773,21.416,1.0,,,,,,,,,
 2026-12-21,PHX,MIN,Khaman Maluach,khaman maluach,blocks,0.838,0.909,21.416,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,DeAndre Jordan,deandre jordan,points,3.976,3.367,14.685,1.0,,,,,,,,,
@@ -1098,22 +1098,22 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NOP,MEM,Herbert Jones,herbert jones,pra,8.724,5.49,23.949,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Herbert Jones,herbert jones,steals,1.45,1.326,23.949,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Herbert Jones,herbert jones,blocks,0.253,0.489,23.949,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,points,18.89,6.941,33.605,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,rebounds,6.583,3.186,33.605,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,assists,1.951,1.368,33.605,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,threes,3.056,1.724,33.605,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,pra,27.383,8.413,33.605,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,points,18.89,6.941,33.605,1.0,,17.5,0.495,0.579,0.085,OVER,-106.0,fanduel,0.126
+2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,rebounds,6.583,3.186,33.605,1.0,,6.5,0.442,0.51,0.068,OVER,115.0,betmgm,0.097
+2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,assists,1.951,1.368,33.605,1.0,,1.5,0.564,0.629,0.065,OVER,-140.0,betmgm,0.079
+2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,threes,3.056,1.724,33.605,1.0,,2.5,0.564,0.626,0.063,OVER,-140.0,fanduel,0.074
+2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,pra,27.383,8.413,33.605,1.0,,25.5,0.504,0.589,0.084,OVER,-114.0,betonlineag,0.105
 2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,steals,0.808,0.669,33.605,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Michael Porter Jr.,michael porter,blocks,0.425,0.575,33.605,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Zion Williamson,zion williamson,points,22.869,5.117,34.987,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Zion Williamson,zion williamson,rebounds,5.471,2.199,34.987,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Zion Williamson,zion williamson,assists,3.106,1.589,34.987,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Zion Williamson,zion williamson,points,22.869,5.117,34.987,1.0,,21.5,0.513,0.605,0.092,OVER,-115.0,betonlineag,0.132
+2026-12-21,NOP,MEM,Zion Williamson,zion williamson,rebounds,5.471,2.199,34.987,1.0,,5.5,0.468,0.495,0.027,OVER,102.0,fanduel,-0.001
+2026-12-21,NOP,MEM,Zion Williamson,zion williamson,assists,3.106,1.589,34.987,1.0,,3.5,0.41,0.402,-0.008,UNDER,-164.0,draftkings,-0.038
 2026-12-21,NOP,MEM,Zion Williamson,zion williamson,threes,0.587,0.82,34.987,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Zion Williamson,zion williamson,pra,31.393,6.833,34.987,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Zion Williamson,zion williamson,pra,31.393,6.833,34.987,1.0,,30.5,0.506,0.552,0.046,OVER,-114.0,betonlineag,0.036
 2026-12-21,NOP,MEM,Zion Williamson,zion williamson,steals,1.017,1.253,34.987,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Zion Williamson,zion williamson,blocks,1.261,1.3,34.987,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,points,12.117,6.397,27.382,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,rebounds,3.988,1.893,27.382,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,points,12.117,6.397,27.382,1.0,,12.5,0.519,0.476,-0.043,UNDER,-102.0,draftkings,0.037
+2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,rebounds,3.988,1.893,27.382,1.0,,3.5,0.533,0.602,0.069,OVER,-120.0,betmgm,0.103
 2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,assists,2.074,1.544,27.382,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,threes,1.831,1.276,27.382,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Saddiq Bey,saddiq bey,pra,18.165,7.62,27.382,1.0,,,,,,,,,
@@ -1126,11 +1126,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NOP,MEM,Trendon Watford,trendon watford,pra,9.244,3.639,16.592,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Trendon Watford,trendon watford,steals,0.513,0.76,16.592,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Trendon Watford,trendon watford,blocks,0.42,0.506,16.592,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jalen Green,jalen green,points,14.578,5.982,28.866,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jalen Green,jalen green,rebounds,3.746,1.646,28.866,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jalen Green,jalen green,assists,3.281,2.034,28.866,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jalen Green,jalen green,threes,1.564,1.298,28.866,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jalen Green,jalen green,pra,21.593,7.613,28.866,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Jalen Green,jalen green,points,14.578,5.982,28.866,1.0,,16.5,0.493,0.374,-0.119,UNDER,-110.0,bovada,0.195
+2026-12-21,NOP,MEM,Jalen Green,jalen green,rebounds,3.746,1.646,28.866,1.0,,3.5,0.547,0.559,0.012,OVER,-135.0,betmgm,-0.026
+2026-12-21,NOP,MEM,Jalen Green,jalen green,assists,3.281,2.034,28.866,1.0,,3.5,0.457,0.457,0.0,OVER,110.0,betmgm,-0.04
+2026-12-21,NOP,MEM,Jalen Green,jalen green,threes,1.564,1.298,28.866,1.0,,1.5,0.507,0.52,0.013,OVER,-106.0,betrivers,0.01
+2026-12-21,NOP,MEM,Jalen Green,jalen green,pra,21.593,7.613,28.866,1.0,,23.5,0.51,0.401,-0.109,UNDER,105.0,bovada,0.228
 2026-12-21,NOP,MEM,Jalen Green,jalen green,steals,1.164,0.824,28.866,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Jalen Green,jalen green,blocks,0.395,0.553,28.866,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Bryce McGowens,bryce mcgowens,points,7.527,7.169,16.582,1.0,,,,,,,,,
@@ -1147,11 +1147,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NOP,MEM,Bennedict Mathurin,bennedict mathurin,pra,6.273,5.469,13.698,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Bennedict Mathurin,bennedict mathurin,steals,0.267,0.461,13.698,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Bennedict Mathurin,bennedict mathurin,blocks,0.0,0.329,13.698,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Derik Queen,derik queen,points,10.454,4.631,21.526,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Derik Queen,derik queen,rebounds,6.904,3.049,21.526,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Derik Queen,derik queen,assists,1.845,1.471,21.526,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Derik Queen,derik queen,points,10.454,4.631,21.526,1.0,,10.5,0.513,0.496,-0.017,UNDER,-102.0,fanduel,-0.002
+2026-12-21,NOP,MEM,Derik Queen,derik queen,rebounds,6.904,3.049,21.526,1.0,,6.5,0.518,0.553,0.035,OVER,-120.0,betmgm,0.013
+2026-12-21,NOP,MEM,Derik Queen,derik queen,assists,1.845,1.471,21.526,1.0,,2.5,0.53,0.328,-0.202,UNDER,-103.0,betrivers,0.324
 2026-12-21,NOP,MEM,Derik Queen,derik queen,threes,0.309,0.826,21.526,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Derik Queen,derik queen,pra,19.213,7.064,21.526,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Derik Queen,derik queen,pra,19.213,7.064,21.526,1.0,,20.5,0.507,0.428,-0.079,UNDER,-113.0,betrivers,0.079
 2026-12-21,NOP,MEM,Derik Queen,derik queen,steals,0.867,0.673,21.526,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Derik Queen,derik queen,blocks,1.26,0.892,21.526,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Karlo Matkovic,karlo matkovic,points,4.012,5.413,14.431,1.0,,,,,,,,,
@@ -1161,18 +1161,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,NOP,MEM,Karlo Matkovic,karlo matkovic,pra,7.521,6.955,14.431,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Karlo Matkovic,karlo matkovic,steals,0.352,0.709,14.431,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Karlo Matkovic,karlo matkovic,blocks,0.417,0.502,14.431,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Yves Missi,yves missi,points,5.577,2.956,19.79,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Yves Missi,yves missi,rebounds,6.953,3.741,19.79,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Yves Missi,yves missi,points,5.577,2.956,19.79,1.0,,5.5,0.5,0.51,0.011,OVER,-109.0,betrivers,-0.021
+2026-12-21,NOP,MEM,Yves Missi,yves missi,rebounds,6.953,3.741,19.79,1.0,,6.5,0.451,0.548,0.097,OVER,124.0,fanduel,0.228
 2026-12-21,NOP,MEM,Yves Missi,yves missi,assists,1.107,1.328,19.79,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Yves Missi,yves missi,threes,0.0,0.329,19.79,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Yves Missi,yves missi,pra,13.666,6.108,19.79,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Yves Missi,yves missi,steals,0.311,0.75,19.79,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Yves Missi,yves missi,blocks,1.033,0.885,19.79,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,points,13.53,5.755,31.651,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,rebounds,4.176,2.149,31.651,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,assists,4.814,2.417,31.651,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,threes,1.075,0.978,31.651,1.0,,,,,,,,,
-2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,pra,22.541,7.804,31.651,1.0,,,,,,,,,
+2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,points,13.53,5.755,31.651,1.0,,14.5,0.506,0.433,-0.073,UNDER,-103.0,draftkings,0.117
+2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,rebounds,4.176,2.149,31.651,1.0,,4.5,0.438,0.44,0.002,OVER,126.0,fanduel,-0.005
+2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,assists,4.814,2.417,31.651,1.0,,4.5,0.537,0.552,0.015,OVER,-128.0,betonlineag,-0.017
+2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,threes,1.075,0.978,31.651,1.0,,1.5,0.396,0.332,-0.064,UNDER,-170.0,bovada,0.061
+2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,pra,22.541,7.804,31.651,1.0,,24.5,0.496,0.401,-0.096,UNDER,-115.0,betmgm,0.12
 2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,steals,0.967,1.547,31.651,1.0,,,,,,,,,
 2026-12-21,NOP,MEM,Jeremiah Fears,jeremiah fears,blocks,0.513,0.808,31.651,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Jerami Grant,jerami grant,points,11.242,4.921,20.909,1.0,,,,,,,,,
@@ -1203,11 +1203,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MEM,NOP,Isaiah Stewart,isaiah stewart,pra,16.041,5.582,19.475,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Isaiah Stewart,isaiah stewart,steals,0.202,0.406,19.475,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Isaiah Stewart,isaiah stewart,blocks,1.292,1.1,19.475,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cam Spencer,cam spencer,points,16.759,6.473,29.345,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cam Spencer,cam spencer,rebounds,3.956,2.231,29.345,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cam Spencer,cam spencer,assists,6.464,2.495,29.345,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cam Spencer,cam spencer,threes,2.343,1.427,29.345,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cam Spencer,cam spencer,pra,27.329,6.967,29.345,1.0,,,,,,,,,
+2026-12-21,MEM,NOP,Cam Spencer,cam spencer,points,16.759,6.473,29.345,1.0,,17.5,0.492,0.454,-0.037,UNDER,-116.0,draftkings,0.016
+2026-12-21,MEM,NOP,Cam Spencer,cam spencer,rebounds,3.956,2.231,29.345,1.0,,3.5,0.486,0.581,0.095,OVER,110.0,betmgm,0.22
+2026-12-21,MEM,NOP,Cam Spencer,cam spencer,assists,6.464,2.495,29.345,1.0,,7.5,0.439,0.339,-0.1,UNDER,-141.0,betonlineag,0.13
+2026-12-21,MEM,NOP,Cam Spencer,cam spencer,threes,2.343,1.427,29.345,1.0,,2.5,0.493,0.456,-0.036,UNDER,-109.0,draftkings,0.043
+2026-12-21,MEM,NOP,Cam Spencer,cam spencer,pra,27.329,6.967,29.345,1.0,,28.5,0.488,0.433,-0.055,UNDER,-118.0,draftkings,0.047
 2026-12-21,MEM,NOP,Cam Spencer,cam spencer,steals,1.29,1.12,29.345,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Cam Spencer,cam spencer,blocks,0.246,0.504,29.345,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Quinten Post,quinten post,points,2.746,3.28,8.189,1.0,,,,,,,,,
@@ -1217,8 +1217,8 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MEM,NOP,Quinten Post,quinten post,pra,5.081,4.501,8.189,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Quinten Post,quinten post,steals,0.303,0.471,8.189,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Quinten Post,quinten post,blocks,0.069,0.348,8.189,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Kris Murray,kris murray,points,5.578,3.767,23.911,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Kris Murray,kris murray,rebounds,4.334,2.814,23.911,1.0,,,,,,,,,
+2026-12-21,MEM,NOP,Kris Murray,kris murray,points,5.578,3.767,23.911,1.0,,5.5,0.502,0.508,0.006,OVER,-105.0,betonlineag,-0.008
+2026-12-21,MEM,NOP,Kris Murray,kris murray,rebounds,4.334,2.814,23.911,1.0,,3.5,0.493,0.616,0.123,OVER,-105.0,bovada,0.204
 2026-12-21,MEM,NOP,Kris Murray,kris murray,assists,1.648,1.449,23.911,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Kris Murray,kris murray,threes,0.682,0.654,23.911,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Kris Murray,kris murray,pra,11.51,6.49,23.911,1.0,,,,,,,,,
@@ -1231,8 +1231,8 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MEM,NOP,Olivier-Maxence Prosper,olivier maxence prosper,pra,7.625,5.282,11.348,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Olivier-Maxence Prosper,olivier maxence prosper,steals,0.157,0.37,11.348,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Olivier-Maxence Prosper,olivier maxence prosper,blocks,0.039,0.329,11.348,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Zach Edey,zach edey,points,9.054,4.571,21.266,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Zach Edey,zach edey,rebounds,7.37,2.551,21.266,1.0,,,,,,,,,
+2026-12-21,MEM,NOP,Zach Edey,zach edey,points,9.054,4.571,21.266,1.0,,10.5,0.495,0.376,-0.119,UNDER,-112.0,betrivers,0.181
+2026-12-21,MEM,NOP,Zach Edey,zach edey,rebounds,7.37,2.551,21.266,1.0,,7.5,0.515,0.48,-0.035,UNDER,104.0,fanduel,0.062
 2026-12-21,MEM,NOP,Zach Edey,zach edey,assists,1.046,1.028,21.266,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Zach Edey,zach edey,threes,0.106,0.329,21.266,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Zach Edey,zach edey,pra,17.335,5.915,21.266,1.0,,,,,,,,,
@@ -1259,25 +1259,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MEM,NOP,Javon Small,javon small,pra,16.217,7.641,16.877,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Javon Small,javon small,steals,0.448,0.675,16.877,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Javon Small,javon small,blocks,0.082,0.329,16.877,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cedric Coward,cedric coward,points,21.267,9.664,30.434,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cedric Coward,cedric coward,rebounds,8.102,2.808,30.434,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cedric Coward,cedric coward,assists,3.543,1.886,30.434,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cedric Coward,cedric coward,threes,2.977,2.121,30.434,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Cedric Coward,cedric coward,pra,32.887,10.909,30.434,1.0,,,,,,,,,
+2026-12-21,MEM,NOP,Cedric Coward,cedric coward,points,21.267,9.664,30.434,1.0,,19.5,0.5,0.573,0.072,OVER,-111.0,betonlineag,0.088
+2026-12-21,MEM,NOP,Cedric Coward,cedric coward,rebounds,8.102,2.808,30.434,1.0,,7.5,0.479,0.585,0.106,OVER,105.0,bovada,0.199
+2026-12-21,MEM,NOP,Cedric Coward,cedric coward,assists,3.543,1.886,30.434,1.0,,3.5,0.53,0.509,-0.021,UNDER,107.0,betrivers,0.016
+2026-12-21,MEM,NOP,Cedric Coward,cedric coward,threes,2.977,2.121,30.434,1.0,,2.5,0.508,0.589,0.081,OVER,100.0,betrivers,0.178
+2026-12-21,MEM,NOP,Cedric Coward,cedric coward,pra,32.887,10.909,30.434,1.0,,31.5,0.491,0.551,0.06,OVER,-105.0,bovada,0.075
 2026-12-21,MEM,NOP,Cedric Coward,cedric coward,steals,1.04,0.978,30.434,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Cedric Coward,cedric coward,blocks,0.638,0.695,30.434,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,points,8.706,5.116,24.505,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,rebounds,3.898,1.745,24.505,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,assists,1.185,1.055,24.505,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,threes,1.616,1.116,24.505,1.0,,,,,,,,,
-2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,pra,13.756,6.028,24.505,1.0,,,,,,,,,
+2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,points,8.706,5.116,24.505,1.0,,9.5,0.488,0.438,-0.049,UNDER,-114.0,draftkings,0.054
+2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,rebounds,3.898,1.745,24.505,1.0,,2.5,0.542,0.788,0.246,OVER,-120.0,bovada,0.446
+2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,assists,1.185,1.055,24.505,1.0,,1.5,0.516,0.383,-0.133,UNDER,-109.0,betrivers,0.183
+2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,threes,1.616,1.116,24.505,1.0,,1.5,0.512,0.542,0.03,OVER,-106.0,betrivers,0.052
+2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,pra,13.756,6.028,24.505,1.0,,14.5,0.471,0.451,-0.02,UNDER,-128.0,betonlineag,-0.022
 2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,steals,0.605,0.784,24.505,1.0,,,,,,,,,
 2026-12-21,MEM,NOP,Jaylen Wells,jaylen wells,blocks,0.227,0.518,24.505,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Tobias Harris,tobias harris,points,8.137,2.731,21.529,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Tobias Harris,tobias harris,rebounds,6.85,3.39,21.529,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Tobias Harris,tobias harris,assists,1.835,0.814,21.529,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Tobias Harris,tobias harris,threes,0.435,0.551,21.529,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Tobias Harris,tobias harris,pra,16.865,5.244,21.529,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Tobias Harris,tobias harris,points,8.137,2.731,21.529,1.0,,13.5,0.518,0.025,-0.493,UNDER,100.0,bovada,0.95
+2026-12-21,SAS,MIL,Tobias Harris,tobias harris,rebounds,6.85,3.39,21.529,1.0,,5.5,0.513,0.655,0.141,OVER,-117.0,betrivers,0.214
+2026-12-21,SAS,MIL,Tobias Harris,tobias harris,assists,1.835,0.814,21.529,1.0,,1.5,0.626,0.66,0.033,OVER,-177.0,betrivers,0.033
+2026-12-21,SAS,MIL,Tobias Harris,tobias harris,threes,0.435,0.551,21.529,1.0,,1.5,0.35,0.027,-0.324,UNDER,-212.0,draftkings,0.433
+2026-12-21,SAS,MIL,Tobias Harris,tobias harris,pra,16.865,5.244,21.529,1.0,,21.5,0.524,0.188,-0.336,UNDER,105.0,bovada,0.664
 2026-12-21,SAS,MIL,Tobias Harris,tobias harris,steals,1.623,0.764,21.529,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Tobias Harris,tobias harris,blocks,0.393,0.543,21.529,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Harrison Barnes,harrison barnes,points,3.749,3.483,14.683,1.0,,,,,,,,,
@@ -1287,11 +1287,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,SAS,MIL,Harrison Barnes,harrison barnes,pra,6.188,3.913,14.683,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Harrison Barnes,harrison barnes,steals,0.277,0.635,14.683,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Harrison Barnes,harrison barnes,blocks,0.019,0.329,14.683,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Luke Kornet,luke kornet,points,3.541,3.845,14.282,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Luke Kornet,luke kornet,rebounds,3.341,2.488,14.282,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Luke Kornet,luke kornet,assists,1.171,1.147,14.282,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Luke Kornet,luke kornet,points,3.541,3.845,14.282,1.0,,7.5,0.525,0.152,-0.374,UNDER,105.0,bovada,0.739
+2026-12-21,SAS,MIL,Luke Kornet,luke kornet,rebounds,3.341,2.488,14.282,1.0,,6.5,0.5,0.102,-0.398,UNDER,-108.0,fanduel,0.729
+2026-12-21,SAS,MIL,Luke Kornet,luke kornet,assists,1.171,1.147,14.282,1.0,,1.5,0.613,0.387,-0.226,UNDER,152.0,betonlineag,0.545
 2026-12-21,SAS,MIL,Luke Kornet,luke kornet,threes,0.0,0.329,14.282,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Luke Kornet,luke kornet,pra,8.067,6.365,14.282,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Luke Kornet,luke kornet,pra,8.067,6.365,14.282,1.0,,16.5,0.499,0.093,-0.406,UNDER,-105.0,bovada,0.772
 2026-12-21,SAS,MIL,Luke Kornet,luke kornet,steals,0.218,0.421,14.282,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Luke Kornet,luke kornet,blocks,0.283,0.578,14.282,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Jordan McLaughlin,jordan mclaughlin,points,2.563,2.832,11.354,1.0,,,,,,,,,
@@ -1322,31 +1322,31 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,SAS,MIL,Keldon Johnson,keldon johnson,pra,15.391,5.851,22.491,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Keldon Johnson,keldon johnson,steals,0.624,0.742,22.491,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Keldon Johnson,keldon johnson,blocks,0.089,0.329,22.491,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,points,10.961,7.733,29.783,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,rebounds,5.576,2.184,29.783,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,assists,1.712,1.188,29.783,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,threes,2.508,1.824,29.783,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,pra,18.282,8.829,29.783,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,points,10.961,7.733,29.783,1.0,,13.5,0.521,0.371,-0.15,UNDER,105.0,bovada,0.289
+2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,rebounds,5.576,2.184,29.783,1.0,,5.5,0.534,0.514,-0.02,UNDER,105.0,bovada,-0.004
+2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,assists,1.712,1.188,29.783,1.0,,1.5,0.574,0.571,-0.003,UNDER,125.0,bovada,-0.034
+2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,threes,2.508,1.824,29.783,1.0,,3.5,0.401,0.293,-0.108,UNDER,-170.0,bovada,0.122
+2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,pra,18.282,8.829,29.783,1.0,,21.5,0.517,0.358,-0.159,UNDER,105.0,bovada,0.317
 2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,steals,0.687,0.832,29.783,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Julian Champagnie,julian champagnie,blocks,0.509,0.761,29.783,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Stephon Castle,stephon castle,points,19.162,5.57,33.124,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Stephon Castle,stephon castle,rebounds,5.24,2.341,33.124,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Stephon Castle,stephon castle,assists,8.296,2.899,33.124,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Stephon Castle,stephon castle,threes,2.416,1.423,33.124,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Stephon Castle,stephon castle,pra,32.6,7.942,33.124,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Stephon Castle,stephon castle,points,19.162,5.57,33.124,1.0,,21.5,0.503,0.337,-0.166,UNDER,-110.0,bovada,0.265
+2026-12-21,SAS,MIL,Stephon Castle,stephon castle,rebounds,5.24,2.341,33.124,1.0,,5.5,0.542,0.456,-0.087,UNDER,110.0,bovada,0.143
+2026-12-21,SAS,MIL,Stephon Castle,stephon castle,assists,8.296,2.899,33.124,1.0,,7.5,0.487,0.608,0.121,OVER,-104.0,draftkings,0.193
+2026-12-21,SAS,MIL,Stephon Castle,stephon castle,threes,2.416,1.423,33.124,1.0,,2.5,0.423,0.476,0.053,OVER,130.0,fanduel,0.096
+2026-12-21,SAS,MIL,Stephon Castle,stephon castle,pra,32.6,7.942,33.124,1.0,,35.5,0.498,0.358,-0.14,UNDER,-114.0,betonlineag,0.206
 2026-12-21,SAS,MIL,Stephon Castle,stephon castle,steals,1.363,1.176,33.124,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Stephon Castle,stephon castle,blocks,0.681,0.576,33.124,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Dylan Harper,dylan harper,points,19.169,7.603,29.926,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Dylan Harper,dylan harper,rebounds,4.648,1.918,29.926,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Dylan Harper,dylan harper,assists,4.983,2.435,29.926,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Dylan Harper,dylan harper,threes,0.921,0.952,29.926,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Dylan Harper,dylan harper,pra,28.763,8.713,29.926,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Dylan Harper,dylan harper,points,19.169,7.603,29.926,1.0,,23.5,0.498,0.284,-0.213,UNDER,100.0,bovada,0.431
+2026-12-21,SAS,MIL,Dylan Harper,dylan harper,rebounds,4.648,1.918,29.926,1.0,,5.5,0.483,0.329,-0.155,UNDER,-113.0,draftkings,0.266
+2026-12-21,SAS,MIL,Dylan Harper,dylan harper,assists,4.983,2.435,29.926,1.0,,5.5,0.462,0.416,-0.046,UNDER,-129.0,draftkings,0.037
+2026-12-21,SAS,MIL,Dylan Harper,dylan harper,threes,0.921,0.952,29.926,1.0,,1.5,0.468,0.271,-0.196,UNDER,-115.0,betmgm,0.362
+2026-12-21,SAS,MIL,Dylan Harper,dylan harper,pra,28.763,8.713,29.926,1.0,,34.5,0.509,0.255,-0.254,UNDER,105.0,bovada,0.527
 2026-12-21,SAS,MIL,Dylan Harper,dylan harper,steals,0.722,0.956,29.926,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Dylan Harper,dylan harper,blocks,0.075,0.329,29.926,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Carter Bryant,carter bryant,points,5.134,3.523,20.73,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Carter Bryant,carter bryant,rebounds,3.308,2.58,20.73,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Carter Bryant,carter bryant,points,5.134,3.523,20.73,1.0,,7.5,0.53,0.251,-0.28,UNDER,101.0,draftkings,0.506
+2026-12-21,SAS,MIL,Carter Bryant,carter bryant,rebounds,3.308,2.58,20.73,1.0,,4.5,0.437,0.322,-0.115,UNDER,-150.0,bovada,0.13
 2026-12-21,SAS,MIL,Carter Bryant,carter bryant,assists,1.293,1.081,20.73,1.0,,,,,,,,,
-2026-12-21,SAS,MIL,Carter Bryant,carter bryant,threes,1.178,0.873,20.73,1.0,,,,,,,,,
+2026-12-21,SAS,MIL,Carter Bryant,carter bryant,threes,1.178,0.873,20.73,1.0,,1.5,0.557,0.356,-0.2,UNDER,111.0,draftkings,0.358
 2026-12-21,SAS,MIL,Carter Bryant,carter bryant,pra,9.748,5.433,20.73,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Carter Bryant,carter bryant,steals,0.822,0.993,20.73,1.0,,,,,,,,,
 2026-12-21,SAS,MIL,Carter Bryant,carter bryant,blocks,0.469,0.689,20.73,1.0,,,,,,,,,
@@ -1434,11 +1434,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIL,SAS,Jaime Jaquez Jr.,jaime jaquez,pra,21.908,9.085,27.893,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Jaime Jaquez Jr.,jaime jaquez,steals,0.547,0.728,27.893,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Jaime Jaquez Jr.,jaime jaquez,blocks,0.153,0.399,27.893,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,points,13.619,7.589,26.682,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,rebounds,4.054,2.389,26.682,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,assists,4.388,1.944,26.682,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,threes,1.928,1.823,26.682,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,pra,22.116,9.952,26.682,1.0,,,,,,,,,
+2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,points,13.619,7.589,26.682,1.0,,15.5,0.508,0.402,-0.106,UNDER,110.0,bovada,0.256
+2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,rebounds,4.054,2.389,26.682,1.0,,4.5,0.476,0.426,-0.05,UNDER,-120.0,bovada,0.053
+2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,assists,4.388,1.944,26.682,1.0,,5.5,0.462,0.284,-0.178,UNDER,-135.0,betmgm,0.247
+2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,threes,1.928,1.823,26.682,1.0,,1.5,0.607,0.593,-0.014,UNDER,145.0,bovada,-0.002
+2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,pra,22.116,9.952,26.682,1.0,,25.5,0.505,0.367,-0.138,UNDER,100.0,bovada,0.266
 2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,steals,1.299,1.256,26.682,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Ryan Rollins,ryan rollins,blocks,0.237,0.464,26.682,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Ousmane Dieng,ousmane dieng,points,6.186,4.777,18.854,1.0,,,,,,,,,
@@ -1448,24 +1448,24 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIL,SAS,Ousmane Dieng,ousmane dieng,pra,12.853,9.459,18.854,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Ousmane Dieng,ousmane dieng,steals,0.593,0.782,18.854,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Ousmane Dieng,ousmane dieng,blocks,0.428,0.723,18.854,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Brayden Burries,brayden burries,points,12.683,6.545,27.047,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Brayden Burries,brayden burries,rebounds,5.823,2.551,27.047,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Brayden Burries,brayden burries,assists,3.422,1.477,27.047,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Brayden Burries,brayden burries,threes,1.124,0.873,27.047,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Brayden Burries,brayden burries,pra,21.906,7.762,27.047,1.0,,,,,,,,,
+2026-12-21,MIL,SAS,Brayden Burries,brayden burries,points,12.683,6.545,27.047,1.0,,15.5,0.523,0.333,-0.189,UNDER,105.0,bovada,0.366
+2026-12-21,MIL,SAS,Brayden Burries,brayden burries,rebounds,5.823,2.551,27.047,1.0,,6.5,0.438,0.395,-0.043,UNDER,-148.0,draftkings,0.013
+2026-12-21,MIL,SAS,Brayden Burries,brayden burries,assists,3.422,1.477,27.047,1.0,,3.5,0.572,0.479,-0.093,UNDER,135.0,bovada,0.224
+2026-12-21,MIL,SAS,Brayden Burries,brayden burries,threes,1.124,0.873,27.047,1.0,,1.5,0.448,0.334,-0.114,UNDER,-125.0,betmgm,0.199
+2026-12-21,MIL,SAS,Brayden Burries,brayden burries,pra,21.906,7.762,27.047,1.0,,26.5,0.505,0.277,-0.228,UNDER,-105.0,bovada,0.412
 2026-12-21,MIL,SAS,Brayden Burries,brayden burries,steals,1.411,1.48,27.047,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Brayden Burries,brayden burries,blocks,0.077,0.329,27.047,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,points,12.96,7.607,27.068,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,rebounds,8.314,3.06,27.068,1.0,,,,,,,,,
+2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,points,12.96,7.607,27.068,1.0,,15.5,0.502,0.369,-0.132,UNDER,-108.0,betonlineag,0.215
+2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,rebounds,8.314,3.06,27.068,1.0,,9.5,0.518,0.349,-0.169,UNDER,100.0,fanduel,0.302
 2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,assists,1.616,1.243,27.068,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,threes,1.073,0.962,27.068,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,pra,22.778,9.434,27.068,1.0,,,,,,,,,
+2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,threes,1.073,0.962,27.068,1.0,,1.5,0.402,0.329,-0.074,UNDER,-170.0,bovada,0.066
+2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,pra,22.778,9.434,27.068,1.0,,27.5,0.489,0.308,-0.181,UNDER,-119.0,draftkings,0.273
 2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,steals,0.716,0.871,27.068,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Kel'el Ware,kel el ware,blocks,1.001,0.87,27.068,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Nate Ament,nate ament,points,6.978,6.916,20.288,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Nate Ament,nate ament,rebounds,3.358,2.104,20.288,1.0,,,,,,,,,
+2026-12-21,MIL,SAS,Nate Ament,nate ament,points,6.978,6.916,20.288,1.0,,9.5,0.505,0.358,-0.147,UNDER,-102.0,fanduel,0.272
+2026-12-21,MIL,SAS,Nate Ament,nate ament,rebounds,3.358,2.104,20.288,1.0,,4.5,0.433,0.294,-0.139,UNDER,-150.0,bovada,0.177
 2026-12-21,MIL,SAS,Nate Ament,nate ament,assists,0.615,0.662,20.288,1.0,,,,,,,,,
-2026-12-21,MIL,SAS,Nate Ament,nate ament,threes,0.75,1.072,20.288,1.0,,,,,,,,,
+2026-12-21,MIL,SAS,Nate Ament,nate ament,threes,0.75,1.072,20.288,1.0,,0.5,0.637,0.592,-0.045,UNDER,170.0,betrivers,0.101
 2026-12-21,MIL,SAS,Nate Ament,nate ament,pra,10.93,8.211,20.288,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Nate Ament,nate ament,steals,0.332,0.591,20.288,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Nate Ament,nate ament,blocks,0.192,0.434,20.288,1.0,,,,,,,,,
@@ -1476,25 +1476,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,MIL,SAS,Kasparas Jakucionis,kasparas jakucionis,pra,12.222,8.56,15.202,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Kasparas Jakucionis,kasparas jakucionis,steals,0.544,0.871,15.202,1.0,,,,,,,,,
 2026-12-21,MIL,SAS,Kasparas Jakucionis,kasparas jakucionis,blocks,0.014,0.329,15.202,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,points,5.882,5.101,22.245,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,points,5.882,5.101,22.245,1.0,,5.5,0.475,0.53,0.055,OVER,105.0,betmgm,0.086
 2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,rebounds,2.568,1.892,22.245,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,assists,0.969,1.144,22.245,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,threes,1.094,1.09,22.245,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,threes,1.094,1.09,22.245,1.0,,1.5,0.405,0.355,-0.05,UNDER,-165.0,bovada,0.036
 2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,pra,9.423,6.104,22.245,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,steals,2.202,1.233,22.245,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Matisse Thybulle,matisse thybulle,blocks,0.647,0.694,22.245,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Luka Doncic,luka doncic,points,36.19,8.021,36.575,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Luka Doncic,luka doncic,rebounds,6.488,3.129,36.575,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Luka Doncic,luka doncic,assists,7.961,2.304,36.575,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Luka Doncic,luka doncic,threes,4.82,2.227,36.575,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Luka Doncic,luka doncic,pra,50.548,10.132,36.575,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Luka Doncic,luka doncic,points,36.19,8.021,36.575,1.0,,33.5,0.499,0.631,0.133,OVER,-109.0,draftkings,0.211
+2026-12-21,LAL,IND,Luka Doncic,luka doncic,rebounds,6.488,3.129,36.575,1.0,,6.5,0.52,0.498,-0.021,UNDER,102.0,fanduel,0.013
+2026-12-21,LAL,IND,Luka Doncic,luka doncic,assists,7.961,2.304,36.575,1.0,,7.5,0.463,0.579,0.116,OVER,105.0,betmgm,0.188
+2026-12-21,LAL,IND,Luka Doncic,luka doncic,threes,4.82,2.227,36.575,1.0,,4.5,0.499,0.557,0.058,OVER,-110.0,fanduel,0.063
+2026-12-21,LAL,IND,Luka Doncic,luka doncic,pra,50.548,10.132,36.575,1.0,,47.5,0.508,0.618,0.11,OVER,-116.0,betonlineag,0.151
 2026-12-21,LAL,IND,Luka Doncic,luka doncic,steals,1.55,1.491,36.575,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Luka Doncic,luka doncic,blocks,0.47,0.702,36.575,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Austin Reaves,austin reaves,points,27.405,6.87,36.577,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Austin Reaves,austin reaves,rebounds,4.504,2.543,36.577,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Austin Reaves,austin reaves,assists,5.647,2.425,36.577,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Austin Reaves,austin reaves,threes,2.959,1.845,36.577,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Austin Reaves,austin reaves,pra,37.482,9.149,36.577,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Austin Reaves,austin reaves,points,27.405,6.87,36.577,1.0,,23.5,0.5,0.715,0.215,OVER,-110.0,fanduel,0.365
+2026-12-21,LAL,IND,Austin Reaves,austin reaves,rebounds,4.504,2.543,36.577,1.0,,4.5,0.423,0.501,0.078,OVER,125.0,betmgm,0.126
+2026-12-21,LAL,IND,Austin Reaves,austin reaves,assists,5.647,2.425,36.577,1.0,,5.5,0.436,0.524,0.088,OVER,117.0,betonlineag,0.138
+2026-12-21,LAL,IND,Austin Reaves,austin reaves,threes,2.959,1.845,36.577,1.0,,2.5,0.508,0.598,0.09,OVER,-105.0,betmgm,0.168
+2026-12-21,LAL,IND,Austin Reaves,austin reaves,pra,37.482,9.149,36.577,1.0,,33.5,0.486,0.668,0.183,OVER,-105.0,betmgm,0.305
 2026-12-21,LAL,IND,Austin Reaves,austin reaves,steals,1.03,1.346,36.577,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Austin Reaves,austin reaves,blocks,0.293,0.493,36.577,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Collin Sexton,collin sexton,points,9.969,4.522,17.152,1.0,,,,,,,,,
@@ -1511,39 +1511,39 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,LAL,IND,Jarred Vanderbilt,jarred vanderbilt,pra,4.994,3.547,9.708,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Jarred Vanderbilt,jarred vanderbilt,steals,0.923,1.245,9.708,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Jarred Vanderbilt,jarred vanderbilt,blocks,0.255,0.432,9.708,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,points,7.099,5.677,18.676,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,points,7.099,5.677,18.676,1.0,,7.5,0.484,0.472,-0.012,UNDER,-120.0,betmgm,-0.032
 2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,rebounds,3.566,2.377,18.676,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,assists,1.436,1.074,18.676,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,threes,0.958,1.558,18.676,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,pra,12.111,7.082,18.676,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,steals,0.516,0.632,18.676,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Sandro Mamukelashvili,sandro mamukelashvili,blocks,0.521,0.613,18.676,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,points,14.831,9.05,31.113,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,rebounds,3.0,2.319,31.113,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,assists,3.399,2.289,31.113,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,threes,2.449,1.932,31.113,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,pra,21.198,11.365,31.113,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,points,14.831,9.05,31.113,1.0,,10.5,0.517,0.684,0.167,OVER,-121.0,draftkings,0.249
+2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,rebounds,3.0,2.319,31.113,1.0,,2.5,0.551,0.585,0.034,OVER,-130.0,fanduel,0.036
+2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,assists,3.399,2.289,31.113,1.0,,2.5,0.512,0.653,0.141,OVER,-114.0,fanduel,0.225
+2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,threes,2.449,1.932,31.113,1.0,,1.5,0.538,0.688,0.151,OVER,-125.0,bovada,0.239
+2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,pra,21.198,11.365,31.113,1.0,,16.5,0.497,0.66,0.163,OVER,-110.0,fanduel,0.261
 2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,steals,0.606,0.919,31.113,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Quentin Grimes,quentin grimes,blocks,0.342,0.471,31.113,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Walker Kessler,walker kessler,points,11.196,3.109,32.687,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Walker Kessler,walker kessler,rebounds,11.236,2.31,32.687,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Walker Kessler,walker kessler,assists,2.286,1.778,32.687,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Walker Kessler,walker kessler,points,11.196,3.109,32.687,1.0,,11.5,0.48,0.461,-0.019,UNDER,-114.0,betrivers,0.012
+2026-12-21,LAL,IND,Walker Kessler,walker kessler,rebounds,11.236,2.31,32.687,1.0,,10.5,0.534,0.625,0.091,OVER,-125.0,bovada,0.125
+2026-12-21,LAL,IND,Walker Kessler,walker kessler,assists,2.286,1.778,32.687,1.0,,1.5,0.599,0.671,0.072,OVER,-172.0,betonlineag,0.061
 2026-12-21,LAL,IND,Walker Kessler,walker kessler,threes,0.037,0.329,32.687,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Walker Kessler,walker kessler,pra,24.806,3.92,32.687,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Walker Kessler,walker kessler,pra,24.806,3.92,32.687,1.0,,24.5,0.486,0.531,0.045,OVER,-105.0,betmgm,0.037
 2026-12-21,LAL,IND,Walker Kessler,walker kessler,steals,0.861,0.807,32.687,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Walker Kessler,walker kessler,blocks,2.571,1.541,32.687,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,points,8.125,5.667,21.662,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,points,8.125,5.667,21.662,1.0,,6.5,0.52,0.613,0.092,OVER,-121.0,draftkings,0.119
 2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,rebounds,2.886,1.583,21.662,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,assists,1.325,1.455,21.662,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,threes,1.749,1.558,21.662,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,pra,12.334,7.023,21.662,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,steals,0.774,0.94,21.662,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Ziaire Williams,ziaire williams,blocks,0.283,0.445,21.662,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Jake LaRavia,jake laravia,points,7.967,4.493,28.142,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Jake LaRavia,jake laravia,rebounds,4.302,2.554,28.142,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Jake LaRavia,jake laravia,assists,2.174,1.323,28.142,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Jake LaRavia,jake laravia,threes,1.133,0.906,28.142,1.0,,,,,,,,,
-2026-12-21,LAL,IND,Jake LaRavia,jake laravia,pra,14.459,5.035,28.142,1.0,,,,,,,,,
+2026-12-21,LAL,IND,Jake LaRavia,jake laravia,points,7.967,4.493,28.142,1.0,,6.5,0.499,0.628,0.129,OVER,-111.0,betonlineag,0.194
+2026-12-21,LAL,IND,Jake LaRavia,jake laravia,rebounds,4.302,2.554,28.142,1.0,,4.5,0.431,0.469,0.038,OVER,122.0,draftkings,0.041
+2026-12-21,LAL,IND,Jake LaRavia,jake laravia,assists,2.174,1.323,28.142,1.0,,1.5,0.496,0.695,0.198,OVER,-110.0,bovada,0.326
+2026-12-21,LAL,IND,Jake LaRavia,jake laravia,threes,1.133,0.906,28.142,1.0,,1.5,0.34,0.343,0.002,OVER,182.0,fanduel,-0.034
+2026-12-21,LAL,IND,Jake LaRavia,jake laravia,pra,14.459,5.035,28.142,1.0,,12.5,0.496,0.651,0.155,OVER,-110.0,bovada,0.244
 2026-12-21,LAL,IND,Jake LaRavia,jake laravia,steals,1.256,1.631,28.142,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Jake LaRavia,jake laravia,blocks,0.385,0.687,28.142,1.0,,,,,,,,,
 2026-12-21,LAL,IND,Adou Thiero,adou thiero,points,2.977,3.548,9.29,1.0,,,,,,,,,
@@ -1567,25 +1567,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,IND,LAL,Larry Nance Jr.,larry nance,pra,7.818,4.705,11.994,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Larry Nance Jr.,larry nance,steals,0.591,0.853,11.994,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Larry Nance Jr.,larry nance,blocks,0.203,0.502,11.994,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,points,14.552,6.752,27.34,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,rebounds,3.549,1.642,27.34,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,assists,1.028,0.897,27.34,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,threes,1.945,2.145,27.34,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,points,14.552,6.752,27.34,1.0,,13.5,0.507,0.562,0.055,OVER,-105.0,betonlineag,0.097
+2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,rebounds,3.549,1.642,27.34,1.0,,4.5,0.506,0.281,-0.225,UNDER,-112.0,fanduel,0.36
+2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,assists,1.028,0.897,27.34,1.0,,1.5,0.437,0.3,-0.137,UNDER,-149.0,betonlineag,0.17
+2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,threes,1.945,2.145,27.34,1.0,,1.5,0.532,0.582,0.05,OVER,-132.0,fanduel,0.023
 2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,pra,19.203,6.951,27.34,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,steals,1.178,1.072,27.34,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Kelly Oubre Jr.,kelly oubre,blocks,0.949,0.951,27.34,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,points,20.997,6.098,31.131,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,rebounds,4.433,2.742,31.131,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,assists,3.292,1.337,31.131,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,threes,1.833,1.191,31.131,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,pra,28.761,7.543,31.131,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,points,20.997,6.098,31.131,1.0,,21.5,0.493,0.467,-0.026,UNDER,-116.0,draftkings,-0.008
+2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,rebounds,4.433,2.742,31.131,1.0,,5.5,0.46,0.349,-0.112,UNDER,-125.0,fanduel,0.172
+2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,assists,3.292,1.337,31.131,1.0,,3.5,0.477,0.438,-0.039,UNDER,-115.0,bovada,0.05
+2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,threes,1.833,1.191,31.131,1.0,,1.5,0.54,0.61,0.07,OVER,-120.0,betmgm,0.119
+2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,pra,28.761,7.543,31.131,1.0,,30.5,0.494,0.409,-0.085,UNDER,-114.0,betrivers,0.11
 2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,steals,0.679,0.872,31.131,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Pascal Siakam,pascal siakam,blocks,0.472,0.641,31.131,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,points,12.993,6.515,27.129,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,rebounds,10.849,4.206,27.129,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,assists,2.06,1.171,27.129,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,points,12.993,6.515,27.129,1.0,,13.5,0.5,0.469,-0.031,UNDER,-104.0,betrivers,0.042
+2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,rebounds,10.849,4.206,27.129,1.0,,10.5,0.512,0.533,0.021,OVER,-114.0,betrivers,0.001
+2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,assists,2.06,1.171,27.129,1.0,,2.5,0.414,0.353,-0.061,UNDER,-155.0,draftkings,0.064
 2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,threes,0.0,0.329,27.129,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,pra,25.978,9.419,27.129,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,pra,25.978,9.419,27.129,1.0,,26.5,0.509,0.478,-0.031,UNDER,-109.0,betrivers,0.001
 2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,steals,0.326,0.478,27.129,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Ivica Zubac,ivica zubac,blocks,0.309,0.72,27.129,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Jay Huff,jay huff,points,5.908,6.386,11.997,1.0,,,,,,,,,
@@ -1595,25 +1595,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,IND,LAL,Jay Huff,jay huff,pra,8.734,7.74,11.997,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Jay Huff,jay huff,steals,0.076,0.329,11.997,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Jay Huff,jay huff,blocks,0.377,0.711,11.997,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Obi Toppin,obi toppin,points,10.965,4.128,19.948,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Obi Toppin,obi toppin,points,10.965,4.128,19.948,1.0,,11.5,0.484,0.448,-0.036,UNDER,-120.0,betmgm,0.011
 2026-12-21,IND,LAL,Obi Toppin,obi toppin,rebounds,3.875,1.93,19.948,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Obi Toppin,obi toppin,assists,1.645,1.129,19.948,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Obi Toppin,obi toppin,assists,1.645,1.129,19.948,1.0,,1.5,0.491,0.551,0.06,OVER,-110.0,betonlineag,0.052
 2026-12-21,IND,LAL,Obi Toppin,obi toppin,threes,1.694,1.347,19.948,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Obi Toppin,obi toppin,pra,16.518,5.673,19.948,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Obi Toppin,obi toppin,steals,0.503,0.858,19.948,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Obi Toppin,obi toppin,blocks,0.215,0.422,19.948,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,points,11.868,5.565,32.471,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,rebounds,2.874,1.303,32.471,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,assists,7.86,2.777,32.471,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,threes,1.654,1.265,32.471,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,pra,22.421,7.253,32.471,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,points,11.868,5.565,32.471,1.0,,13.5,0.522,0.385,-0.137,UNDER,100.0,bovada,0.231
+2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,rebounds,2.874,1.303,32.471,1.0,,2.5,0.488,0.613,0.125,OVER,105.0,bovada,0.257
+2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,assists,7.86,2.777,32.471,1.0,,8.5,0.465,0.409,-0.056,UNDER,-120.0,bovada,0.084
+2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,threes,1.654,1.265,32.471,1.0,,1.5,0.536,0.548,0.013,OVER,-125.0,betmgm,-0.013
+2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,pra,22.421,7.253,32.471,1.0,,24.5,0.525,0.387,-0.138,UNDER,100.0,bovada,0.226
 2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,steals,0.884,0.652,32.471,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Andrew Nembhard,andrew nembhard,blocks,0.158,0.508,32.471,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,points,13.997,7.634,30.103,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,rebounds,3.713,2.22,30.103,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,assists,2.52,1.506,30.103,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,threes,2.006,1.629,30.103,1.0,,,,,,,,,
-2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,pra,20.249,8.224,30.103,1.0,,,,,,,,,
+2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,points,13.997,7.634,30.103,1.0,,14.5,0.494,0.474,-0.02,UNDER,-110.0,fanduel,0.005
+2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,rebounds,3.713,2.22,30.103,1.0,,3.5,0.526,0.538,0.012,OVER,-124.0,draftkings,-0.028
+2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,assists,2.52,1.506,30.103,1.0,,2.5,0.434,0.505,0.071,OVER,124.0,fanduel,0.132
+2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,threes,2.006,1.629,30.103,1.0,,2.5,0.412,0.381,-0.031,UNDER,-152.0,betrivers,0.026
+2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,pra,20.249,8.224,30.103,1.0,,20.5,0.515,0.488,-0.027,UNDER,100.0,betmgm,0.024
 2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,steals,0.668,0.764,30.103,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Aaron Nesmith,aaron nesmith,blocks,0.271,0.532,30.103,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Tyrese Haliburton,tyrese haliburton,points,19.223,7.445,25.771,1.0,,,,,,,,,
@@ -1658,25 +1658,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,IND,LAL,Jarace Walker,jarace walker,pra,8.928,6.799,12.859,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Jarace Walker,jarace walker,steals,0.357,0.674,12.859,1.0,,,,,,,,,
 2026-12-21,IND,LAL,Jarace Walker,jarace walker,blocks,0.258,0.564,12.859,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brook Lopez,brook lopez,points,12.164,8.39,24.138,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brook Lopez,brook lopez,rebounds,4.986,2.64,24.138,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brook Lopez,brook lopez,assists,1.718,1.455,24.138,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brook Lopez,brook lopez,threes,1.77,1.418,24.138,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brook Lopez,brook lopez,pra,18.896,10.548,24.138,1.0,,,,,,,,,
+2026-12-21,LAC,DEN,Brook Lopez,brook lopez,points,12.164,8.39,24.138,1.0,,11.5,0.503,0.532,0.028,OVER,-109.0,betrivers,0.019
+2026-12-21,LAC,DEN,Brook Lopez,brook lopez,rebounds,4.986,2.64,24.138,1.0,,4.5,0.534,0.573,0.039,OVER,-122.0,fanduel,0.043
+2026-12-21,LAC,DEN,Brook Lopez,brook lopez,assists,1.718,1.455,24.138,1.0,,1.5,0.504,0.56,0.055,OVER,-108.0,betrivers,0.078
+2026-12-21,LAC,DEN,Brook Lopez,brook lopez,threes,1.77,1.418,24.138,1.0,,1.5,0.498,0.575,0.077,OVER,-111.0,betmgm,0.094
+2026-12-21,LAC,DEN,Brook Lopez,brook lopez,pra,18.896,10.548,24.138,1.0,,18.5,0.492,0.515,0.023,OVER,-105.0,betrivers,0.005
 2026-12-21,LAC,DEN,Brook Lopez,brook lopez,steals,0.548,0.639,24.138,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Brook Lopez,brook lopez,blocks,0.882,0.651,24.138,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,points,17.71,8.229,29.219,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,rebounds,4.876,1.33,29.219,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,assists,4.435,2.498,29.219,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,threes,1.491,1.344,29.219,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,pra,26.997,9.106,29.219,1.0,,,,,,,,,
+2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,points,17.71,8.229,29.219,1.0,,19.5,0.488,0.414,-0.074,UNDER,-115.0,betmgm,0.096
+2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,rebounds,4.876,1.33,29.219,1.0,,5.5,0.474,0.319,-0.155,UNDER,-125.0,betmgm,0.225
+2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,assists,4.435,2.498,29.219,1.0,,4.5,0.433,0.49,0.056,OVER,125.0,bovada,0.102
+2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,threes,1.491,1.344,29.219,1.0,,1.5,0.483,0.497,0.014,OVER,-103.0,betrivers,-0.02
+2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,pra,26.997,9.106,29.219,1.0,,29.5,0.491,0.392,-0.099,UNDER,-110.0,betmgm,0.161
 2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,steals,0.93,1.389,29.219,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Brandon Ingram,brandon ingram,blocks,0.636,0.787,29.219,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Max Strus,max strus,points,8.66,6.788,25.526,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Max Strus,max strus,rebounds,4.346,2.04,25.526,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Max Strus,max strus,assists,2.584,1.601,25.526,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Max Strus,max strus,threes,2.24,1.989,25.526,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Max Strus,max strus,pra,15.591,7.65,25.526,1.0,,,,,,,,,
+2026-12-21,LAC,DEN,Max Strus,max strus,points,8.66,6.788,25.526,1.0,,10.5,0.504,0.393,-0.111,UNDER,-105.0,betmgm,0.185
+2026-12-21,LAC,DEN,Max Strus,max strus,rebounds,4.346,2.04,25.526,1.0,,4.5,0.542,0.47,-0.072,UNDER,110.0,bovada,0.113
+2026-12-21,LAC,DEN,Max Strus,max strus,assists,2.584,1.601,25.526,1.0,,2.5,0.541,0.521,-0.02,UNDER,110.0,bovada,0.006
+2026-12-21,LAC,DEN,Max Strus,max strus,threes,2.24,1.989,25.526,1.0,,2.5,0.453,0.448,-0.005,UNDER,-135.0,bovada,-0.039
+2026-12-21,LAC,DEN,Max Strus,max strus,pra,15.591,7.65,25.526,1.0,,18.5,0.499,0.352,-0.147,UNDER,-114.0,betonlineag,0.217
 2026-12-21,LAC,DEN,Max Strus,max strus,steals,0.537,0.853,25.526,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Max Strus,max strus,blocks,0.0,0.329,25.526,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Darius Garland,darius garland,points,18.989,6.336,31.569,1.0,,,,,,,,,
@@ -1693,11 +1693,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,LAC,DEN,Isaiah Jackson,isaiah jackson,pra,11.941,6.253,14.409,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Isaiah Jackson,isaiah jackson,steals,1.151,1.022,14.409,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Isaiah Jackson,isaiah jackson,blocks,0.697,0.895,14.409,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,points,6.161,4.512,18.496,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,rebounds,2.0,1.648,18.496,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,assists,1.339,1.541,18.496,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,threes,1.212,1.242,18.496,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,pra,9.499,6.112,18.496,1.0,,,,,,,,,
+2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,points,6.161,4.512,18.496,1.0,,9.5,0.474,0.23,-0.244,UNDER,-123.0,draftkings,0.397
+2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,rebounds,2.0,1.648,18.496,1.0,,3.5,0.427,0.181,-0.245,UNDER,-148.0,draftkings,0.372
+2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,assists,1.339,1.541,18.496,1.0,,2.5,0.428,0.226,-0.202,UNDER,-149.0,draftkings,0.294
+2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,threes,1.212,1.242,18.496,1.0,,1.5,0.513,0.408,-0.105,UNDER,-103.0,draftkings,0.166
+2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,pra,9.499,6.112,18.496,1.0,,14.5,0.52,0.207,-0.313,UNDER,-104.0,betonlineag,0.556
 2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,steals,0.602,0.838,18.496,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Kobe Sanders,kobe sanders,blocks,0.105,0.329,18.496,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Baba Miller,baba miller,points,6.16,5.66,13.24,1.0,,,,,,,,,
@@ -1721,11 +1721,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,LAC,DEN,Yanic Konan Niederhauser,yanic konan niederhauser,pra,8.505,5.709,14.11,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Yanic Konan Niederhauser,yanic konan niederhauser,steals,0.297,0.491,14.11,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Yanic Konan Niederhauser,yanic konan niederhauser,blocks,1.025,0.885,14.11,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,points,11.811,6.324,20.998,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,rebounds,3.315,1.911,20.998,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,assists,2.164,1.386,20.998,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,threes,1.28,1.164,20.998,1.0,,,,,,,,,
-2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,pra,17.29,6.914,20.998,1.0,,,,,,,,,
+2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,points,11.811,6.324,20.998,1.0,,15.5,0.507,0.28,-0.228,UNDER,-106.0,fanduel,0.4
+2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,rebounds,3.315,1.911,20.998,1.0,,4.5,0.545,0.268,-0.277,UNDER,110.0,bovada,0.538
+2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,assists,2.164,1.386,20.998,1.0,,3.5,0.566,0.168,-0.399,UNDER,120.0,bovada,0.831
+2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,threes,1.28,1.164,20.998,1.0,,1.5,0.533,0.425,-0.107,UNDER,105.0,betmgm,0.178
+2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,pra,17.29,6.914,20.998,1.0,,24.5,0.513,0.149,-0.365,UNDER,-104.0,fanduel,0.67
 2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,steals,0.781,0.707,20.998,1.0,,,,,,,,,
 2026-12-21,LAC,DEN,Keaton Wagler,keaton wagler,blocks,0.029,0.329,20.998,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,DeMar DeRozan,demar derozan,points,10.497,5.218,20.505,1.0,,,,,,,,,
@@ -1735,25 +1735,25 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,DEN,LAC,DeMar DeRozan,demar derozan,pra,15.316,6.362,20.505,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,DeMar DeRozan,demar derozan,steals,0.773,0.844,20.505,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,DeMar DeRozan,demar derozan,blocks,0.119,0.342,20.505,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Kris Dunn,kris dunn,points,4.938,3.839,20.912,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Kris Dunn,kris dunn,rebounds,3.537,2.147,20.912,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Kris Dunn,kris dunn,assists,3.111,1.483,20.912,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Kris Dunn,kris dunn,points,4.938,3.839,20.912,1.0,,3.5,0.521,0.646,0.125,OVER,-112.0,betrivers,0.223
+2026-12-21,DEN,LAC,Kris Dunn,kris dunn,rebounds,3.537,2.147,20.912,1.0,,2.5,0.422,0.686,0.263,OVER,124.0,betonlineag,0.536
+2026-12-21,DEN,LAC,Kris Dunn,kris dunn,assists,3.111,1.483,20.912,1.0,,2.5,0.499,0.66,0.161,OVER,-110.0,betonlineag,0.26
 2026-12-21,DEN,LAC,Kris Dunn,kris dunn,threes,0.426,0.547,20.912,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Kris Dunn,kris dunn,pra,11.567,5.023,20.912,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Kris Dunn,kris dunn,pra,11.567,5.023,20.912,1.0,,9.5,0.469,0.66,0.191,OVER,100.0,betonlineag,0.319
 2026-12-21,DEN,LAC,Kris Dunn,kris dunn,steals,1.256,1.343,20.912,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Kris Dunn,kris dunn,blocks,0.235,0.473,20.912,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,points,8.935,5.321,27.31,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,rebounds,5.154,2.345,27.31,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,assists,2.617,1.542,27.31,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,threes,0.711,0.682,27.31,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,pra,16.67,6.394,27.31,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,points,8.935,5.321,27.31,1.0,,12.5,0.48,0.251,-0.228,UNDER,-122.0,fanduel,0.362
+2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,rebounds,5.154,2.345,27.31,1.0,,5.5,0.461,0.441,-0.019,UNDER,-130.0,fanduel,-0.012
+2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,assists,2.617,1.542,27.31,1.0,,2.5,0.508,0.53,0.023,OVER,-112.0,betrivers,0.004
+2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,threes,0.711,0.682,27.31,1.0,,1.5,0.364,0.124,-0.241,UNDER,-209.0,draftkings,0.295
+2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,pra,16.67,6.394,27.31,1.0,,20.5,0.497,0.275,-0.223,UNDER,-108.0,fanduel,0.397
 2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,steals,0.772,0.766,27.31,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Aaron Gordon,aaron gordon,blocks,0.525,0.887,27.31,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,points,24.397,5.794,36.127,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,rebounds,9.917,4.462,36.127,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,assists,8.591,2.554,36.127,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,threes,1.36,0.757,36.127,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,pra,42.931,9.328,36.127,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,points,24.397,5.794,36.127,1.0,,24.5,0.506,0.493,-0.013,UNDER,-107.0,draftkings,-0.019
+2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,rebounds,9.917,4.462,36.127,1.0,,11.5,0.438,0.361,-0.077,UNDER,-134.0,betrivers,0.115
+2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,assists,8.591,2.554,36.127,1.0,,9.5,0.474,0.361,-0.113,UNDER,-125.0,betmgm,0.15
+2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,threes,1.36,0.757,36.127,1.0,,1.5,0.426,0.427,0.001,OVER,131.0,draftkings,-0.014
+2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,pra,42.931,9.328,36.127,1.0,,45.5,0.496,0.391,-0.105,UNDER,-112.0,betrivers,0.152
 2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,steals,1.387,0.949,36.127,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Nikola Jokic,nikola jokic,blocks,0.55,0.752,36.127,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Tyus Jones,tyus jones,points,1.601,1.828,9.27,1.0,,,,,,,,,
@@ -1763,11 +1763,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,DEN,LAC,Tyus Jones,tyus jones,pra,4.015,4.153,9.27,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Tyus Jones,tyus jones,steals,0.249,0.56,9.27,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Tyus Jones,tyus jones,blocks,0.141,0.369,9.27,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,points,12.075,4.474,27.604,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,rebounds,3.494,1.533,27.604,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,assists,2.361,2.187,27.604,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,threes,2.008,1.071,27.604,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,pra,17.959,5.942,27.604,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,points,12.075,4.474,27.604,1.0,,12.5,0.476,0.462,-0.014,UNDER,-117.0,betrivers,-0.002
+2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,rebounds,3.494,1.533,27.604,1.0,,3.5,0.449,0.498,0.05,OVER,112.0,betonlineag,0.057
+2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,assists,2.361,2.187,27.604,1.0,,2.5,0.428,0.475,0.046,OVER,123.0,betrivers,0.058
+2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,threes,2.008,1.071,27.604,1.0,,1.5,0.602,0.683,0.08,OVER,-170.0,bovada,0.084
+2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,pra,17.959,5.942,27.604,1.0,,17.5,0.527,0.531,0.004,OVER,-123.0,betonlineag,-0.038
 2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,steals,1.428,1.072,27.604,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Cameron Johnson,cameron johnson,blocks,0.247,0.6,27.604,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Derrick Jones Jr.,derrick jones,points,11.289,5.495,26.754,1.0,,,,,,,,,
@@ -1777,18 +1777,18 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,DEN,LAC,Derrick Jones Jr.,derrick jones,pra,16.662,6.163,26.754,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Derrick Jones Jr.,derrick jones,steals,1.089,1.196,26.754,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Derrick Jones Jr.,derrick jones,blocks,0.587,0.912,26.754,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Jamal Murray,jamal murray,points,26.642,9.338,36.043,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Jamal Murray,jamal murray,rebounds,4.437,1.978,36.043,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Jamal Murray,jamal murray,assists,5.715,2.954,36.043,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Jamal Murray,jamal murray,threes,2.991,2.089,36.043,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Jamal Murray,jamal murray,pra,36.95,10.686,36.043,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Jamal Murray,jamal murray,points,26.642,9.338,36.043,1.0,,24.5,0.501,0.591,0.09,OVER,-110.0,fanduel,0.128
+2026-12-21,DEN,LAC,Jamal Murray,jamal murray,rebounds,4.437,1.978,36.043,1.0,,4.5,0.448,0.487,0.04,OVER,120.0,betrivers,0.072
+2026-12-21,DEN,LAC,Jamal Murray,jamal murray,assists,5.715,2.954,36.043,1.0,,5.5,0.532,0.529,-0.003,UNDER,103.0,betonlineag,-0.044
+2026-12-21,DEN,LAC,Jamal Murray,jamal murray,threes,2.991,2.089,36.043,1.0,,2.5,0.51,0.593,0.083,OVER,-115.0,bovada,0.108
+2026-12-21,DEN,LAC,Jamal Murray,jamal murray,pra,36.95,10.686,36.043,1.0,,35.5,0.487,0.554,0.067,OVER,-105.0,betmgm,0.082
 2026-12-21,DEN,LAC,Jamal Murray,jamal murray,steals,1.586,1.099,36.043,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Jamal Murray,jamal murray,blocks,0.877,0.788,36.043,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,points,13.474,5.235,29.76,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,rebounds,6.565,2.934,29.76,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,points,13.474,5.235,29.76,1.0,,12.5,0.527,0.574,0.047,OVER,-127.0,draftkings,0.026
+2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,rebounds,6.565,2.934,29.76,1.0,,5.5,0.422,0.642,0.219,OVER,126.0,betonlineag,0.45
 2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,assists,1.361,1.695,29.76,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,threes,2.205,1.117,29.76,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,pra,21.35,7.498,29.76,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,threes,2.205,1.117,29.76,1.0,,1.5,0.601,0.736,0.135,OVER,-175.0,betmgm,0.157
+2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,pra,21.35,7.498,29.76,1.0,,19.5,0.502,0.597,0.096,OVER,-114.0,fanduel,0.122
 2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,steals,0.73,0.765,29.76,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Rui Hachimura,rui hachimura,blocks,0.266,0.463,29.76,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Marvin Bagley III,marvin bagley,points,6.49,2.507,13.279,1.0,,,,,,,,,
@@ -1798,11 +1798,11 @@ game_date,team_tri,opp_tri,player_name,name_key,market,proj,sd,proj_minutes,p_pl
 2026-12-21,DEN,LAC,Marvin Bagley III,marvin bagley,pra,10.362,3.086,13.279,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Marvin Bagley III,marvin bagley,steals,0.404,0.687,13.279,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Marvin Bagley III,marvin bagley,blocks,0.404,0.506,13.279,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Christian Braun,christian braun,points,12.152,5.581,32.462,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Christian Braun,christian braun,rebounds,4.691,1.99,32.462,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Christian Braun,christian braun,assists,2.796,1.062,32.462,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Christian Braun,christian braun,threes,1.521,1.274,32.462,1.0,,,,,,,,,
-2026-12-21,DEN,LAC,Christian Braun,christian braun,pra,19.643,6.189,32.462,1.0,,,,,,,,,
+2026-12-21,DEN,LAC,Christian Braun,christian braun,points,12.152,5.581,32.462,1.0,,11.5,0.489,0.546,0.057,OVER,-105.0,betmgm,0.067
+2026-12-21,DEN,LAC,Christian Braun,christian braun,rebounds,4.691,1.99,32.462,1.0,,4.5,0.491,0.538,0.047,OVER,-105.0,betmgm,0.051
+2026-12-21,DEN,LAC,Christian Braun,christian braun,assists,2.796,1.062,32.462,1.0,,2.5,0.511,0.61,0.099,OVER,-115.0,betonlineag,0.14
+2026-12-21,DEN,LAC,Christian Braun,christian braun,threes,1.521,1.274,32.462,1.0,,1.5,0.374,0.506,0.132,OVER,155.0,betonlineag,0.291
+2026-12-21,DEN,LAC,Christian Braun,christian braun,pra,19.643,6.189,32.462,1.0,,18.5,0.509,0.573,0.065,OVER,-115.0,betmgm,0.072
 2026-12-21,DEN,LAC,Christian Braun,christian braun,steals,1.293,1.07,32.462,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Christian Braun,christian braun,blocks,0.268,0.463,32.462,1.0,,,,,,,,,
 2026-12-21,DEN,LAC,Julian Strawther,julian strawther,points,9.669,6.067,17.337,1.0,,,,,,,,,

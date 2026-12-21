@@ -7,10 +7,10 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "backfill (first time only) or daily"
+        description: "diagnose (test connections), backfill (first time only) or daily"
         default: "daily"
         type: choice
-        options: [daily, backfill, backtest]
+        options: [daily, backfill, diagnose, backtest]
 
 permissions:
   contents: write

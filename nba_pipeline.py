@@ -861,6 +861,82 @@ def cmd_props_backfill(con, start, end, markets, max_credits, reserve=500):
         log.info("%s done (credits left: %s)", d, rem)
 
 
+
+HL_DAYS = float(os.environ.get("NBA_HL_DAYS", "45"))      # recency half-life in "play days"
+LAM_RTG = float(os.environ.get("NBA_LAM_RTG", "12"))      # shrinkage of offence/defence ratings
+LAM_PACE = float(os.environ.get("NBA_LAM_PACE", "3"))     # shrinkage of pace ratings
+WINDOW_CLK = 330                                          # play-days of history used per fit
+
+
+def fit_ratings(ti, oi, home, ortg, pace, w, n):
+    """Weighted ridge: ortg = mu + h*home + O[team] + D[opp];  pace = p0 + P[team] + P[opp]."""
+    m = len(ortg)
+    rows = np.arange(m)
+    X = np.zeros((m, 2 + 2 * n))
+    X[:, 0], X[:, 1] = 1, home
+    X[rows, 2 + ti] = 1
+    X[rows, 2 + n + oi] = 1
+    Xw = X * w[:, None]
+    A = X.T @ Xw + np.diag(np.r_[0.0, 0.0, np.full(2 * n, LAM_RTG)])
+    b = np.linalg.solve(A, Xw.T @ ortg)
+    Z = np.zeros((m, 1 + n))
+    Z[:, 0] = 1
+    Z[rows, 1 + ti] += 1
+    Z[rows, 1 + oi] += 1
+    Zw = Z * w[:, None]
+    bp = np.linalg.solve(Z.T @ Zw + np.diag(np.r_[0.0, np.full(n, LAM_PACE)]), Zw.T @ pace)
+    return dict(mu=b[0], h=b[1], O=b[2:2 + n], D=b[2 + n:], p0=bp[0], P=bp[1:])
+
+
+def rating_pts(r, t, o, home):
+    ortg = r["mu"] + r["h"] * home + r["O"][t] + r["D"][o]
+    return ortg * (r["p0"] + r["P"][t] + r["P"][o]) / 100.0
+
+
+def _rating_arrays(df, tris):
+    idx = {t: i for i, t in enumerate(tris)}
+    days = pd.to_datetime(df.game_date).values.astype("datetime64[D]").astype(np.int64)
+    u = np.unique(days)
+    cu = np.cumsum(np.minimum(np.diff(u, prepend=u[0]), 5))       # off-season gap counts as 5 days
+    return dict(idx=idx, ti=df.team_tri.map(idx).values, oi=df.opp_tri.map(idx).values,
+                home=df.is_home.values.astype(float), ortg=df.ortg.values, pace=df.pace.values,
+                days=days, u=u, cu=cu, clk=cu[np.searchsorted(u, days)])
+
+
+def walk_forward_adjusted(df, tris):
+    """Opponent-adjusted predicted points for every row, using only games played before that day."""
+    a = _rating_arrays(df, tris)
+    n = len(tris)
+    base = np.full(len(df), np.nan)
+    for k, d in enumerate(a["u"]):
+        hi = np.searchsorted(a["days"], d, "left")
+        lo = np.searchsorted(a["clk"], a["cu"][k] - WINDOW_CLK, "left")
+        if hi - lo < 600:
+            continue
+        w = 0.5 ** ((a["cu"][k] - a["clk"][lo:hi]) / HL_DAYS)
+        r = fit_ratings(a["ti"][lo:hi], a["oi"][lo:hi], a["home"][lo:hi], a["ortg"][lo:hi], a["pace"][lo:hi], w, n)
+        sel = np.arange(hi, np.searchsorted(a["days"], d, "right"))
+        base[sel] = rating_pts(r, a["ti"][sel], a["oi"][sel], a["home"][sel])
+    return base
+
+
+def rating_snapshot(df, tris):
+    """Ratings as of 'tomorrow' (used for upcoming games)."""
+    a = _rating_arrays(df, tris)
+    now = a["clk"].max() + 1
+    lo = np.searchsorted(a["clk"], now - WINDOW_CLK, "left")
+    w = 0.5 ** ((now - a["clk"][lo:]) / HL_DAYS)
+    r = fit_ratings(a["ti"][lo:], a["oi"][lo:], a["home"][lo:], a["ortg"][lo:], a["pace"][lo:], w, len(tris))
+    r["idx"] = a["idx"]
+    return r
+
+
+def feats_from_base(base, home, b2b, o_b2b):
+    base = np.asarray(base, dtype=float)
+    one = np.ones_like(base)
+    return np.column_stack([one, base, one * home, one * b2b, one * o_b2b])
+
+
 # --------------------------------------------------------------------------------------
 # Team model --------------------------------------------------------------------------------
 # --------------------------------------------------------------------------------------
@@ -873,15 +949,23 @@ def make_feats(ortg, o_drtg, pace, o_pace, lg_o, lg_p, home, b2b, o_b2b):
 
 
 class TeamModel:
-    FEATS = ["ortg_e", "o_drtg_e", "pace_e", "o_pace_e", "lg_ortg", "lg_pace"]
+    """mode 'adj' = opponent-adjusted ratings (default); 'ewma' = simple recent-form averages."""
 
-    def __init__(self):
+    def __init__(self, mode: str | None = None):
+        self.mode = mode or os.environ.get("NBA_TEAM_MODEL", "adj")
+        self.snap = None
         self.beta = None
         self.sd_margin = 12.0
         self.sd_total = 18.0
         self.state: dict = {}
         self.lg_ortg = 114.0
         self.lg_pace = 99.0
+
+    @property
+    def featcols(self):
+        if self.mode == "adj":
+            return ["adj_base"]
+        return ["ortg_e", "o_drtg_e", "pace_e", "o_pace_e", "lg_ortg", "lg_pace"]
 
     @staticmethod
     def build_frame(con) -> pd.DataFrame:
@@ -909,15 +993,19 @@ class TeamModel:
             columns={"team_tri": "o_team_tri", "ortg_e": "o_ortg_e", "drtg_e": "o_drtg_e",
                      "pace_e": "o_pace_e", "b2b": "o_b2b"})
         df = df.merge(of, left_on=["game_id", "opp_tri"], right_on=["game_id", "o_team_tri"])
-        return df.sort_values(["game_date", "game_id", "team_tri"]).reset_index(drop=True)
+        df = df.sort_values(["game_date", "game_id", "team_tri"]).reset_index(drop=True)
+        df["adj_base"] = walk_forward_adjusted(df, sorted(df.team_tri.unique()))
+        return df
 
     def _X(self, d):
+        if self.mode == "adj":
+            return feats_from_base(d.adj_base.values, d.is_home.values, d.b2b.values, d.o_b2b.values)
         return make_feats(d.ortg_e, d.o_drtg_e, d.pace_e, d.o_pace_e, d.lg_ortg, d.lg_pace,
                           d.is_home.values, d.b2b.values, d.o_b2b.values)
 
     def fit(self, df: pd.DataFrame, cutoff: str | None = None, lam=1.0):
         tr = df if cutoff is None else df[df.game_date < cutoff]
-        tr = tr.dropna(subset=self.FEATS)
+        tr = tr.dropna(subset=self.featcols)
         if len(tr) < 300:
             raise RuntimeError(f"Not enough history to fit team model ({len(tr)} rows). Run backfill first.")
         X, y = self._X(tr), tr.pts.values.astype(float)
@@ -931,6 +1019,9 @@ class TeamModel:
         self.sd_margin = float((j.h - j.a).std())
         self.sd_total = float((j.h + j.a).std())
         # latest state per team (uses the *_cur columns, i.e. including the most recent game)
+        if self.mode == "adj":
+            hist = df if cutoff is None else df[df.game_date < cutoff]
+            self.snap = rating_snapshot(hist, sorted(df.team_tri.unique()))
         self.lg_ortg = float(df.ortg.tail(900).mean())
         self.lg_pace = float(df.pace.tail(900).mean())
         for tri, g in df.groupby("team_tri"):
@@ -945,6 +1036,13 @@ class TeamModel:
     def predict_rows(self, d: pd.DataFrame):
         return self._X(d) @ self.beta
 
+    def _net(self, tri):
+        """Opponent-adjusted net rating (points per 100 possessions vs an average team)."""
+        if self.snap is None:
+            return float("nan")
+        i = self.snap["idx"][tri]
+        return float(self.snap["O"][i] - self.snap["D"][i])
+
     def predict_game(self, home, away, game_date, inj_home=0.0, inj_away=0.0):
         sh, sa = self.state[home], self.state[away]
         gd = dt.date.fromisoformat(game_date)
@@ -952,16 +1050,23 @@ class TeamModel:
         def b2b(s):
             return int((gd - dt.date.fromisoformat(s["last_date"])).days == 1)
 
-        xh = make_feats([sh["ortg"]], [sa["drtg"]], [sh["pace"]], [sa["pace"]], self.lg_ortg, self.lg_pace,
-                        1, b2b(sh), b2b(sa))
-        xa = make_feats([sa["ortg"]], [sh["drtg"]], [sa["pace"]], [sh["pace"]], self.lg_ortg, self.lg_pace,
-                        0, b2b(sa), b2b(sh))
+        if self.mode == "adj":
+            r = self.snap
+            ih, ia = r["idx"][home], r["idx"][away]
+            xh = feats_from_base([rating_pts(r, ih, ia, 1.0)], 1, b2b(sh), b2b(sa))
+            xa = feats_from_base([rating_pts(r, ia, ih, 0.0)], 0, b2b(sa), b2b(sh))
+        else:
+            xh = make_feats([sh["ortg"]], [sa["drtg"]], [sh["pace"]], [sa["pace"]], self.lg_ortg, self.lg_pace,
+                            1, b2b(sh), b2b(sa))
+            xa = make_feats([sa["ortg"]], [sh["drtg"]], [sa["pace"]], [sh["pace"]], self.lg_ortg, self.lg_pace,
+                            0, b2b(sa), b2b(sh))
         ph = float((xh @ self.beta)[0]) - inj_home
         pa = float((xa @ self.beta)[0]) - inj_away
         spread = ph - pa
         return dict(home_pts=ph, away_pts=pa, spread=spread, total=ph + pa,
                     home_win_prob=norm_cdf(spread / self.sd_margin),
                     exp_pace=(sh["pace"] + sa["pace"] - self.lg_pace),
+                    home_net=self._net(home), away_net=self._net(away),
                     home_b2b=b2b(sh), away_b2b=b2b(sa))
 
 
@@ -1186,6 +1291,7 @@ def cmd_predict(con, asof: dt.date | None = None, days=2, out_dir: Path = OUT_DI
             spread_home=round(-p["spread"], 1), total=round(p["total"], 1),
             home_win_prob=round(p["home_win_prob"], 3), exp_pace=round(p["exp_pace"], 1),
             home_b2b=p["home_b2b"], away_b2b=p["away_b2b"],
+            home_net=round(p["home_net"], 1), away_net=round(p["away_net"], 1),
             home_ortg=round(sh["ortg"], 1), home_drtg=round(sh["drtg"], 1), home_l10=f"{sh['l10_w']}-{sh['l10_l']}",
             away_ortg=round(sa["ortg"], 1), away_drtg=round(sa["drtg"], 1), away_l10=f"{sa['l10_w']}-{sa['l10_l']}"))
     gp = pd.DataFrame(grows)
@@ -1227,7 +1333,7 @@ def write_report(path: Path, run, gp, pp, lu, tm):
            "td:first-child,th:first-child{text-align:left}h1,h2{margin:16px 0 4px}small{color:#666}</style>")
     parts = [f"<html><head><meta charset='utf-8'><title>NBA predictions {run}</title>{css}</head><body>",
              f"<h1>NBA predictions - {run}</h1>",
-             f"<small>Model: ridge on EWMA offence/defence ratings & pace. Margin sd {tm.sd_margin:.1f}, "
+             f"<small>Model: ridge regression on opponent-adjusted offence/defence/pace ratings (default) with rest and home court. Margin sd {tm.sd_margin:.1f}, "
              f"total sd {tm.sd_total:.1f}. Spread is from the home team's view (negative = home favoured). "
              "Projections are statistical estimates, not betting advice.</small>",
              "<h2>Games</h2>", gp.to_html(index=False, border=0) if len(gp) else "<p>none</p>", "<h2>Lineups & injuries</h2>",
@@ -1250,25 +1356,34 @@ def write_report(path: Path, run, gp, pp, lu, tm):
 # --------------------------------------------------------------------------------------
 # Backtests -----------------------------------------------------------------------------------
 # --------------------------------------------------------------------------------------
+def _team_backtest(df, cutoff, mode):
+    tm = TeamModel(mode).fit(df, cutoff=cutoff)
+    te = df[(df.game_date >= cutoff)].dropna(subset=tm.featcols).copy()
+    te["pred"] = tm.predict_rows(te)
+    h, a = te[te.is_home == 1].set_index("game_id"), te[te.is_home == 0].set_index("game_id")
+    j = h.join(a, lsuffix="_h", rsuffix="_a", how="inner")
+    m_a, m_p = j.pts_h - j.pts_a, j.pred_h - j.pred_a
+    t_a, t_p = j.pts_h + j.pts_a, j.pred_h + j.pred_a
+    return dict(n=len(j), margin=float(np.abs(m_a - m_p).mean()), total=float(np.abs(t_a - t_p).mean()),
+                acc=float(((m_p > 0) == (m_a > 0)).mean()), m_a=m_a, t_a=t_a)
+
+
 def cmd_backtest(con, test_days=120, n_props=3000):
     df = TeamModel.build_frame(con)
     last = pd.to_datetime(df.game_date.max())
     cutoff = (last - pd.Timedelta(days=test_days)).strftime("%Y-%m-%d")
-    tm = TeamModel().fit(df, cutoff=cutoff)
-    te = df[(df.game_date >= cutoff)].dropna(subset=TeamModel.FEATS).copy()
-    te["pred"] = tm.predict_rows(te)
-    h = te[te.is_home == 1].set_index("game_id")
-    a = te[te.is_home == 0].set_index("game_id")
-    j = h.join(a, lsuffix="_h", rsuffix="_a", how="inner")
-    margin_a, margin_p = j.pts_h - j.pts_a, j.pred_h - j.pred_a
-    tot_a, tot_p = j.pts_h + j.pts_a, j.pred_h + j.pred_a
+    res = {m: _team_backtest(df, cutoff, m) for m in ("ewma", "adj")}
     tr = df[df.game_date < cutoff]
     th, ta = tr[tr.is_home == 1].set_index("game_id").pts, tr[tr.is_home == 0].set_index("game_id").pts
     base_m, base_t = float((th - ta.reindex(th.index)).mean()), float((th + ta.reindex(th.index)).mean())
-    print(f"\nTEAM MODEL backtest: train < {cutoff}, test {len(j)} games")
-    print(f"  margin MAE  model {np.abs(margin_a - margin_p).mean():.2f}  vs naive {np.abs(margin_a - base_m).mean():.2f}")
-    print(f"  total  MAE  model {np.abs(tot_a - tot_p).mean():.2f}  vs naive {np.abs(tot_a - base_t).mean():.2f}")
-    print(f"  winner accuracy {((margin_p > 0) == (margin_a > 0)).mean():.3f}")
+    e = res["adj"]
+    print(f"\nTEAM MODEL backtest: train < {cutoff}; tested on {e['n']} later games (model never saw them)")
+    print(f"  {'':34s}{'margin MAE':>11s}{'total MAE':>11s}{'winner acc':>12s}")
+    print(f"  {'naive (league average)':34s}{np.abs(e['m_a'] - base_m).mean():11.2f}{np.abs(e['t_a'] - base_t).mean():11.2f}{'':>12s}")
+    print(f"  {'simple recent form (old model)':34s}{res['ewma']['margin']:11.2f}{res['ewma']['total']:11.2f}{res['ewma']['acc']:12.3f}")
+    print(f"  {'opponent-adjusted (new model)':34s}{res['adj']['margin']:11.2f}{res['adj']['total']:11.2f}{res['adj']['acc']:12.3f}")
+    better = res["adj"]["margin"] <= res["ewma"]["margin"]
+    print(f"  -> {'new model is better on margin' if better else 'old model is better on margin: consider NBA_TEAM_MODEL=ewma'}")
 
     pr = pd.read_sql("SELECT game_date,name_key,market,line FROM props WHERE line IS NOT NULL", con)
     if pr.empty:

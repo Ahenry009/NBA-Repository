@@ -798,25 +798,35 @@ def parse_event_odds(ev, snapshot_ts) -> list[dict]:
     return rows
 
 
-def fetch_props(con, markets=None, hours_ahead=36):
+def fetch_props(con, markets=None, hours_ahead=None):
+    """Current prop lines. Credit-saving rules: only after 3pm US Eastern (lines are best close to tip-off),
+    only games starting within the next ODDS_HOURS_AHEAD hours (default 10), and never the same game twice
+    within 10 hours. Set ODDS_FORCE=1 to ignore the time-of-day rule."""
     if not ODDS_KEY:
         log.info("ODDS_API_KEY not set - skipping player-prop lines")
         return
+    if et_now().hour < 15 and os.environ.get("ODDS_FORCE") != "1":
+        log.info("Prop lines are only collected after 3pm US Eastern (saves Odds API credits) - skipping")
+        return
     markets = markets or DEFAULT_MARKETS
+    hours_ahead = hours_ahead or float(os.environ.get("ODDS_HOURS_AHEAD", "10"))
     events, _ = odds_get("/sports/basketball_nba/events", {})
     now = dt.datetime.now(dt.timezone.utc)
     snap = now.strftime("%Y-%m-%d %H:%M")
-    total = 0
+    recent = {r[0] for r in con.execute("SELECT DISTINCT event_id FROM props WHERE snapshot_ts>=?",
+                                        ((now - dt.timedelta(hours=10)).strftime("%Y-%m-%d %H:%M"),))}
+    total = n_events = 0
+    remaining = None
     for ev in events:
         ct = dt.datetime.fromisoformat(ev["commence_time"].replace("Z", "+00:00"))
-        if not (now - dt.timedelta(hours=1) <= ct <= now + dt.timedelta(hours=hours_ahead)):
+        if not (now - dt.timedelta(hours=1) <= ct <= now + dt.timedelta(hours=hours_ahead)) or ev["id"] in recent:
             continue
         data, remaining = odds_get(f"/sports/basketball_nba/events/{ev['id']}/odds",
                                    {"regions": "us", "markets": ",".join(markets), "oddsFormat": "american"})
         total += upsert(con, "props", pd.DataFrame(parse_event_odds(data, snap)),
                         ["snapshot_ts", "event_id", "name_key", "market", "bookmaker", "line"])
-        log.info("  props %s @ %s (credits left: %s)", ev["away_team"], ev["home_team"], remaining)
-    log.info("Prop lines stored: %d rows", total)
+        n_events += 1
+    log.info("Prop lines stored: %d rows for %d games (Odds API credits left: %s)", total, n_events, remaining)
 
 
 def cmd_props_backfill(con, start, end, markets, max_credits, reserve=500):

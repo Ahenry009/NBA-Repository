@@ -1,6 +1,6 @@
 <html><head><meta charset='utf-8'><title>NBA predictions 2026-12-21</title><style>body{font:14px system-ui;margin:24px;color:#222}table{border-collapse:collapse;margin:8px 0 24px}td,th{border:1px solid #ddd;padding:4px 8px;text-align:right}th{background:#f3f3f3}td:first-child,th:first-child{text-align:left}h1,h2{margin:16px 0 4px}small{color:#666}</style></head><body>
 <h1>NBA predictions - 2026-12-21</h1>
-<small>Model: ridge on EWMA offence/defence ratings & pace. Margin sd 14.1, total sd 18.7. Spread is from the home team's view (negative = home favoured). Projections are statistical estimates, not betting advice.</small>
+<small>Model: ridge regression on opponent-adjusted offence/defence/pace ratings (default) with rest and home court. Margin sd 14.1, total sd 18.7. Spread is from the home team's view (negative = home favoured). Projections are statistical estimates, not betting advice.</small>
 <h2>Games</h2>
 <table class="dataframe">
   <thead>
@@ -17,6 +17,8 @@
       <th>exp_pace</th>
       <th>home_b2b</th>
       <th>away_b2b</th>
+      <th>home_net</th>
+      <th>away_net</th>
       <th>home_ortg</th>
       <th>home_drtg</th>
       <th>home_l10</th>
@@ -31,14 +33,16 @@
       <td>401910159</td>
       <td>PHI</td>
       <td>CHA</td>
-      <td>105.7</td>
-      <td>110.4</td>
-      <td>-4.6</td>
-      <td>216.1</td>
-      <td>0.629</td>
+      <td>106.8</td>
+      <td>108.7</td>
+      <td>-1.9</td>
+      <td>215.5</td>
+      <td>0.553</td>
       <td>93.8</td>
       <td>0</td>
       <td>0</td>
+      <td>-0.9</td>
+      <td>-1.5</td>
       <td>111.9</td>
       <td>112.5</td>
       <td>5-5</td>
@@ -51,14 +55,16 @@
       <td>401910160</td>
       <td>NYK</td>
       <td>CLE</td>
-      <td>114.9</td>
-      <td>109.3</td>
-      <td>5.6</td>
-      <td>224.2</td>
-      <td>0.346</td>
+      <td>113.7</td>
+      <td>107.8</td>
+      <td>5.9</td>
+      <td>221.5</td>
+      <td>0.339</td>
       <td>97.5</td>
       <td>1</td>
       <td>0</td>
+      <td>-1.3</td>
+      <td>3.4</td>
       <td>113.3</td>
       <td>117.4</td>
       <td>3-7</td>
@@ -71,14 +77,16 @@
       <td>401910161</td>
       <td>SAC</td>
       <td>ORL</td>
-      <td>103.0</td>
-      <td>115.4</td>
-      <td>-12.4</td>
-      <td>218.3</td>
-      <td>0.810</td>
+      <td>104.3</td>
+      <td>114.6</td>
+      <td>-10.2</td>
+      <td>218.9</td>
+      <td>0.766</td>
       <td>97.8</td>
       <td>0</td>
       <td>1</td>
+      <td>0.3</td>
+      <td>-6.0</td>
       <td>111.2</td>
       <td>109.8</td>
       <td>7-3</td>
@@ -91,14 +99,16 @@
       <td>401910162</td>
       <td>POR</td>
       <td>BKN</td>
-      <td>113.4</td>
-      <td>108.7</td>
-      <td>4.8</td>
-      <td>222.1</td>
-      <td>0.367</td>
+      <td>115.0</td>
+      <td>108.8</td>
+      <td>6.3</td>
+      <td>223.8</td>
+      <td>0.328</td>
       <td>99.7</td>
       <td>1</td>
       <td>0</td>
+      <td>-3.7</td>
+      <td>1.4</td>
       <td>110.5</td>
       <td>115.3</td>
       <td>6-4</td>
@@ -111,14 +121,16 @@
       <td>401910163</td>
       <td>CHI</td>
       <td>MIA</td>
-      <td>116.0</td>
-      <td>121.0</td>
-      <td>-4.9</td>
-      <td>237.0</td>
-      <td>0.637</td>
+      <td>119.0</td>
+      <td>122.3</td>
+      <td>-3.3</td>
+      <td>241.3</td>
+      <td>0.594</td>
       <td>104.9</td>
       <td>1</td>
       <td>0</td>
+      <td>1.9</td>
+      <td>-1.9</td>
       <td>115.7</td>
       <td>111.3</td>
       <td>8-2</td>
@@ -131,14 +143,16 @@
       <td>401910164</td>
       <td>PHX</td>
       <td>MIN</td>
-      <td>110.1</td>
-      <td>116.8</td>
-      <td>-6.8</td>
-      <td>226.9</td>
+      <td>109.5</td>
+      <td>116.3</td>
+      <td>-6.7</td>
+      <td>225.8</td>
       <td>0.684</td>
       <td>99.8</td>
       <td>0</td>
       <td>1</td>
+      <td>2.7</td>
+      <td>-0.1</td>
       <td>113.8</td>
       <td>110.2</td>
       <td>6-4</td>
@@ -151,14 +165,16 @@
       <td>401910165</td>
       <td>MEM</td>
       <td>NOP</td>
-      <td>115.8</td>
-      <td>113.2</td>
-      <td>2.6</td>
-      <td>229.0</td>
-      <td>0.426</td>
+      <td>118.0</td>
+      <td>114.4</td>
+      <td>3.6</td>
+      <td>232.3</td>
+      <td>0.400</td>
       <td>101.7</td>
       <td>1</td>
       <td>1</td>
+      <td>-3.8</td>
+      <td>0.8</td>
       <td>109.5</td>
       <td>115.0</td>
       <td>2-8</td>
@@ -171,14 +187,16 @@
       <td>401910166</td>
       <td>MIL</td>
       <td>SAS</td>
-      <td>104.4</td>
-      <td>120.1</td>
-      <td>-15.7</td>
-      <td>224.5</td>
-      <td>0.867</td>
+      <td>105.8</td>
+      <td>120.2</td>
+      <td>-14.4</td>
+      <td>226.1</td>
+      <td>0.846</td>
       <td>100.2</td>
       <td>1</td>
       <td>1</td>
+      <td>6.0</td>
+      <td>-6.2</td>
       <td>113.1</td>
       <td>105.3</td>
       <td>7-3</td>
@@ -191,14 +209,16 @@
       <td>401910167</td>
       <td>IND</td>
       <td>LAL</td>
-      <td>111.9</td>
-      <td>118.5</td>
-      <td>-6.7</td>
-      <td>230.4</td>
-      <td>0.681</td>
+      <td>110.9</td>
+      <td>117.9</td>
+      <td>-7.1</td>
+      <td>228.8</td>
+      <td>0.692</td>
       <td>100.8</td>
       <td>0</td>
       <td>1</td>
+      <td>2.9</td>
+      <td>-0.3</td>
       <td>115.3</td>
       <td>110.7</td>
       <td>7-3</td>
@@ -211,14 +231,16 @@
       <td>401910168</td>
       <td>DEN</td>
       <td>LAC</td>
-      <td>117.7</td>
-      <td>113.4</td>
-      <td>4.3</td>
-      <td>231.1</td>
-      <td>0.380</td>
+      <td>117.1</td>
+      <td>113.2</td>
+      <td>4.0</td>
+      <td>230.3</td>
+      <td>0.389</td>
       <td>101.9</td>
       <td>1</td>
       <td>0</td>
+      <td>-2.8</td>
+      <td>0.1</td>
       <td>108.7</td>
       <td>114.8</td>
       <td>1-9</td>
@@ -231,14 +253,16 @@
       <td>401910169</td>
       <td>TOR</td>
       <td>WAS</td>
-      <td>113.4</td>
-      <td>109.8</td>
+      <td>115.1</td>
+      <td>111.5</td>
       <td>3.6</td>
-      <td>223.3</td>
-      <td>0.398</td>
+      <td>226.6</td>
+      <td>0.399</td>
       <td>98.1</td>
       <td>0</td>
       <td>0</td>
+      <td>-4.4</td>
+      <td>0.3</td>
       <td>108.4</td>
       <td>116.1</td>
       <td>3-7</td>
@@ -251,14 +275,16 @@
       <td>401910170</td>
       <td>DET</td>
       <td>OKC</td>
-      <td>109.2</td>
-      <td>111.4</td>
-      <td>-2.2</td>
-      <td>220.6</td>
-      <td>0.561</td>
+      <td>109.0</td>
+      <td>110.6</td>
+      <td>-1.7</td>
+      <td>219.6</td>
+      <td>0.547</td>
       <td>96.9</td>
       <td>0</td>
       <td>0</td>
+      <td>2.7</td>
+      <td>2.4</td>
       <td>115.1</td>
       <td>112.4</td>
       <td>5-5</td>
@@ -271,14 +297,16 @@
       <td>401910171</td>
       <td>DAL</td>
       <td>GSW</td>
-      <td>115.0</td>
-      <td>114.6</td>
-      <td>0.4</td>
-      <td>229.6</td>
-      <td>0.488</td>
+      <td>113.8</td>
+      <td>113.9</td>
+      <td>-0.1</td>
+      <td>227.7</td>
+      <td>0.502</td>
       <td>100.2</td>
       <td>0</td>
       <td>0</td>
+      <td>-0.6</td>
+      <td>0.7</td>
       <td>112.9</td>
       <td>114.0</td>
       <td>5-5</td>

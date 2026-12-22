@@ -717,6 +717,80 @@ def parse_injury_text(text: str, report_ts: str) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+
+STATUS_SET = {"Out", "Doubtful", "Questionable", "Probable", "Available"}
+
+
+def _team_from_text(t: str):
+    t = " ".join((t or "").split())
+    if not t:
+        return None
+    if t in TEAM_BY_NAME:
+        return TEAM_BY_NAME[t]
+    tris = {TEAM_BY_NAME[n] for n in TEAM_BY_NAME if n.startswith(t)}
+    return tris.pop() if len(tris) == 1 else None
+
+
+def parse_injury_words(pages: list[list[dict]], report_ts: str) -> pd.DataFrame:
+    """Column-position parser. pages = per page list of {'text','x0','top'} words (pdfplumber extract_words).
+    Column boundaries come from the header row, so it does not depend on how text lines are merged."""
+    rows: list[dict] = []
+    bounds = None
+    carry = dict(date=None, time=None, match=None, team_txt="")
+    for words in pages:
+        lines: list[list] = []
+        for w in sorted(words, key=lambda w: (w["top"], w["x0"])):
+            if lines and abs(w["top"] - lines[-1][0]) <= 3:
+                lines[-1][1].append(w)
+            else:
+                lines.append([w["top"], [w]])
+        for _, lw in lines:
+            lw.sort(key=lambda w: w["x0"])
+            texts = [w["text"] for w in lw]
+            joined = " ".join(texts)
+            if "Matchup" in texts and "Reason" in texts and "Team" in texts:
+                pos = {t: next(w["x0"] for w in lw if w["text"] == t) for t in ("Matchup", "Team", "Reason")}
+                pl = [w["x0"] for w in lw if w["text"] == "Player"]
+                cu = [w["x0"] for w in lw if w["text"] == "Current"]
+                if pl and cu:
+                    bounds = [pos["Matchup"], pos["Team"], pl[0], cu[0], pos["Reason"]]
+                continue
+            if bounds is None or joined.startswith("Injury Report") or re.match(r"^Page \d+ of \d+", joined):
+                continue
+            cells = [[] for _ in range(6)]  # prefix(date/time), matchup, team, player, status, reason
+            for w in lw:
+                k = sum(w["x0"] >= b - 3 for b in bounds)
+                cells[k].append(w["text"])
+            pre, match, team, player, status, reason = (" ".join(c).strip() for c in cells)
+            m = re.search(r"\d{2}/\d{2}/\d{4}", pre)
+            if m:
+                carry["date"] = dt.datetime.strptime(m[0], "%m/%d/%Y").date().isoformat()
+            m = re.search(r"\d{1,2}:\d{2}", pre)
+            if m:
+                carry["time"] = m[0]
+            if match:
+                carry["match"] = match.replace(" ", "")
+            if "NOT YET SUBMITTED" in joined.upper():
+                carry["team_txt"] = re.sub(r"(?i)not yet submitted", "", team or joined).strip()
+                continue
+            if team:
+                if player or status:
+                    carry["team_txt"] = team            # a new team block starts on this line
+                elif not reason:
+                    carry["team_txt"] += " " + team     # wrapped team name
+            if player and status in STATUS_SET and "," in player:
+                last, first = [x.strip() for x in player.split(",", 1)]
+                tri = _team_from_text(carry["team_txt"])
+                if tri:
+                    full = f"{first} {last}"
+                    rows.append(dict(report_ts=report_ts, game_date=carry["date"], game_time=carry["time"],
+                                     matchup=carry["match"], team_tri=tri, player_name=full, name_key=name_key(full),
+                                     status=status, reason=reason))
+            elif not player and rows and (reason or status):
+                rows[-1]["reason"] = (rows[-1]["reason"] + " " + status + " " + reason).strip()
+    return pd.DataFrame(rows)
+
+
 def injury_candidate_urls(now_et: dt.datetime, hours_back=30):
     """Newest-first candidate PDF URLs. 2026 files use _HH_MMPM; older half-hour files used _HHPM."""
     t = now_et.replace(second=0, microsecond=0, minute=(now_et.minute // 15) * 15)
@@ -745,8 +819,15 @@ def fetch_injuries(con, max_reports=1):
             continue
         with pdfplumber.open(io.BytesIO(r.content)) as pdf:
             text = "\n".join((pg.extract_text() or "") for pg in pdf.pages)
+            pages = [[dict(text=w["text"], x0=w["x0"], top=w["top"])
+                      for w in pg.extract_words(x_tolerance=2, y_tolerance=2)] for pg in pdf.pages]
         report_ts = ts.strftime("%Y-%m-%d %H:%M")
-        df = parse_injury_text(text, report_ts)
+        df = parse_injury_words(pages, report_ts)
+        if df.empty:
+            df = parse_injury_text(text, report_ts)
+        if df.empty:
+            log.warning("Injury report parsed 0 rows. First lines of the PDF text (send these to the developer):\n%s",
+                        "\n".join(text.splitlines()[:45]))
         upsert(con, "injuries", df, ["report_ts", "team_tri", "name_key"])
         log.info("Injury report %s: %d player rows (%s)", report_ts, len(df), url.rsplit("/", 1)[-1])
         found += 1
@@ -1525,6 +1606,54 @@ def cmd_selftest():
     assert len(tbe) == 2 and len(pbe) == 16 and pbe.starter.sum() == 10 and tbe.pts.tolist() == [110, 100]
     assert (pbe.fgm.iloc[0], pbe.fga.iloc[0], pbe.fg3m.iloc[0], pbe.tov.iloc[0]) == (4, 9, 1, 2)
     print("OK ESPN parsers")
+
+    try:
+        from reportlab.lib.pagesizes import landscape, letter
+        from reportlab.pdfgen import canvas
+        import pdfplumber
+        pdf_path = tmp / "inj.pdf"
+        c = canvas.Canvas(str(pdf_path), pagesize=landscape(letter))
+        X = dict(date=30, time=95, match=160, team=235, player=370, status=520, reason=600)
+
+        def head(y):
+            for k, lab in (("date", "Game Date"), ("time", "Game Time"), ("match", "Matchup"), ("team", "Team"),
+                           ("player", "Player Name"), ("status", "Current Status"), ("reason", "Reason")):
+                c.drawString(X[k], y, lab)
+
+        def row(y, **kw):
+            for k, v in kw.items():
+                c.drawString(X[k], y, v)
+        c.setFont("Helvetica", 8)
+        c.drawString(30, 580, "Injury Report: 12/21/26 09:15 PM")
+        head(560)
+        row(545, date="12/21/2026", time="07:00 (ET)", match="BOS@NYK", team="Boston Celtics",
+            player="Tatum, Jayson", status="Out", reason="Injury/Illness - Right Achilles; Repair")
+        row(533, player="White, Derrick", status="Questionable", reason="Injury/Illness - Right Calf;")
+        row(523, reason="Contusion")
+        row(511, player="Pippen Jr., Scotty", status="Out", reason="G League - Two-Way")
+        row(499, team="New York Knicks", player="Brunson, Jalen", status="Probable", reason="Injury/Illness - Left Ankle; Sprain")
+        row(487, team="Toronto Raptors NOT YET SUBMITTED")
+        row(470, time="08:00 (ET)", match="POR@DET", team="Portland Trail", player="Clingan, Donovan",
+            status="Questionable", reason="Injury/Illness - Left Lower Leg;")
+        row(460, team="Blazers", reason="Contusion")
+        row(448, player="Avdija, Deni", status="Available", reason="Injury/Illness - Back; Soreness")
+        row(436, team="Detroit Pistons", player="Cunningham, Cade", status="Out", reason="Injury/Illness - Left Knee")
+        c.drawString(30, 20, "Page 1 of 1")
+        c.save()
+        with pdfplumber.open(str(pdf_path)) as pdf:
+            pgs = [[dict(text=w["text"], x0=w["x0"], top=w["top"]) for w in pg.extract_words(x_tolerance=2, y_tolerance=2)]
+                   for pg in pdf.pages]
+        got = parse_injury_words(pgs, "2026-12-21 21:15")
+        want = [("BOS", "Jayson Tatum", "Out"), ("BOS", "Derrick White", "Questionable"),
+                ("BOS", "Scotty Pippen Jr.", "Out"), ("NYK", "Jalen Brunson", "Probable"),
+                ("POR", "Donovan Clingan", "Questionable"), ("POR", "Deni Avdija", "Available"),
+                ("DET", "Cade Cunningham", "Out")]
+        have = list(zip(got.team_tri, got.player_name, got.status))
+        assert have == want, have
+        assert "Contusion" in got.loc[1, "reason"] and got.loc[4, "matchup"] == "POR@DET" and got.loc[0, "game_date"] == "2026-12-21"
+        print("OK injury PDF parser (real PDF, wrapped rows, wrapped team name, NOT YET SUBMITTED)")
+    except ImportError:
+        print("skip PDF test (reportlab not installed)")
 
     # 2) synthetic league
     tris = list(TEAMS)

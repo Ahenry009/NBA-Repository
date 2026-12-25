@@ -1,0 +1,27 @@
+game_date,game_id,matchup,team,source,starters,injuries
+2026-12-25,401909097,SAS@NYK,SAS,projected,Victor Wembanyama; Stephon Castle; Devin Vassell; Dylan Harper; Julian Champagnie,De'Aaron Fox (Out); jayden quaintance (Out); Keldon Johnson (Out)
+2026-12-25,401909097,SAS@NYK,NYK,projected,Jalen Brunson; Karl-Anthony Towns; Mikal Bridges; OG Anunoby; Josh Hart,jordan clarkson (Questionable); Landry Shamet (Out); Miles McBride (Out); Mohamed Diawara (Out)
+2026-12-25,401909098,MIA@BOS,MIA,projected,Davion Mitchell; Bam Adebayo; Giannis Antetokounmpo; Pelle Larsson; Klay Thompson,
+2026-12-25,401909098,MIA@BOS,BOS,projected,Jayson Tatum; Derrick White; Paul George; Neemias Queta; Jordan Walsh,amari williams (Out)
+2026-12-25,401909099,PHI@LAL,PHI,projected,VJ Edgecombe; Tyrese Maxey; LeBron James; Jaylen Brown; Dominick Barlow,ariel hukporti (Out); Joel Embiid (Out)
+2026-12-25,401909099,PHI@LAL,LAL,projected,Austin Reaves; Walker Kessler; Jake LaRavia; Matisse Thybulle; Quentin Grimes,Luka Doncic (Out)
+2026-12-25,401909100,OKC@MIN,OKC,projected,Shai Gilgeous-Alexander; Isaiah Hartenstein; Jared McCain; Kenrich Williams; Bennett Stirtz,Ajay Mitchell (Out); cason wallace (Out); chet holmgren (Out); jalen williams (Out); Jaylin Williams (Out); thomas sorber (Out)
+2026-12-25,401909100,OKC@MIN,MIN,projected,Jaden McDaniels; Ayo Dosunmu; Jonathan Kuminga; Rudy Gobert; LaMelo Ball,anthony edwards (Out); Bones Hyland (Out); donte divincenzo (Questionable); Joan Beringer (Out); Jonathan Kuminga (Questionable); Terrence Shannon Jr. (Out)
+2026-12-25,401909101,DEN@GSW,DEN,projected,Nikola Jokic; Jamal Murray; Christian Braun; Rui Hachimura; Cameron Johnson,DeMar DeRozan (Out); Spencer Jones (Out); Trevon Brazile (Out)
+2026-12-25,401909101,DEN@GSW,GSW,projected,Brandin Podziemski; Yaxel Lendeborg; Stephen Curry; Draymond Green; Gui Santos,De'Anthony Melton (Out); jimmy butler (Out); kristaps porzingis (Out); moses moody (Out); Stephen Curry (Questionable)
+2026-12-26,401910187,POR@WAS,POR,projected,Deni Avdija; Toumani Camara; Ja Morant; Donovan Clingan; Jayson Kent,
+2026-12-26,401910187,POR@WAS,WAS,projected,AJ Dybantsa; Anthony Davis; Kyshawn George; Trae Young; Alex Sarr,
+2026-12-26,401910188,CHA@ATL,CHA,projected,Naz Reid; Brandon Miller; Moussa Diabate; Grayson Allen; Coby White,
+2026-12-26,401910188,CHA@ATL,ATL,projected,Dyson Daniels; Nickeil Alexander-Walker; Jalen Johnson; Onyeka Okongwu; Kingston Flemings,
+2026-12-26,401910189,IND@UTA,IND,projected,Andrew Nembhard; Pascal Siakam; Aaron Nesmith; Ivica Zubac; Tyrese Haliburton,
+2026-12-26,401910189,IND@UTA,UTA,projected,Keyonte George; Lauri Markkanen; Ace Bailey; Darryn Peterson; Josh Green,
+2026-12-26,401910190,NOP@BKN,NOP,projected,Zion Williamson; Michael Porter Jr.; Jeremiah Fears; Yves Missi; Jalen Green,
+2026-12-26,401910190,NOP@BKN,BKN,projected,Julius Randle; Trey Murphy III; Mikel Brown Jr.; Day'Ron Sharpe; Danny Wolf,
+2026-12-26,401910191,TOR@ORL,TOR,projected,Scottie Barnes; RJ Barrett; Immanuel Quickley; Jakob Poeltl; Allen Graves,
+2026-12-26,401910191,TOR@ORL,ORL,projected,Franz Wagner; Desmond Bane; Wendell Carter Jr.; Jalen Suggs; Goga Bitadze,
+2026-12-26,401910192,DET@CHI,DET,projected,Daniss Jenkins; Ausar Thompson; Duncan Robinson; Isaiah Joe; John Collins,
+2026-12-26,401910192,DET@CHI,CHI,projected,Norman Powell; Josh Giddey; Matas Buzelis; Isaac Okoro; Jalen Smith,
+2026-12-26,401910193,PHX@DAL,PHX,projected,Devin Booker; Miles Bridges; Dillon Brooks; Khaman Maluach; Dejounte Murray,
+2026-12-26,401910193,PHX@DAL,DAL,projected,Cooper Flagg; Kyrie Irving; Daniel Gafford; Caleb Martin; P.J. Washington,
+2026-12-26,401910194,MEM@LAC,MEM,projected,Cedric Coward; Ty Jerome; Kris Murray; Jaylen Wells; Zach Edey,
+2026-12-26,401910194,MEM@LAC,LAC,projected,Brandon Ingram; Darius Garland; Aaron Gordon; Brook Lopez; Kobe Sanders,

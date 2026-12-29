@@ -1,0 +1,997 @@
+<html><head><meta charset='utf-8'><title>NBA predictions 2026-12-29</title><style>body{font:14px system-ui;margin:24px;color:#222}table{border-collapse:collapse;margin:8px 0 24px}td,th{border:1px solid #ddd;padding:4px 8px;text-align:right}th{background:#f3f3f3}td:first-child,th:first-child{text-align:left}h1,h2{margin:16px 0 4px}small{color:#666}</style></head><body>
+<h1>NBA predictions - 2026-12-29</h1>
+<small>Model: ridge regression on opponent-adjusted offence/defence/pace ratings (default) with rest and home court. Margin sd 14.1, total sd 18.7. Spread is from the home team's view (negative = home favoured). Projections are statistical estimates, not betting advice.</small>
+<h2>Games</h2>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>game_date</th>
+      <th>game_id</th>
+      <th>away</th>
+      <th>home</th>
+      <th>away_pts</th>
+      <th>home_pts</th>
+      <th>spread_home</th>
+      <th>total</th>
+      <th>home_win_prob</th>
+      <th>exp_pace</th>
+      <th>home_b2b</th>
+      <th>away_b2b</th>
+      <th>home_net</th>
+      <th>away_net</th>
+      <th>home_ortg</th>
+      <th>home_drtg</th>
+      <th>home_l10</th>
+      <th>away_ortg</th>
+      <th>away_drtg</th>
+      <th>away_l10</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910211</td>
+      <td>CHI</td>
+      <td>ATL</td>
+      <td>114.8</td>
+      <td>118.3</td>
+      <td>-3.5</td>
+      <td>233.2</td>
+      <td>0.597</td>
+      <td>103.0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.9</td>
+      <td>-1.0</td>
+      <td>111.0</td>
+      <td>111.7</td>
+      <td>5-5</td>
+      <td>113.4</td>
+      <td>114.2</td>
+      <td>5-5</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910212</td>
+      <td>ORL</td>
+      <td>CHA</td>
+      <td>105.5</td>
+      <td>99.6</td>
+      <td>5.9</td>
+      <td>205.1</td>
+      <td>0.337</td>
+      <td>93.0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.2</td>
+      <td>1.1</td>
+      <td>115.8</td>
+      <td>113.9</td>
+      <td>8-2</td>
+      <td>112.4</td>
+      <td>108.4</td>
+      <td>6-4</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910213</td>
+      <td>LAC</td>
+      <td>IND</td>
+      <td>108.7</td>
+      <td>113.8</td>
+      <td>-5.1</td>
+      <td>222.6</td>
+      <td>0.641</td>
+      <td>101.3</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.0</td>
+      <td>-4.0</td>
+      <td>113.9</td>
+      <td>112.4</td>
+      <td>6-4</td>
+      <td>107.4</td>
+      <td>115.1</td>
+      <td>1-9</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910214</td>
+      <td>MIA</td>
+      <td>DAL</td>
+      <td>116.8</td>
+      <td>119.8</td>
+      <td>-3.0</td>
+      <td>236.7</td>
+      <td>0.585</td>
+      <td>102.0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1.2</td>
+      <td>-0.4</td>
+      <td>116.8</td>
+      <td>113.6</td>
+      <td>7-3</td>
+      <td>114.4</td>
+      <td>115.9</td>
+      <td>6-4</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910215</td>
+      <td>SAS</td>
+      <td>MEM</td>
+      <td>107.4</td>
+      <td>107.1</td>
+      <td>0.3</td>
+      <td>214.5</td>
+      <td>0.491</td>
+      <td>98.4</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1.9</td>
+      <td>6.4</td>
+      <td>113.9</td>
+      <td>110.1</td>
+      <td>6-4</td>
+      <td>113.1</td>
+      <td>103.6</td>
+      <td>8-2</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910216</td>
+      <td>MIL</td>
+      <td>OKC</td>
+      <td>103.6</td>
+      <td>119.0</td>
+      <td>-15.4</td>
+      <td>222.6</td>
+      <td>0.863</td>
+      <td>98.5</td>
+      <td>0</td>
+      <td>0</td>
+      <td>3.1</td>
+      <td>-6.4</td>
+      <td>116.1</td>
+      <td>112.4</td>
+      <td>7-3</td>
+      <td>107.4</td>
+      <td>118.7</td>
+      <td>0-10</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910217</td>
+      <td>BKN</td>
+      <td>POR</td>
+      <td>108.6</td>
+      <td>112.3</td>
+      <td>-3.6</td>
+      <td>220.9</td>
+      <td>0.602</td>
+      <td>100.6</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.5</td>
+      <td>-2.8</td>
+      <td>107.1</td>
+      <td>108.4</td>
+      <td>2-8</td>
+      <td>110.1</td>
+      <td>113.6</td>
+      <td>5-5</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910218</td>
+      <td>PHI</td>
+      <td>SAC</td>
+      <td>112.8</td>
+      <td>109.6</td>
+      <td>3.2</td>
+      <td>222.4</td>
+      <td>0.411</td>
+      <td>98.8</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-6.6</td>
+      <td>-1.4</td>
+      <td>107.6</td>
+      <td>118.0</td>
+      <td>2-8</td>
+      <td>111.5</td>
+      <td>115.5</td>
+      <td>4-6</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910219</td>
+      <td>HOU</td>
+      <td>LAL</td>
+      <td>113.0</td>
+      <td>110.1</td>
+      <td>3.0</td>
+      <td>223.1</td>
+      <td>0.416</td>
+      <td>99.0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1.6</td>
+      <td>4.5</td>
+      <td>114.0</td>
+      <td>112.3</td>
+      <td>7-3</td>
+      <td>117.4</td>
+      <td>110.1</td>
+      <td>6-4</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910220</td>
+      <td>NOP</td>
+      <td>DET</td>
+      <td>107.8</td>
+      <td>116.2</td>
+      <td>-8.4</td>
+      <td>224.1</td>
+      <td>0.724</td>
+      <td>99.3</td>
+      <td>0</td>
+      <td>0</td>
+      <td>2.4</td>
+      <td>-4.3</td>
+      <td>113.0</td>
+      <td>111.2</td>
+      <td>5-5</td>
+      <td>107.6</td>
+      <td>114.1</td>
+      <td>1-9</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910221</td>
+      <td>WAS</td>
+      <td>TOR</td>
+      <td>110.0</td>
+      <td>113.7</td>
+      <td>-3.7</td>
+      <td>223.7</td>
+      <td>0.603</td>
+      <td>99.0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-0.7</td>
+      <td>-4.2</td>
+      <td>110.2</td>
+      <td>112.8</td>
+      <td>4-6</td>
+      <td>108.7</td>
+      <td>115.6</td>
+      <td>4-6</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910222</td>
+      <td>BOS</td>
+      <td>CHI</td>
+      <td>117.3</td>
+      <td>109.2</td>
+      <td>8.1</td>
+      <td>226.5</td>
+      <td>0.284</td>
+      <td>102.1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-1.0</td>
+      <td>6.7</td>
+      <td>113.4</td>
+      <td>114.2</td>
+      <td>5-5</td>
+      <td>116.7</td>
+      <td>105.1</td>
+      <td>10-0</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910223</td>
+      <td>PHI</td>
+      <td>PHX</td>
+      <td>108.2</td>
+      <td>112.0</td>
+      <td>-3.8</td>
+      <td>220.2</td>
+      <td>0.607</td>
+      <td>96.4</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-0.8</td>
+      <td>-1.4</td>
+      <td>112.7</td>
+      <td>114.3</td>
+      <td>6-4</td>
+      <td>111.5</td>
+      <td>115.5</td>
+      <td>4-6</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910224</td>
+      <td>NYK</td>
+      <td>UTA</td>
+      <td>114.0</td>
+      <td>109.3</td>
+      <td>4.7</td>
+      <td>223.2</td>
+      <td>0.370</td>
+      <td>100.1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-3.0</td>
+      <td>2.6</td>
+      <td>112.1</td>
+      <td>116.5</td>
+      <td>4-6</td>
+      <td>111.7</td>
+      <td>110.2</td>
+      <td>4-6</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910225</td>
+      <td>HOU</td>
+      <td>GSW</td>
+      <td>114.7</td>
+      <td>98.8</td>
+      <td>15.8</td>
+      <td>213.5</td>
+      <td>0.131</td>
+      <td>99.2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-1.2</td>
+      <td>4.5</td>
+      <td>112.0</td>
+      <td>114.2</td>
+      <td>3-7</td>
+      <td>117.4</td>
+      <td>110.1</td>
+      <td>6-4</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Lineups & injuries</h2>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>game_date</th>
+      <th>game_id</th>
+      <th>matchup</th>
+      <th>team</th>
+      <th>source</th>
+      <th>starters</th>
+      <th>injuries</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910211</td>
+      <td>CHI@ATL</td>
+      <td>CHI</td>
+      <td>projected</td>
+      <td>Norman Powell; Josh Giddey; Matas Buzelis; Isaac Okoro; Caleb Wilson</td>
+      <td>Jalen Smith (Out); Jaylin Sellers (Out); Nic Claxton (Questionable); Tobe Awaka (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910211</td>
+      <td>CHI@ATL</td>
+      <td>ATL</td>
+      <td>projected</td>
+      <td>Dyson Daniels; Nickeil Alexander-Walker; Onyeka Okongwu; Kingston Flemings; Luguentz Dort</td>
+      <td>Aaron Wiggins (Out); asa newell (Out); cj mccollum (Questionable); Corey Kispert (Questionable); henri veesaar (Out); Jalen Johnson (Out); mouhamed gueye (Out); rafael castro (Questionable)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910212</td>
+      <td>ORL@CHA</td>
+      <td>ORL</td>
+      <td>projected</td>
+      <td>Desmond Bane; Wendell Carter Jr.; Jalen Suggs; Tristan da Silva; Nikola Vucevic</td>
+      <td>Franz Wagner (Out); Goga Bitadze (Out); izaiyah nelson (Out); Jase Richardson (Questionable); jonathan isaac (Out); noah penda (Out); paolo banchero (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910212</td>
+      <td>ORL@CHA</td>
+      <td>CHA</td>
+      <td>projected</td>
+      <td>Naz Reid; Brandon Miller; Grayson Allen; Moussa Diabate; Dennis Schroder</td>
+      <td>Coby White (Out); kon knueppel (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910213</td>
+      <td>LAC@IND</td>
+      <td>LAC</td>
+      <td>projected</td>
+      <td>Brandon Ingram; Darius Garland; Aaron Gordon; Brook Lopez; Kobe Sanders</td>
+      <td>Baba Miller (Questionable); bradley beal (Out); Darius Garland (Questionable); Isaiah Jackson (Questionable); jordan miller (Out); Nick Martinelli (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910213</td>
+      <td>LAC@IND</td>
+      <td>IND</td>
+      <td>projected</td>
+      <td>Andrew Nembhard; Pascal Siakam; Aaron Nesmith; Ivica Zubac; Braden Smith</td>
+      <td>ben sheppard (Out); Jarace Walker (Questionable); Pascal Siakam (Questionable); quenton jackson (Out); Tyrese Haliburton (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910214</td>
+      <td>MIA@DAL</td>
+      <td>MIA</td>
+      <td>projected</td>
+      <td>Davion Mitchell; Bam Adebayo; Giannis Antetokounmpo; Pelle Larsson; Klay Thompson</td>
+      <td>tre donaldson (Out); vladislav goldin (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910214</td>
+      <td>MIA@DAL</td>
+      <td>DAL</td>
+      <td>projected</td>
+      <td>Cooper Flagg; Daniel Gafford; Caleb Martin; Zaccharie Risacher; Morez Johnson Jr.</td>
+      <td>dereck lively (Out); jett howard (Out); Kyrie Irving (Out); P.J. Washington (Out); tobi lawal (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910215</td>
+      <td>SAS@MEM</td>
+      <td>SAS</td>
+      <td>projected</td>
+      <td>Victor Wembanyama; Stephon Castle; Devin Vassell; Dylan Harper; Julian Champagnie</td>
+      <td>De'Aaron Fox (Out); jayden quaintance (Out); Jordan McLaughlin (Questionable); Keldon Johnson (Out); Victor Wembanyama (Questionable)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910215</td>
+      <td>SAS@MEM</td>
+      <td>MEM</td>
+      <td>projected</td>
+      <td>Cam Spencer; Cedric Coward; Kris Murray; Jaylen Wells; Zach Edey</td>
+      <td>gg jackson (Out); karim lopez (Out); Kris Murray (Questionable); Quinten Post (Out); richie saunders (Out); Ty Jerome (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910216</td>
+      <td>MIL@OKC</td>
+      <td>MIL</td>
+      <td>projected</td>
+      <td>Tyler Herro; Kel'el Ware; Ryan Rollins; Pete Nance; Brayden Burries</td>
+      <td>Jaime Jaquez Jr. (Out); kam jones (Out); Kyle Kuzma (Out); myles turner (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910216</td>
+      <td>MIL@OKC</td>
+      <td>OKC</td>
+      <td>projected</td>
+      <td>Shai Gilgeous-Alexander; Jared McCain; Isaiah Hartenstein; Kenrich Williams; Alex Caruso</td>
+      <td>Ajay Mitchell (Out); cason wallace (Out); chet holmgren (Out); jalen williams (Out); Jaylin Williams (Out); thomas sorber (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910217</td>
+      <td>BKN@POR</td>
+      <td>BKN</td>
+      <td>projected</td>
+      <td>Julius Randle; Trey Murphy III; Mikel Brown Jr.; Day'Ron Sharpe; Danny Wolf</td>
+      <td>ben saraf (Out); Chaney Johnson (Out); drake powell (Out); nolan traore (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910217</td>
+      <td>BKN@POR</td>
+      <td>POR</td>
+      <td>projected</td>
+      <td>Toumani Camara; Deni Avdija; Ja Morant; Donovan Clingan; Jayson Kent</td>
+      <td>Chris Youngblood (Out); damian lillard (Questionable); Donovan Clingan (Questionable); hansen yang (Questionable); John Tonje (Questionable); shaedon sharpe (Out); vit krejci (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910218</td>
+      <td>PHI@SAC</td>
+      <td>PHI</td>
+      <td>projected</td>
+      <td>Tyrese Maxey; VJ Edgecombe; LeBron James; Joel Embiid; Jaylen Brown</td>
+      <td>ariel hukporti (Out); Joel Embiid (Questionable); LeBron James (Questionable)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910218</td>
+      <td>PHI@SAC</td>
+      <td>SAC</td>
+      <td>projected</td>
+      <td>Darius Acuff Jr.; De'Andre Hunter; Zach LaVine; Domantas Sabonis; Precious Achiuwa</td>
+      <td>ben simmons (Out); jonathan mogbo (Out); Keegan Murray (Out); Leaky Black (Out); sean pedulla (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910219</td>
+      <td>HOU@LAL</td>
+      <td>HOU</td>
+      <td>projected</td>
+      <td>Alperen Sengun; Kevin Durant; Amen Thompson; Jabari Smith Jr.; Fred VanVleet</td>
+      <td>Bruce Thornton (Out); julian phillips (Out); quadir copeland (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>401910219</td>
+      <td>HOU@LAL</td>
+      <td>LAL</td>
+      <td>projected</td>
+      <td>Austin Reaves; Luka Doncic; Walker Kessler; Jake LaRavia; Matisse Thybulle</td>
+      <td>Cameron Carr (Out); Luka Doncic (Questionable)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910220</td>
+      <td>NOP@DET</td>
+      <td>NOP</td>
+      <td>projected</td>
+      <td>Zion Williamson; Jeremiah Fears; Michael Porter Jr.; Jalen Green; Yves Missi</td>
+      <td>aj johnson (Out); jaron pierre (Out); julian reese (Out); malik dia (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910220</td>
+      <td>NOP@DET</td>
+      <td>DET</td>
+      <td>projected</td>
+      <td>Daniss Jenkins; Ausar Thompson; Duncan Robinson; Isaiah Joe; John Collins</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910221</td>
+      <td>WAS@TOR</td>
+      <td>WAS</td>
+      <td>projected</td>
+      <td>Anthony Davis; AJ Dybantsa; Kyshawn George; Trae Young; Alex Sarr</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910221</td>
+      <td>WAS@TOR</td>
+      <td>TOR</td>
+      <td>projected</td>
+      <td>RJ Barrett; Immanuel Quickley; Jakob Poeltl; Allen Graves; Collin Murray-Boyles</td>
+      <td>Jamison Battle (Questionable); kawhi leonard (Out); Scottie Barnes (Out); trayce jackson davis (Out); tyreke key (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910222</td>
+      <td>BOS@CHI</td>
+      <td>BOS</td>
+      <td>projected</td>
+      <td>Jayson Tatum; Derrick White; Paul George; Neemias Queta; Jordan Walsh</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910222</td>
+      <td>BOS@CHI</td>
+      <td>CHI</td>
+      <td>projected</td>
+      <td>Norman Powell; Josh Giddey; Matas Buzelis; Isaac Okoro; Caleb Wilson</td>
+      <td>Jalen Smith (Out); Jaylin Sellers (Out); Nic Claxton (Questionable); Tobe Awaka (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910223</td>
+      <td>PHI@PHX</td>
+      <td>PHI</td>
+      <td>projected</td>
+      <td>Tyrese Maxey; VJ Edgecombe; LeBron James; Joel Embiid; Jaylen Brown</td>
+      <td>ariel hukporti (Out); Joel Embiid (Questionable); LeBron James (Questionable)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910223</td>
+      <td>PHI@PHX</td>
+      <td>PHX</td>
+      <td>projected</td>
+      <td>Devin Booker; Miles Bridges; Khaman Maluach; Dejounte Murray; Collin Gillespie</td>
+      <td>Dillon Brooks (Out); Koa Peat (Out); mark williams (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910224</td>
+      <td>NYK@UTA</td>
+      <td>NYK</td>
+      <td>projected</td>
+      <td>Jalen Brunson; Mikal Bridges; Karl-Anthony Towns; Josh Hart; OG Anunoby</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910224</td>
+      <td>NYK@UTA</td>
+      <td>UTA</td>
+      <td>projected</td>
+      <td>Keyonte George; Lauri Markkanen; Ace Bailey; Darryn Peterson; Jusuf Nurkic</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910225</td>
+      <td>HOU@GSW</td>
+      <td>HOU</td>
+      <td>projected</td>
+      <td>Alperen Sengun; Kevin Durant; Amen Thompson; Jabari Smith Jr.; Fred VanVleet</td>
+      <td>Bruce Thornton (Out); julian phillips (Out); quadir copeland (Out)</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>401910225</td>
+      <td>HOU@GSW</td>
+      <td>GSW</td>
+      <td>projected</td>
+      <td>Brandin Podziemski; Yaxel Lendeborg; Gui Santos; Charles Bassey; LJ Cryer</td>
+      <td>Al Horford (Out); De'Anthony Melton (Out); Draymond Green (Out); jimmy butler (Out); kristaps porzingis (Out); moses moody (Out); Stephen Curry (Out)</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Top projected scorers</h2>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>game_date</th>
+      <th>player_name</th>
+      <th>team_tri</th>
+      <th>opp_tri</th>
+      <th>proj_minutes</th>
+      <th>proj</th>
+      <th>sd</th>
+      <th>p_play</th>
+      <th>status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Luka Doncic</td>
+      <td>LAL</td>
+      <td>HOU</td>
+      <td>35.35</td>
+      <td>34.41</td>
+      <td>8.16</td>
+      <td>0.65</td>
+      <td>Questionable</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Victor Wembanyama</td>
+      <td>SAS</td>
+      <td>MEM</td>
+      <td>34.55</td>
+      <td>33.22</td>
+      <td>8.80</td>
+      <td>0.65</td>
+      <td>Questionable</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Cooper Flagg</td>
+      <td>DAL</td>
+      <td>MIA</td>
+      <td>36.80</td>
+      <td>32.37</td>
+      <td>9.62</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Shai Gilgeous-Alexander</td>
+      <td>OKC</td>
+      <td>MIL</td>
+      <td>35.40</td>
+      <td>31.12</td>
+      <td>6.49</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Devin Booker</td>
+      <td>PHX</td>
+      <td>PHI</td>
+      <td>35.86</td>
+      <td>28.97</td>
+      <td>7.01</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Jayson Tatum</td>
+      <td>BOS</td>
+      <td>CHI</td>
+      <td>35.53</td>
+      <td>28.35</td>
+      <td>7.04</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Jalen Brunson</td>
+      <td>NYK</td>
+      <td>UTA</td>
+      <td>36.43</td>
+      <td>27.27</td>
+      <td>5.65</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Austin Reaves</td>
+      <td>LAL</td>
+      <td>HOU</td>
+      <td>35.63</td>
+      <td>26.22</td>
+      <td>8.02</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Giannis Antetokounmpo</td>
+      <td>MIA</td>
+      <td>DAL</td>
+      <td>31.45</td>
+      <td>26.03</td>
+      <td>5.68</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Darius Acuff Jr.</td>
+      <td>SAC</td>
+      <td>PHI</td>
+      <td>37.78</td>
+      <td>25.83</td>
+      <td>8.10</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Tyrese Maxey</td>
+      <td>PHI</td>
+      <td>SAC</td>
+      <td>35.46</td>
+      <td>25.54</td>
+      <td>7.80</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Tyrese Maxey</td>
+      <td>PHI</td>
+      <td>PHX</td>
+      <td>35.46</td>
+      <td>24.37</td>
+      <td>7.80</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Alperen Sengun</td>
+      <td>HOU</td>
+      <td>GSW</td>
+      <td>33.61</td>
+      <td>24.36</td>
+      <td>7.38</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Alperen Sengun</td>
+      <td>HOU</td>
+      <td>LAL</td>
+      <td>33.61</td>
+      <td>24.07</td>
+      <td>7.38</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Julius Randle</td>
+      <td>BKN</td>
+      <td>POR</td>
+      <td>34.26</td>
+      <td>23.23</td>
+      <td>6.50</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Anthony Davis</td>
+      <td>WAS</td>
+      <td>TOR</td>
+      <td>34.84</td>
+      <td>22.99</td>
+      <td>7.60</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Karl-Anthony Towns</td>
+      <td>NYK</td>
+      <td>UTA</td>
+      <td>34.06</td>
+      <td>22.14</td>
+      <td>5.20</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Pascal Siakam</td>
+      <td>IND</td>
+      <td>LAC</td>
+      <td>32.00</td>
+      <td>22.10</td>
+      <td>5.42</td>
+      <td>0.65</td>
+      <td>Questionable</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Norman Powell</td>
+      <td>CHI</td>
+      <td>ATL</td>
+      <td>29.82</td>
+      <td>21.83</td>
+      <td>8.71</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Kevin Durant</td>
+      <td>HOU</td>
+      <td>GSW</td>
+      <td>33.03</td>
+      <td>21.75</td>
+      <td>5.22</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Kevin Durant</td>
+      <td>HOU</td>
+      <td>LAL</td>
+      <td>33.03</td>
+      <td>21.49</td>
+      <td>5.22</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Joel Embiid</td>
+      <td>PHI</td>
+      <td>SAC</td>
+      <td>32.31</td>
+      <td>21.43</td>
+      <td>7.41</td>
+      <td>0.65</td>
+      <td>Questionable</td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Zion Williamson</td>
+      <td>NOP</td>
+      <td>DET</td>
+      <td>34.48</td>
+      <td>21.19</td>
+      <td>7.20</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Norman Powell</td>
+      <td>CHI</td>
+      <td>BOS</td>
+      <td>29.82</td>
+      <td>21.16</td>
+      <td>8.71</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>RJ Barrett</td>
+      <td>TOR</td>
+      <td>WAS</td>
+      <td>34.63</td>
+      <td>20.60</td>
+      <td>6.21</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Jared McCain</td>
+      <td>OKC</td>
+      <td>MIL</td>
+      <td>30.91</td>
+      <td>20.55</td>
+      <td>6.46</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Brandon Miller</td>
+      <td>CHA</td>
+      <td>ORL</td>
+      <td>34.87</td>
+      <td>20.48</td>
+      <td>9.50</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-30</td>
+      <td>Joel Embiid</td>
+      <td>PHI</td>
+      <td>PHX</td>
+      <td>32.31</td>
+      <td>20.45</td>
+      <td>7.41</td>
+      <td>0.65</td>
+      <td>Questionable</td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Deni Avdija</td>
+      <td>POR</td>
+      <td>BKN</td>
+      <td>35.77</td>
+      <td>20.35</td>
+      <td>7.57</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>2026-12-29</td>
+      <td>Desmond Bane</td>
+      <td>ORL</td>
+      <td>CHA</td>
+      <td>33.80</td>
+      <td>20.31</td>
+      <td>5.69</td>
+      <td>1.00</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+</body></html>
